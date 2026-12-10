@@ -10,7 +10,7 @@ slug="${1:?usage: stage_media.sh <slug> <video.mp4>}"
 video="${2:?usage: stage_media.sh <slug> <video.mp4>}"
 [ -f "$video" ] || { echo "no such file: $video" >&2; exit 1; }
 case "$slug" in *[!a-z0-9-]*) echo "slug must be lowercase letters, digits and dashes" >&2; exit 1;; esac
-size=$(stat -c %s "$video")
+size=$(wc -c < "$video" | tr -d ' ')   # portable: macOS stat has no -c
 [ "$size" -lt 95000000 ] || { echo "video is over 95 MB; GitHub refuses files over 100 MB" >&2; exit 1; }
 
 blob=$(git hash-object -w "$video")

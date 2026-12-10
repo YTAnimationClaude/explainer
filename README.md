@@ -6,7 +6,8 @@ Cutaway-diorama explainer Shorts, built from scratch: **script → voice (free K
 - `docs/ideas.md` — five video ideas
 - `channel/` — channel name, description, profile picture, banner
 - `episodes/001-desert-ice/` — first episode ("Free Ice in the Desert")
-- `videos/001-desert-ice.mp4` — the finished episode 1, ready to upload (1080×1920, 96.8 s). New renders land in `out/` (not committed); copy a finished one into `videos/`.
+- `videos/<slug>/` — upload kit per episode: `post.json` (title, description, approval), `thumbnail.jpg`, later `published.json`. The finished video itself goes on the branch `media/<slug>`; renders land in `out/` (not committed).
+- `publish/` — the publishing hub (GitHub Actions uploads approved videos to YouTube). `CLAUDE.md` has the whole workflow, start to finish.
 
 ## Make a video
 

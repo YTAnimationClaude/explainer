@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Thumbnail: a still from the episode with two lines of text in the channel's lettering.
+  ?img=/out/bl/<still>.jpg  picture (a Blender still, 1080x1920)
+  &a=FREE ICE               big line      &b=in the desert   small line
+  &y=0.70                   where the big line's middle sits, 0 (top) to 1 (bottom)
+  node tools/render.mjs x --page "engine/thumbnail.html?img=...&a=...&b=..." --size 1080x1920 --name videos/<slug>/thumbnail.png -->
+<style>
+@font-face { font-family: Fredoka; font-weight: 700; src: url(/node_modules/@fontsource/fredoka/files/fredoka-latin-700-normal.woff2) format('woff2'); }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #33261c; }
+img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.shade { position: absolute; left: 0; right: 0; height: 620px; background: radial-gradient(ellipse 70% 50% at 50% 50%, rgba(40, 22, 12, 0.5), rgba(40, 22, 12, 0)); }
+.t { position: absolute; left: 0; right: 0; text-align: center; font-family: Fredoka, sans-serif; font-weight: 700; line-height: 1;
+  -webkit-text-stroke: 26px #33261c; paint-order: stroke fill; stroke-linejoin: round; letter-spacing: 1px; }
+#a { font-size: 222px; color: #ffd66b; transform: rotate(-3deg); }
+#b { font-size: 118px; color: #fff0cf; -webkit-text-stroke-width: 20px; transform: rotate(-3deg); }
+</style>
+<img id="bg">
+<div class="shade" id="sh"></div>
+<div class="t" id="a"></div>
+<div class="t" id="b"></div>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const y = parseFloat(q.get('y') || '0.7') * 1920;
+const a = document.getElementById('a'), b = document.getElementById('b'), bg = document.getElementById('bg');
+a.textContent = q.get('a') || '';
+b.textContent = q.get('b') || '';
+a.style.top = (y - 118) + 'px';
+b.style.top = (y + 138) + 'px';
+document.getElementById('sh').style.top = (y - 250) + 'px';
+bg.src = q.get('img');
+await bg.decode();
+await document.fonts.load('700 100px Fredoka');
+await document.fonts.ready;
+window.__ready = true;
+</script>
