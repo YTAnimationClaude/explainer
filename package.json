@@ -1,0 +1,18 @@
+{
+  "name": "explainer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cutaway-diorama explainer shorts: script -> Kokoro voice -> 3D toon render -> vertical MP4",
+  "scripts": {
+    "voice": "node tools/voice.mjs",
+    "render": "node tools/render.mjs",
+    "preview": "node tools/serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/poppins": "^5.3.1",
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.187.0"
+  }
+}

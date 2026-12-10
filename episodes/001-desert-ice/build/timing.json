@@ -1,0 +1,1673 @@
+{
+ "title": "Free Ice in the Desert",
+ "voice": "am_michael",
+ "speed": 0.9,
+ "duration": 96.8,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you dig a pit in the desert and fill it with ice, you already have a freezer.",
+   "start": 0.05,
+   "end": 4.868,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.19
+    },
+    {
+     "w": "you",
+     "start": 0.19,
+     "end": 0.365
+    },
+    {
+     "w": "dig",
+     "start": 0.365,
+     "end": 0.64
+    },
+    {
+     "w": "a",
+     "start": 0.64,
+     "end": 0.765
+    },
+    {
+     "w": "pit",
+     "start": 0.765,
+     "end": 1.065
+    },
+    {
+     "w": "in",
+     "start": 1.065,
+     "end": 1.177
+    },
+    {
+     "w": "the",
+     "start": 1.177,
+     "end": 1.302
+    },
+    {
+     "w": "desert",
+     "start": 1.302,
+     "end": 1.79
+    },
+    {
+     "w": "and",
+     "start": 1.79,
+     "end": 1.94
+    },
+    {
+     "w": "fill",
+     "start": 1.94,
+     "end": 2.177
+    },
+    {
+     "w": "it",
+     "start": 2.177,
+     "end": 2.252
+    },
+    {
+     "w": "with",
+     "start": 2.252,
+     "end": 2.427
+    },
+    {
+     "w": "ice",
+     "start": 2.427,
+     "end": 3.165
+    },
+    {
+     "w": "you",
+     "start": 3.302,
+     "end": 3.515
+    },
+    {
+     "w": "already",
+     "start": 3.515,
+     "end": 3.94
+    },
+    {
+     "w": "have",
+     "start": 3.94,
+     "end": 4.127
+    },
+    {
+     "w": "a",
+     "start": 4.127,
+     "end": 4.215
+    },
+    {
+     "w": "freezer",
+     "start": 4.215,
+     "end": 4.868
+    }
+   ]
+  },
+  {
+   "id": "melt",
+   "text": "But by noon, the sun has turned it all into a puddle.",
+   "start": 5.068,
+   "end": 8.294,
+   "words": [
+    {
+     "w": "but",
+     "start": 5.068,
+     "end": 5.158
+    },
+    {
+     "w": "by",
+     "start": 5.158,
+     "end": 5.395
+    },
+    {
+     "w": "noon",
+     "start": 5.395,
+     "end": 6.033
+    },
+    {
+     "w": "the",
+     "start": 6.133,
+     "end": 6.283
+    },
+    {
+     "w": "sun",
+     "start": 6.283,
+     "end": 6.583
+    },
+    {
+     "w": "has",
+     "start": 6.583,
+     "end": 6.783
+    },
+    {
+     "w": "turned",
+     "start": 6.783,
+     "end": 7.095
+    },
+    {
+     "w": "it",
+     "start": 7.095,
+     "end": 7.22
+    },
+    {
+     "w": "all",
+     "start": 7.22,
+     "end": 7.495
+    },
+    {
+     "w": "into",
+     "start": 7.495,
+     "end": 7.758
+    },
+    {
+     "w": "a",
+     "start": 7.758,
+     "end": 7.87
+    },
+    {
+     "w": "puddle",
+     "start": 7.87,
+     "end": 8.294
+    }
+   ]
+  },
+  {
+   "id": "dome",
+   "text": "So you build a dome over it, sixty feet tall, with walls six feet thick.",
+   "start": 8.494,
+   "end": 13.313,
+   "words": [
+    {
+     "w": "so",
+     "start": 8.503,
+     "end": 8.628
+    },
+    {
+     "w": "you",
+     "start": 8.628,
+     "end": 8.778
+    },
+    {
+     "w": "build",
+     "start": 8.778,
+     "end": 9.015
+    },
+    {
+     "w": "a",
+     "start": 9.015,
+     "end": 9.115
+    },
+    {
+     "w": "dome",
+     "start": 9.115,
+     "end": 9.478
+    },
+    {
+     "w": "over",
+     "start": 9.478,
+     "end": 9.803
+    },
+    {
+     "w": "it",
+     "start": 9.803,
+     "end": 10.003
+    },
+    {
+     "w": "sixty",
+     "start": 10.115,
+     "end": 10.49
+    },
+    {
+     "w": "feet",
+     "start": 10.49,
+     "end": 10.79
+    },
+    {
+     "w": "tall",
+     "start": 10.79,
+     "end": 11.428
+    },
+    {
+     "w": "with",
+     "start": 11.528,
+     "end": 11.715
+    },
+    {
+     "w": "walls",
+     "start": 11.715,
+     "end": 12.178
+    },
+    {
+     "w": "six",
+     "start": 12.178,
+     "end": 12.515
+    },
+    {
+     "w": "feet",
+     "start": 12.515,
+     "end": 12.853
+    },
+    {
+     "w": "thick",
+     "start": 12.853,
+     "end": 13.313
+    }
+   ]
+  },
+  {
+   "id": "t_dome",
+   "text": "That's the ice house.",
+   "start": 13.513,
+   "end": 14.907,
+   "words": [
+    {
+     "w": "that's",
+     "start": 13.551,
+     "end": 13.851
+    },
+    {
+     "w": "the",
+     "start": 13.851,
+     "end": 14.026
+    },
+    {
+     "w": "ice",
+     "start": 14.026,
+     "end": 14.376
+    },
+    {
+     "w": "house",
+     "start": 14.376,
+     "end": 14.907
+    }
+   ],
+   "title": "ice house"
+  },
+  {
+   "id": "mud",
+   "text": "But plain mud soaks up the heat, and crumbles in the rain.",
+   "start": 15.107,
+   "end": 18.637,
+   "words": [
+    {
+     "w": "but",
+     "start": 15.107,
+     "end": 15.236
+    },
+    {
+     "w": "plain",
+     "start": 15.236,
+     "end": 15.661
+    },
+    {
+     "w": "mud",
+     "start": 15.661,
+     "end": 16.011
+    },
+    {
+     "w": "soaks",
+     "start": 16.011,
+     "end": 16.286
+    },
+    {
+     "w": "up",
+     "start": 16.286,
+     "end": 16.449
+    },
+    {
+     "w": "the",
+     "start": 16.449,
+     "end": 16.586
+    },
+    {
+     "w": "heat",
+     "start": 16.586,
+     "end": 17.199
+    },
+    {
+     "w": "and",
+     "start": 17.299,
+     "end": 17.436
+    },
+    {
+     "w": "crumbles",
+     "start": 17.436,
+     "end": 17.936
+    },
+    {
+     "w": "in",
+     "start": 17.936,
+     "end": 18.011
+    },
+    {
+     "w": "the",
+     "start": 18.011,
+     "end": 18.136
+    },
+    {
+     "w": "rain",
+     "start": 18.136,
+     "end": 18.637
+    }
+   ]
+  },
+  {
+   "id": "mix",
+   "text": "So you mix it with lime, ash, egg whites, and goat hair.",
+   "start": 18.837,
+   "end": 22.273,
+   "words": [
+    {
+     "w": "so",
+     "start": 18.865,
+     "end": 18.965
+    },
+    {
+     "w": "you",
+     "start": 18.965,
+     "end": 19.09
+    },
+    {
+     "w": "mix",
+     "start": 19.09,
+     "end": 19.327
+    },
+    {
+     "w": "it",
+     "start": 19.327,
+     "end": 19.402
+    },
+    {
+     "w": "with",
+     "start": 19.402,
+     "end": 19.578
+    },
+    {
+     "w": "lime",
+     "start": 19.578,
+     "end": 20.14
+    },
+    {
+     "w": "ash",
+     "start": 20.265,
+     "end": 20.79
+    },
+    {
+     "w": "egg",
+     "start": 20.927,
+     "end": 21.165
+    },
+    {
+     "w": "whites",
+     "start": 21.165,
+     "end": 21.49
+    },
+    {
+     "w": "and",
+     "start": 21.527,
+     "end": 21.64
+    },
+    {
+     "w": "goat",
+     "start": 21.64,
+     "end": 21.89
+    },
+    {
+     "w": "hair",
+     "start": 21.89,
+     "end": 22.273
+    }
+   ]
+  },
+  {
+   "id": "hard",
+   "text": "It sets as hard as rock, and heat barely gets through.",
+   "start": 22.473,
+   "end": 25.87,
+   "words": [
+    {
+     "w": "it",
+     "start": 22.473,
+     "end": 22.626
+    },
+    {
+     "w": "sets",
+     "start": 22.626,
+     "end": 22.938
+    },
+    {
+     "w": "as",
+     "start": 22.938,
+     "end": 23.101
+    },
+    {
+     "w": "hard",
+     "start": 23.101,
+     "end": 23.426
+    },
+    {
+     "w": "as",
+     "start": 23.426,
+     "end": 23.576
+    },
+    {
+     "w": "rock",
+     "start": 23.576,
+     "end": 24.213
+    },
+    {
+     "w": "and",
+     "start": 24.338,
+     "end": 24.476
+    },
+    {
+     "w": "heat",
+     "start": 24.476,
+     "end": 24.801
+    },
+    {
+     "w": "barely",
+     "start": 24.801,
+     "end": 25.188
+    },
+    {
+     "w": "gets",
+     "start": 25.188,
+     "end": 25.451
+    },
+    {
+     "w": "through",
+     "start": 25.451,
+     "end": 25.87
+    }
+   ]
+  },
+  {
+   "id": "t_sarooj",
+   "text": "That's sarooj.",
+   "start": 26.07,
+   "end": 27.152,
+   "words": [
+    {
+     "w": "that's",
+     "start": 26.111,
+     "end": 26.398
+    },
+    {
+     "w": "sarooj",
+     "start": 26.398,
+     "end": 27.152
+    }
+   ],
+   "title": "sarooj"
+  },
+  {
+   "id": "warm",
+   "text": "But the air inside still warms up.",
+   "start": 27.352,
+   "end": 29.579,
+   "words": [
+    {
+     "w": "but",
+     "start": 27.352,
+     "end": 27.426
+    },
+    {
+     "w": "the",
+     "start": 27.426,
+     "end": 27.588
+    },
+    {
+     "w": "air",
+     "start": 27.588,
+     "end": 27.888
+    },
+    {
+     "w": "inside",
+     "start": 27.888,
+     "end": 28.463
+    },
+    {
+     "w": "still",
+     "start": 28.463,
+     "end": 28.776
+    },
+    {
+     "w": "warms",
+     "start": 28.776,
+     "end": 29.238
+    },
+    {
+     "w": "up",
+     "start": 29.238,
+     "end": 29.579
+    }
+   ]
+  },
+  {
+   "id": "hole",
+   "text": "So you leave a hole at the very top.",
+   "start": 29.779,
+   "end": 31.877,
+   "words": [
+    {
+     "w": "so",
+     "start": 29.807,
+     "end": 29.932
+    },
+    {
+     "w": "you",
+     "start": 29.932,
+     "end": 30.082
+    },
+    {
+     "w": "leave",
+     "start": 30.082,
+     "end": 30.269
+    },
+    {
+     "w": "a",
+     "start": 30.269,
+     "end": 30.369
+    },
+    {
+     "w": "hole",
+     "start": 30.369,
+     "end": 30.782
+    },
+    {
+     "w": "at",
+     "start": 30.782,
+     "end": 30.869
+    },
+    {
+     "w": "the",
+     "start": 30.869,
+     "end": 30.994
+    },
+    {
+     "w": "very",
+     "start": 30.994,
+     "end": 31.344
+    },
+    {
+     "w": "top",
+     "start": 31.344,
+     "end": 31.877
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "text": "Hot air rises out, and cold air sinks into the pit and stays there.",
+   "start": 32.077,
+   "end": 36.523,
+   "words": [
+    {
+     "w": "hot",
+     "start": 32.077,
+     "end": 32.332
+    },
+    {
+     "w": "air",
+     "start": 32.332,
+     "end": 32.595
+    },
+    {
+     "w": "rises",
+     "start": 32.595,
+     "end": 33.045
+    },
+    {
+     "w": "out",
+     "start": 33.045,
+     "end": 33.595
+    },
+    {
+     "w": "and",
+     "start": 33.695,
+     "end": 33.832
+    },
+    {
+     "w": "cold",
+     "start": 33.832,
+     "end": 34.257
+    },
+    {
+     "w": "air",
+     "start": 34.257,
+     "end": 34.595
+    },
+    {
+     "w": "sinks",
+     "start": 34.595,
+     "end": 34.932
+    },
+    {
+     "w": "into",
+     "start": 34.932,
+     "end": 35.12
+    },
+    {
+     "w": "the",
+     "start": 35.12,
+     "end": 35.257
+    },
+    {
+     "w": "pit",
+     "start": 35.257,
+     "end": 35.545
+    },
+    {
+     "w": "and",
+     "start": 35.545,
+     "end": 35.682
+    },
+    {
+     "w": "stays",
+     "start": 35.682,
+     "end": 36.195
+    },
+    {
+     "w": "there",
+     "start": 36.195,
+     "end": 36.523
+    }
+   ]
+  },
+  {
+   "id": "t_vent",
+   "text": "That's the vent.",
+   "start": 36.723,
+   "end": 37.754,
+   "words": [
+    {
+     "w": "that's",
+     "start": 36.774,
+     "end": 37.074
+    },
+    {
+     "w": "the",
+     "start": 37.074,
+     "end": 37.211
+    },
+    {
+     "w": "vent",
+     "start": 37.211,
+     "end": 37.754
+    }
+   ],
+   "title": "vent"
+  },
+  {
+   "id": "dry",
+   "text": "But you still need ice, and there's no water for miles.",
+   "start": 37.954,
+   "end": 41.443,
+   "words": [
+    {
+     "w": "but",
+     "start": 37.954,
+     "end": 38.04
+    },
+    {
+     "w": "you",
+     "start": 38.04,
+     "end": 38.203
+    },
+    {
+     "w": "still",
+     "start": 38.203,
+     "end": 38.54
+    },
+    {
+     "w": "need",
+     "start": 38.54,
+     "end": 38.803
+    },
+    {
+     "w": "ice",
+     "start": 38.803,
+     "end": 39.44
+    },
+    {
+     "w": "and",
+     "start": 39.565,
+     "end": 39.678
+    },
+    {
+     "w": "there's",
+     "start": 39.678,
+     "end": 39.903
+    },
+    {
+     "w": "no",
+     "start": 39.903,
+     "end": 40.19
+    },
+    {
+     "w": "water",
+     "start": 40.19,
+     "end": 40.59
+    },
+    {
+     "w": "for",
+     "start": 40.59,
+     "end": 40.74
+    },
+    {
+     "w": "miles",
+     "start": 40.74,
+     "end": 41.443
+    }
+   ]
+  },
+  {
+   "id": "tunnel",
+   "text": "So you dig a tunnel from the mountains, sloping just enough for water to run downhill, under the desert, all the way to you.",
+   "start": 41.643,
+   "end": 49.83,
+   "words": [
+    {
+     "w": "so",
+     "start": 41.675,
+     "end": 41.85
+    },
+    {
+     "w": "you",
+     "start": 41.85,
+     "end": 42.025
+    },
+    {
+     "w": "dig",
+     "start": 42.025,
+     "end": 42.275
+    },
+    {
+     "w": "a",
+     "start": 42.275,
+     "end": 42.387
+    },
+    {
+     "w": "tunnel",
+     "start": 42.387,
+     "end": 42.775
+    },
+    {
+     "w": "from",
+     "start": 42.775,
+     "end": 42.937
+    },
+    {
+     "w": "the",
+     "start": 42.937,
+     "end": 43.025
+    },
+    {
+     "w": "mountains",
+     "start": 43.025,
+     "end": 43.975
+    },
+    {
+     "w": "sloping",
+     "start": 44.15,
+     "end": 44.687
+    },
+    {
+     "w": "just",
+     "start": 44.687,
+     "end": 44.937
+    },
+    {
+     "w": "enough",
+     "start": 44.937,
+     "end": 45.25
+    },
+    {
+     "w": "for",
+     "start": 45.25,
+     "end": 45.412
+    },
+    {
+     "w": "water",
+     "start": 45.412,
+     "end": 45.875
+    },
+    {
+     "w": "to",
+     "start": 45.875,
+     "end": 46.0
+    },
+    {
+     "w": "run",
+     "start": 46.0,
+     "end": 46.25
+    },
+    {
+     "w": "downhill",
+     "start": 46.25,
+     "end": 47.2
+    },
+    {
+     "w": "under",
+     "start": 47.325,
+     "end": 47.575
+    },
+    {
+     "w": "the",
+     "start": 47.575,
+     "end": 47.712
+    },
+    {
+     "w": "desert",
+     "start": 47.712,
+     "end": 48.5
+    },
+    {
+     "w": "all",
+     "start": 48.662,
+     "end": 48.925
+    },
+    {
+     "w": "the",
+     "start": 48.925,
+     "end": 49.062
+    },
+    {
+     "w": "way",
+     "start": 49.062,
+     "end": 49.362
+    },
+    {
+     "w": "to",
+     "start": 49.362,
+     "end": 49.537
+    },
+    {
+     "w": "you",
+     "start": 49.537,
+     "end": 49.83
+    }
+   ]
+  },
+  {
+   "id": "t_qanat",
+   "text": "That's the qanat.",
+   "start": 50.03,
+   "end": 51.24,
+   "words": [
+    {
+     "w": "that's",
+     "start": 50.068,
+     "end": 50.368
+    },
+    {
+     "w": "the",
+     "start": 50.368,
+     "end": 50.506
+    },
+    {
+     "w": "qanat",
+     "start": 50.506,
+     "end": 51.24
+    }
+   ],
+   "title": "qanat"
+  },
+  {
+   "id": "hot",
+   "text": "But the water won't freeze. The days are far too hot.",
+   "start": 51.44,
+   "end": 54.908,
+   "words": [
+    {
+     "w": "but",
+     "start": 51.44,
+     "end": 51.515
+    },
+    {
+     "w": "the",
+     "start": 51.515,
+     "end": 51.64
+    },
+    {
+     "w": "water",
+     "start": 51.64,
+     "end": 52.027
+    },
+    {
+     "w": "won't",
+     "start": 52.027,
+     "end": 52.29
+    },
+    {
+     "w": "freeze",
+     "start": 52.29,
+     "end": 53.102
+    },
+    {
+     "w": "the",
+     "start": 53.227,
+     "end": 53.365
+    },
+    {
+     "w": "days",
+     "start": 53.365,
+     "end": 53.802
+    },
+    {
+     "w": "are",
+     "start": 53.802,
+     "end": 53.952
+    },
+    {
+     "w": "far",
+     "start": 53.952,
+     "end": 54.277
+    },
+    {
+     "w": "too",
+     "start": 54.277,
+     "end": 54.54
+    },
+    {
+     "w": "hot",
+     "start": 54.54,
+     "end": 54.908
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "text": "So you build a long wall, and pour the water into shallow pools in its shade.",
+   "start": 55.108,
+   "end": 60.054,
+   "words": [
+    {
+     "w": "so",
+     "start": 55.126,
+     "end": 55.251
+    },
+    {
+     "w": "you",
+     "start": 55.251,
+     "end": 55.413
+    },
+    {
+     "w": "build",
+     "start": 55.413,
+     "end": 55.701
+    },
+    {
+     "w": "a",
+     "start": 55.701,
+     "end": 55.813
+    },
+    {
+     "w": "long",
+     "start": 55.813,
+     "end": 56.238
+    },
+    {
+     "w": "wall",
+     "start": 56.238,
+     "end": 56.976
+    },
+    {
+     "w": "and",
+     "start": 57.076,
+     "end": 57.213
+    },
+    {
+     "w": "pour",
+     "start": 57.213,
+     "end": 57.501
+    },
+    {
+     "w": "the",
+     "start": 57.501,
+     "end": 57.638
+    },
+    {
+     "w": "water",
+     "start": 57.638,
+     "end": 58.013
+    },
+    {
+     "w": "into",
+     "start": 58.013,
+     "end": 58.288
+    },
+    {
+     "w": "shallow",
+     "start": 58.288,
+     "end": 58.763
+    },
+    {
+     "w": "pools",
+     "start": 58.763,
+     "end": 59.251
+    },
+    {
+     "w": "in",
+     "start": 59.251,
+     "end": 59.338
+    },
+    {
+     "w": "its",
+     "start": 59.338,
+     "end": 59.513
+    },
+    {
+     "w": "shade",
+     "start": 59.513,
+     "end": 60.054
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "text": "On a clear night, the pools lose their heat straight up into the sky, and by dawn, they're ice.",
+   "start": 60.254,
+   "end": 66.198,
+   "words": [
+    {
+     "w": "on",
+     "start": 60.254,
+     "end": 60.347
+    },
+    {
+     "w": "a",
+     "start": 60.347,
+     "end": 60.447
+    },
+    {
+     "w": "clear",
+     "start": 60.447,
+     "end": 60.785
+    },
+    {
+     "w": "night",
+     "start": 60.785,
+     "end": 61.26
+    },
+    {
+     "w": "the",
+     "start": 61.335,
+     "end": 61.472
+    },
+    {
+     "w": "pools",
+     "start": 61.472,
+     "end": 61.997
+    },
+    {
+     "w": "lose",
+     "start": 61.997,
+     "end": 62.31
+    },
+    {
+     "w": "their",
+     "start": 62.31,
+     "end": 62.522
+    },
+    {
+     "w": "heat",
+     "start": 62.522,
+     "end": 62.822
+    },
+    {
+     "w": "straight",
+     "start": 62.822,
+     "end": 63.122
+    },
+    {
+     "w": "up",
+     "start": 63.122,
+     "end": 63.272
+    },
+    {
+     "w": "into",
+     "start": 63.272,
+     "end": 63.46
+    },
+    {
+     "w": "the",
+     "start": 63.46,
+     "end": 63.597
+    },
+    {
+     "w": "sky",
+     "start": 63.597,
+     "end": 64.41
+    },
+    {
+     "w": "and",
+     "start": 64.572,
+     "end": 64.71
+    },
+    {
+     "w": "by",
+     "start": 64.71,
+     "end": 64.947
+    },
+    {
+     "w": "dawn",
+     "start": 64.947,
+     "end": 65.385
+    },
+    {
+     "w": "they're",
+     "start": 65.435,
+     "end": 65.647
+    },
+    {
+     "w": "ice",
+     "start": 65.647,
+     "end": 66.198
+    }
+   ]
+  },
+  {
+   "id": "t_wall",
+   "text": "That's the shade wall.",
+   "start": 66.398,
+   "end": 67.786,
+   "words": [
+    {
+     "w": "that's",
+     "start": 66.433,
+     "end": 66.733
+    },
+    {
+     "w": "the",
+     "start": 66.733,
+     "end": 66.883
+    },
+    {
+     "w": "shade",
+     "start": 66.883,
+     "end": 67.308
+    },
+    {
+     "w": "wall",
+     "start": 67.308,
+     "end": 67.786
+    }
+   ],
+   "title": "shade wall"
+  },
+  {
+   "id": "carry",
+   "text": "Then you break up the ice, haul it into the pit, and bury it in straw.",
+   "start": 67.986,
+   "end": 72.276,
+   "words": [
+    {
+     "w": "then",
+     "start": 67.996,
+     "end": 68.146
+    },
+    {
+     "w": "you",
+     "start": 68.146,
+     "end": 68.296
+    },
+    {
+     "w": "break",
+     "start": 68.296,
+     "end": 68.533
+    },
+    {
+     "w": "up",
+     "start": 68.533,
+     "end": 68.683
+    },
+    {
+     "w": "the",
+     "start": 68.683,
+     "end": 68.833
+    },
+    {
+     "w": "ice",
+     "start": 68.833,
+     "end": 69.496
+    },
+    {
+     "w": "haul",
+     "start": 69.633,
+     "end": 69.908
+    },
+    {
+     "w": "it",
+     "start": 69.908,
+     "end": 69.983
+    },
+    {
+     "w": "into",
+     "start": 69.983,
+     "end": 70.246
+    },
+    {
+     "w": "the",
+     "start": 70.246,
+     "end": 70.383
+    },
+    {
+     "w": "pit",
+     "start": 70.383,
+     "end": 70.796
+    },
+    {
+     "w": "and",
+     "start": 70.871,
+     "end": 71.046
+    },
+    {
+     "w": "bury",
+     "start": 71.046,
+     "end": 71.446
+    },
+    {
+     "w": "it",
+     "start": 71.446,
+     "end": 71.546
+    },
+    {
+     "w": "in",
+     "start": 71.546,
+     "end": 71.708
+    },
+    {
+     "w": "straw",
+     "start": 71.708,
+     "end": 72.276
+    }
+   ]
+  },
+  {
+   "id": "drip",
+   "text": "But some of it still melts.",
+   "start": 72.476,
+   "end": 74.042,
+   "words": [
+    {
+     "w": "but",
+     "start": 72.476,
+     "end": 72.663
+    },
+    {
+     "w": "some",
+     "start": 72.663,
+     "end": 72.888
+    },
+    {
+     "w": "of",
+     "start": 72.888,
+     "end": 72.976
+    },
+    {
+     "w": "it",
+     "start": 72.976,
+     "end": 73.126
+    },
+    {
+     "w": "still",
+     "start": 73.126,
+     "end": 73.438
+    },
+    {
+     "w": "melts",
+     "start": 73.438,
+     "end": 74.042
+    }
+   ]
+  },
+  {
+   "id": "trench",
+   "text": "So you cut a trench in the floor. The meltwater drains away, and on the next cold night, it freezes again.",
+   "start": 74.242,
+   "end": 81.256,
+   "words": [
+    {
+     "w": "so",
+     "start": 74.267,
+     "end": 74.392
+    },
+    {
+     "w": "you",
+     "start": 74.392,
+     "end": 74.555
+    },
+    {
+     "w": "cut",
+     "start": 74.555,
+     "end": 74.755
+    },
+    {
+     "w": "a",
+     "start": 74.755,
+     "end": 74.867
+    },
+    {
+     "w": "trench",
+     "start": 74.867,
+     "end": 75.305
+    },
+    {
+     "w": "in",
+     "start": 75.305,
+     "end": 75.38
+    },
+    {
+     "w": "the",
+     "start": 75.38,
+     "end": 75.492
+    },
+    {
+     "w": "floor",
+     "start": 75.492,
+     "end": 76.392
+    },
+    {
+     "w": "the",
+     "start": 76.555,
+     "end": 76.705
+    },
+    {
+     "w": "meltwater",
+     "start": 76.705,
+     "end": 77.405
+    },
+    {
+     "w": "drains",
+     "start": 77.405,
+     "end": 77.892
+    },
+    {
+     "w": "away",
+     "start": 77.892,
+     "end": 78.592
+    },
+    {
+     "w": "and",
+     "start": 78.717,
+     "end": 78.83
+    },
+    {
+     "w": "on",
+     "start": 78.83,
+     "end": 78.93
+    },
+    {
+     "w": "the",
+     "start": 78.93,
+     "end": 79.017
+    },
+    {
+     "w": "next",
+     "start": 79.017,
+     "end": 79.355
+    },
+    {
+     "w": "cold",
+     "start": 79.355,
+     "end": 79.792
+    },
+    {
+     "w": "night",
+     "start": 79.792,
+     "end": 80.092
+    },
+    {
+     "w": "it",
+     "start": 80.142,
+     "end": 80.305
+    },
+    {
+     "w": "freezes",
+     "start": 80.305,
+     "end": 80.817
+    },
+    {
+     "w": "again",
+     "start": 80.817,
+     "end": 81.256
+    }
+   ]
+  },
+  {
+   "id": "persia",
+   "text": "People in Persia were running this loop by four hundred B.C., and eating frozen dessert in the middle of summer.",
+   "start": 81.456,
+   "end": 88.56,
+   "words": [
+    {
+     "w": "people",
+     "start": 81.456,
+     "end": 81.748
+    },
+    {
+     "w": "in",
+     "start": 81.748,
+     "end": 81.911
+    },
+    {
+     "w": "persia",
+     "start": 81.911,
+     "end": 82.448
+    },
+    {
+     "w": "were",
+     "start": 82.448,
+     "end": 82.636
+    },
+    {
+     "w": "running",
+     "start": 82.636,
+     "end": 83.023
+    },
+    {
+     "w": "this",
+     "start": 83.023,
+     "end": 83.261
+    },
+    {
+     "w": "loop",
+     "start": 83.261,
+     "end": 83.598
+    },
+    {
+     "w": "by",
+     "start": 83.598,
+     "end": 83.836
+    },
+    {
+     "w": "four",
+     "start": 83.836,
+     "end": 84.198
+    },
+    {
+     "w": "hundred",
+     "start": 84.198,
+     "end": 84.623
+    },
+    {
+     "w": "b.c",
+     "start": 84.623,
+     "end": 85.673
+    },
+    {
+     "w": "and",
+     "start": 85.836,
+     "end": 86.011
+    },
+    {
+     "w": "eating",
+     "start": 86.011,
+     "end": 86.436
+    },
+    {
+     "w": "frozen",
+     "start": 86.436,
+     "end": 87.023
+    },
+    {
+     "w": "dessert",
+     "start": 87.023,
+     "end": 87.548
+    },
+    {
+     "w": "in",
+     "start": 87.548,
+     "end": 87.636
+    },
+    {
+     "w": "the",
+     "start": 87.636,
+     "end": 87.723
+    },
+    {
+     "w": "middle",
+     "start": 87.723,
+     "end": 87.986
+    },
+    {
+     "w": "of",
+     "start": 87.986,
+     "end": 88.123
+    },
+    {
+     "w": "summer",
+     "start": 88.123,
+     "end": 88.56
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That pile of mud isn't a hut. It's a freezer with no power, no fuel, and no moving parts.",
+   "start": 88.76,
+   "end": 95.394,
+   "words": [
+    {
+     "w": "that",
+     "start": 88.768,
+     "end": 89.031
+    },
+    {
+     "w": "pile",
+     "start": 89.031,
+     "end": 89.381
+    },
+    {
+     "w": "of",
+     "start": 89.381,
+     "end": 89.531
+    },
+    {
+     "w": "mud",
+     "start": 89.531,
+     "end": 89.868
+    },
+    {
+     "w": "isn't",
+     "start": 89.868,
+     "end": 90.118
+    },
+    {
+     "w": "a",
+     "start": 90.118,
+     "end": 90.231
+    },
+    {
+     "w": "hut",
+     "start": 90.231,
+     "end": 90.993
+    },
+    {
+     "w": "it's",
+     "start": 91.118,
+     "end": 91.306
+    },
+    {
+     "w": "a",
+     "start": 91.306,
+     "end": 91.418
+    },
+    {
+     "w": "freezer",
+     "start": 91.418,
+     "end": 91.918
+    },
+    {
+     "w": "with",
+     "start": 91.918,
+     "end": 92.106
+    },
+    {
+     "w": "no",
+     "start": 92.106,
+     "end": 92.381
+    },
+    {
+     "w": "power",
+     "start": 92.381,
+     "end": 93.043
+    },
+    {
+     "w": "no",
+     "start": 93.156,
+     "end": 93.456
+    },
+    {
+     "w": "fuel",
+     "start": 93.456,
+     "end": 93.993
+    },
+    {
+     "w": "and",
+     "start": 94.043,
+     "end": 94.168
+    },
+    {
+     "w": "no",
+     "start": 94.168,
+     "end": 94.443
+    },
+    {
+     "w": "moving",
+     "start": 94.443,
+     "end": 94.781
+    },
+    {
+     "w": "parts",
+     "start": 94.781,
+     "end": 95.394
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 95.594,
+   "end": 96.6,
+   "words": [
+    {
+     "w": "and",
+     "start": 95.598,
+     "end": 95.798
+    },
+    {
+     "w": "that's",
+     "start": 95.798,
+     "end": 96.148
+    },
+    {
+     "w": "how",
+     "start": 96.148,
+     "end": 96.6
+    }
+   ]
+  }
+ ]
+}

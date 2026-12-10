@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+out/
+*.pyc
+__pycache__/
+.DS_Store
+episodes/*/build/frames/
+ref/
+blender/tex/
+episodes/*/build/bl/
+episodes/*/build/log/

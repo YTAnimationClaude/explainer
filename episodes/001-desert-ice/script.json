@@ -1,0 +1,37 @@
+{
+  "title": "Free Ice in the Desert",
+  "voice": { "engine": "kokoro", "name": "am_michael", "speed": 0.9, "gap": 0.2 },
+  "lines": [
+    { "id": "hook",     "text": "If you dig a pit in the desert and fill it with ice, you already have a freezer." },
+    { "id": "melt",     "text": "But by noon, the sun has turned it all into a puddle." },
+    { "id": "dome",     "text": "So you build a dome over it, sixty feet tall, with walls six feet thick." },
+    { "id": "t_dome",   "text": "That's the ice house.", "title": "ice house" },
+
+    { "id": "mud",      "text": "But plain mud soaks up the heat, and crumbles in the rain." },
+    { "id": "mix",      "text": "So you mix it with lime, ash, egg whites, and goat hair." },
+    { "id": "hard",     "text": "It sets as hard as rock, and heat barely gets through." },
+    { "id": "t_sarooj", "text": "That's sarooj.", "say": "That's [sarooj](/sɑɹˈuʤ/).", "title": "sarooj" },
+
+    { "id": "warm",     "text": "But the air inside still warms up." },
+    { "id": "hole",     "text": "So you leave a hole at the very top." },
+    { "id": "air",      "text": "Hot air rises out, and cold air sinks into the pit and stays there." },
+    { "id": "t_vent",   "text": "That's the vent.", "title": "vent" },
+
+    { "id": "dry",      "text": "But you still need ice, and there's no water for miles." },
+    { "id": "tunnel",   "text": "So you dig a tunnel from the mountains, sloping just enough for water to run downhill, under the desert, all the way to you." },
+    { "id": "t_qanat",  "text": "That's the qanat.", "say": "That's the [qanat](/kɑnˈɑt/).", "title": "qanat" },
+
+    { "id": "hot",      "text": "But the water won't freeze. The days are far too hot." },
+    { "id": "wall",     "text": "So you build a long wall, and pour the water into shallow pools in its shade." },
+    { "id": "night",    "text": "On a clear night, the pools lose their heat straight up into the sky, and by dawn, they're ice." },
+    { "id": "t_wall",   "text": "That's the shade wall.", "title": "shade wall" },
+
+    { "id": "carry",    "text": "Then you break up the ice, haul it into the pit, and bury it in straw." },
+    { "id": "drip",     "text": "But some of it still melts." },
+    { "id": "trench",   "text": "So you cut a trench in the floor. The meltwater drains away, and on the next cold night, it freezes again." },
+
+    { "id": "persia",   "text": "People in Persia were running this loop by four hundred B.C., and eating frozen dessert in the middle of summer." },
+    { "id": "reframe",  "text": "That pile of mud isn't a hut. It's a freezer with no power, no fuel, and no moving parts." },
+    { "id": "loop",     "text": "And that's how," }
+  ]
+}
