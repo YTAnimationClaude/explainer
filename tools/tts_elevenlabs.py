@@ -10,7 +10,10 @@ Usage:
   .venv/bin/python tools/tts_elevenlabs.py episodes/<ep> --confirmed  # calls the API (billed)
 
 The API key is read from the ELEVENLABS_API_KEY environment variable or from
-a line `ELEVENLABS_API_KEY=...` in .env at the repo root (not committed).
+a line `ELEVENLABS_API_KEY=...` in .env at the repo root (not committed). With
+neither, a placeholder is sent: the channel's cloud environment ("youtube-god")
+has a network proxy that puts the real key on the request, as in the other
+channel repos.
 
 Voice and settings come from `voice_paid` in script.json:
   {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_multilingual_v2", "speed": 1.0, "gap": 0.2}
@@ -68,6 +71,9 @@ def call(method, path, key, body=None):
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
         detail = e.read().decode("utf-8", "replace")[:400]
+        if e.code == 401:
+            raise SystemExit("ElevenLabs refused the key (HTTP 401). Run this in the cloud environment that supplies the key, "
+                             "or put ELEVENLABS_API_KEY=... in .env at the repo root (it is not committed).")
         raise SystemExit(f"ElevenLabs {method} {path.split('?')[0]} failed: HTTP {e.code} {detail}")
 
 
@@ -142,9 +148,9 @@ def main():
     if not args.confirmed:
         print("Dry run: nothing was sent. This voice is paid; run with --confirmed only after the channel owner says yes for this episode.")
         return
-    key = api_key()
-    if not key:
-        raise SystemExit("No API key. Put ELEVENLABS_API_KEY=... in .env at the repo root (it is not committed).")
+    # With no key of our own, send a placeholder: in the channel's cloud environment the network
+    # proxy swaps in the real key. Anywhere else ElevenLabs answers 401 and nothing is billed.
+    key = api_key() or "proxy-injected"
 
     import numpy as np
     import soundfile as sf

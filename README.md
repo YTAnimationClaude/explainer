@@ -82,7 +82,7 @@ Two rules keep the ink lines from flickering: nothing may lie exactly on another
 **Rule: free voice first, paid voice only after confirmation.** Every episode is made and reviewed with Kokoro. The paid ElevenLabs voice is used only after the channel owner confirms it for that episode (see `CLAUDE.md`).
 
 - **Free (default):** Kokoro, `tools/tts_kokoro.py`, voice `am_michael`. Change `voice.name` in `script.json` (e.g. `am_fenrir`, `am_puck`, `af_heart`, `bm_george`).
-- **Paid (after confirmation):** ElevenLabs, `tools/tts_elevenlabs.py`, voice **Jarnathan**, set under `voice_paid` in `script.json`. The key goes in `.env` as `ELEVENLABS_API_KEY=...` (not committed).
+- **Paid (after confirmation):** ElevenLabs, `tools/tts_elevenlabs.py`, voice **Jarnathan**, set under `voice_paid` in `script.json`. No key is stored in the repo: run it in a cloud session in the `youtube-god` environment, whose network proxy supplies the key, or put `ELEVENLABS_API_KEY=...` in `.env` (not committed) to run it on a computer.
 
 ```bash
 .venv/bin/python tools/tts_elevenlabs.py episodes/001-desert-ice
