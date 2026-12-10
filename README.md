@@ -6,7 +6,7 @@ Cutaway-diorama explainer Shorts, built from scratch: **script → Kokoro voice 
 - `docs/ideas.md` — five video ideas
 - `channel/` — channel name, description, profile picture, banner
 - `episodes/001-desert-ice/` — first episode ("Free Ice in the Desert")
-- `out/001-desert-ice.mp4` — the finished render (not committed; rebuild with the commands below)
+- `videos/001-desert-ice.mp4` — the finished episode 1, ready to upload (1080×1920, 96.8 s). New renders land in `out/` (not committed); copy a finished one into `videos/`.
 
 ## Make a video
 
