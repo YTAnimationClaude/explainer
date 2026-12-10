@@ -10,3 +10,4 @@ blender/tex/
 episodes/*/build/bl/
 episodes/*/build/log/
 .env
+episodes/*/build/elevenlabs/

@@ -16,7 +16,8 @@ environment whose network proxy puts the real key on the request (probably
 the one named "youtube-god"; not verified yet).
 
 Voice and settings come from `voice_paid` in script.json:
-  {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_multilingual_v2", "speed": 1.0, "gap": 0.2}
+  {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_v4", "gap": 0.2}
+Optional: "stability", "similarity", "speed" (sent only when set).
 A line may carry `say_paid` to change what this voice is given to read
 (Kokoro's `say` phoneme markup is not understood by ElevenLabs).
 
@@ -25,6 +26,7 @@ build/timing.kokoro.json before they are replaced.
 """
 import argparse
 import base64
+import hashlib
 import json
 import os
 import shutil
@@ -139,7 +141,7 @@ def main():
     script = json.loads((ep / "script.json").read_text())
     cfg = script.get("voice_paid") or {}
     name = cfg.get("name", "Jarnathan")
-    model = cfg.get("model", "eleven_multilingual_v2")
+    model = cfg.get("model", "eleven_v4")
     gap = float(cfg.get("gap", 0.2))
     texts = [line.get("say_paid", line["text"]) for line in script["lines"]]
     n_chars = sum(len(t) for t in texts)
@@ -156,18 +158,32 @@ def main():
     import soundfile as sf
 
     voice_id, voice_name = find_voice(key, name)
-    settings = {"stability": float(cfg.get("stability", 0.5)), "similarity_boost": float(cfg.get("similarity", 0.75)),
-                "speed": float(cfg.get("speed", 1.0))}
+    # only what script.json sets is sent; otherwise the voice's own defaults apply
+    settings = {api: float(cfg[name]) for name, api in (("stability", "stability"), ("similarity", "similarity_boost"), ("speed", "speed")) if name in cfg}
+    stitch = model.startswith(("eleven_multilingual_v2", "eleven_turbo", "eleven_flash"))  # models known to take previous/next text
 
+    cache = ep / "build" / "elevenlabs"
+    cache.mkdir(parents=True, exist_ok=True)
+    billed = 0
     audio_parts, lines_out, t = [], [], 0.05
     audio_parts.append(np.zeros(int(t * SR), dtype=np.float32))
     for i, (line, say) in enumerate(zip(script["lines"], texts)):
-        body = {"text": say, "model_id": model, "voice_settings": settings}
-        if i > 0:
+        body = {"text": say, "model_id": model}
+        if settings:
+            body["voice_settings"] = settings
+        if stitch and i > 0:
             body["previous_text"] = " ".join(texts[max(0, i - 2):i])
-        if i + 1 < len(texts):
+        if stitch and i + 1 < len(texts):
             body["next_text"] = texts[i + 1]
-        res = call("POST", f"/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128", key, body)
+        # each line's answer is kept, so a second run (after a crash, or to change one line) only pays for what changed
+        h = hashlib.sha1(json.dumps([voice_id, body], sort_keys=True).encode()).hexdigest()[:16]
+        kept = cache / f"{line['id']}-{h}.json"
+        if kept.exists():
+            res = json.loads(kept.read_text())
+        else:
+            res = call("POST", f"/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128", key, body)
+            kept.write_text(json.dumps(res))
+            billed += len(say)
         a = decode(base64.b64decode(res["audio_base64"]))
 
         idx = np.where(np.abs(a) > 0.012)[0]
@@ -209,11 +225,12 @@ def main():
         if (build / cur).exists() and not (build / keep).exists():
             shutil.copy2(build / cur, build / keep)
     sf.write(build / "voice.wav", audio, SR)
-    timing = {"title": script.get("title"), "voice": f"elevenlabs:{voice_name}", "speed": settings["speed"],
+    timing = {"title": script.get("title"), "voice": f"elevenlabs:{voice_name}", "model": model, "speed": float(cfg.get("speed", 1.0)),
               "duration": round(len(audio) / SR, 3), "lines": lines_out}
     (build / "timing.json").write_text(json.dumps(timing, indent=1))
     n = sum(len(l["words"]) for l in lines_out)
     print(f"\n{n} words, {timing['duration']:.1f}s, {n / timing['duration'] * 60:.0f} wpm -> {build / 'voice.wav'}")
+    print(f"Characters sent to ElevenLabs in this run: {billed} (the rest came from build/elevenlabs/).")
     print("Word timings changed: re-render the picture (tools/blender-frames.sh) before encoding.")
 
 

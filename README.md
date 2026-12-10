@@ -82,13 +82,15 @@ Two rules keep the ink lines from flickering: nothing may lie exactly on another
 **Rule: free voice first, paid voice only after confirmation.** Every episode is made and reviewed with Kokoro. The paid ElevenLabs voice is used only after the channel owner confirms it for that episode (see `CLAUDE.md`).
 
 - **Free (default):** Kokoro, `tools/tts_kokoro.py`, voice `am_michael`. Change `voice.name` in `script.json` (e.g. `am_fenrir`, `am_puck`, `af_heart`, `bm_george`).
-- **Paid (after confirmation):** ElevenLabs, `tools/tts_elevenlabs.py`, voice **Jarnathan**, set under `voice_paid` in `script.json`. No key is stored in the repo: run it in a cloud session in the environment whose network proxy supplies the key (probably `youtube-god`; not verified yet), or put `ELEVENLABS_API_KEY=...` in `.env` (not committed) to run it on a computer.
+- **Paid (after confirmation):** ElevenLabs, `tools/tts_elevenlabs.py`, voice **Jarnathan - Confident and Versatile**, model **Eleven v4** (`eleven_v4`), set under `voice_paid` in `script.json`.
 
 ```bash
 .venv/bin/python tools/tts_elevenlabs.py episodes/001-desert-ice
 ```
 
-That is a dry run: it prints how many characters would be billed and sends nothing. Adding `--confirmed` makes the billed call. It writes the same `voice.wav` + `timing.json` (the Kokoro files are kept as `voice.kokoro.wav` / `timing.kokoro.json`). The word timings change, so the picture has to be re-rendered afterwards. This script has not been run against the live API yet.
+That is a dry run: it prints how many characters would be billed and sends nothing. Adding `--confirmed` makes the billed call. It writes the same `voice.wav` + `timing.json` (the Kokoro files are kept as `voice.kokoro.wav` / `timing.kokoro.json`). Each line's answer is kept in `build/elevenlabs/` (not committed), so running again only pays for lines whose text or settings changed. The word timings change, so the picture has to be re-rendered afterwards.
+
+The key is not in the repo. On a computer, save it once with `bash tools/save_key.sh` (typed hidden, written to `.env`, which git ignores). In the channel's cloud environment the network proxy supplies it instead (not verified for this repo).
 
 ## Not done yet
 

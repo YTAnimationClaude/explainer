@@ -1,7 +1,7 @@
 {
   "title": "Free Ice in the Desert",
   "voice": { "engine": "kokoro", "name": "am_michael", "speed": 0.9, "gap": 0.2 },
-  "voice_paid": {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_multilingual_v2", "speed": 1.0, "gap": 0.2},
+  "voice_paid": {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_v4", "gap": 0.2},
   "lines": [
     { "id": "hook",     "text": "If you dig a pit in the desert and fill it with ice, you already have a freezer." },
     { "id": "melt",     "text": "But by noon, the sun has turned it all into a puddle." },
