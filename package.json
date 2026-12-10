@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Cutaway-diorama explainer shorts: script -> Kokoro voice -> 3D toon render -> vertical MP4",
+  "description": "Cutaway-diorama explainer shorts: script -> voice (free Kokoro first) -> Blender toon render -> vertical MP4",
   "scripts": {
-    "voice": "node tools/voice.mjs",
+    "voice": ".venv/bin/python tools/tts_kokoro.py",
     "render": "node tools/render.mjs",
     "preview": "node tools/serve.mjs"
   },

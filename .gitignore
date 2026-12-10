@@ -9,3 +9,4 @@ ref/
 blender/tex/
 episodes/*/build/bl/
 episodes/*/build/log/
+.env

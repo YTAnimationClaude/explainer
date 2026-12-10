@@ -1,6 +1,6 @@
 # explainer
 
-Cutaway-diorama explainer Shorts, built from scratch: **script → Kokoro voice → 3D toon render → vertical MP4**.
+Cutaway-diorama explainer Shorts, built from scratch: **script → voice (free Kokoro first) → Blender toon render → vertical MP4**.
 
 - `docs/style-guide.md` — the format, studied from the reference videos
 - `docs/ideas.md` — five video ideas
@@ -79,8 +79,16 @@ Two rules keep the ink lines from flickering: nothing may lie exactly on another
 
 ## Voices
 
-Kokoro is the default (`am_michael`; change `voice.name` in `script.json` — e.g. `am_fenrir`, `am_puck`, `af_heart`, `bm_george`).
-ElevenLabs is **not** wired in and nothing here calls it. If it is approved later, it only needs a second script that writes the same `voice.wav` + `timing.json`.
+**Rule: free voice first, paid voice only after confirmation.** Every episode is made and reviewed with Kokoro. The paid ElevenLabs voice is used only after the channel owner confirms it for that episode (see `CLAUDE.md`).
+
+- **Free (default):** Kokoro, `tools/tts_kokoro.py`, voice `am_michael`. Change `voice.name` in `script.json` (e.g. `am_fenrir`, `am_puck`, `af_heart`, `bm_george`).
+- **Paid (after confirmation):** ElevenLabs, `tools/tts_elevenlabs.py`, voice **Jarnathan**, set under `voice_paid` in `script.json`. The key goes in `.env` as `ELEVENLABS_API_KEY=...` (not committed).
+
+```bash
+.venv/bin/python tools/tts_elevenlabs.py episodes/001-desert-ice
+```
+
+That is a dry run: it prints how many characters would be billed and sends nothing. Adding `--confirmed` makes the billed call. It writes the same `voice.wav` + `timing.json` (the Kokoro files are kept as `voice.kokoro.wav` / `timing.kokoro.json`). The word timings change, so the picture has to be re-rendered afterwards. This script has not been run against the live API yet.
 
 ## Not done yet
 
