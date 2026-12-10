@@ -11,9 +11,9 @@ Usage:
 
 The API key is read from the ELEVENLABS_API_KEY environment variable or from
 a line `ELEVENLABS_API_KEY=...` in .env at the repo root (not committed). With
-neither, a placeholder is sent: the channel's cloud environment ("youtube-god")
-has a network proxy that puts the real key on the request, as in the other
-channel repos.
+neither, a placeholder is sent: the other channel repos run in a cloud
+environment whose network proxy puts the real key on the request (probably
+the one named "youtube-god"; not verified yet).
 
 Voice and settings come from `voice_paid` in script.json:
   {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_multilingual_v2", "speed": 1.0, "gap": 0.2}
