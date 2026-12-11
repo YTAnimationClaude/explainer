@@ -19,7 +19,7 @@ export function build({ ui, T }) {
 
     label('l-atl', 'Atlantic', [-35.0, 4.2, CUT], 0.3, T('long') - 0.15, 'mid');
     big('n-km', '13,000 km', { x: 0.5, y: 0.12 }, T('long', 'thirteen') - 0.1, T('cut') - 0.1, 0.95);
-    label('l-sa', 'South America', [MAPX + 6.5, -9.0, CUT], T('long', 'south') - 0.1, T('cut') - 0.1, 'mid');
+    label('l-sa', 'South America', [MAPX + 7.0, -19.0, CUT], T('long', 'south') - 0.1, T('cut') - 0.1, 'mid');
     label('l-panama', 'Panama', [MAPX - 1.5, 6.6, CUT], T('cut', 'narrowest') - 0.1, T('hills') - 0.15, 'mid', -4);
     label('l-atl2', 'Atlantic', [MAPX + 8.5, 9.5, CUT], T('long', 'way') - 0.1, T('hills') - 0.15, 'small');
     label('l-pac2', 'Pacific', [MAPX - 9.0, -1.0, CUT], T('long', 'way') - 0.1, T('hills') - 0.15, 'small');
