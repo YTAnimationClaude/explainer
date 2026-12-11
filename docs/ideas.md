@@ -13,6 +13,9 @@ can see what is solid and what is folklore; where a claim is disputed, the scrip
 idea or a script. Write from what is widely known, keep the `?` marks, and move on to making the video.
 
 ## Made
+### The Pyramid's Secret Tricks (`episodes/004-pyramid-tricks`)
+Approved 11 Dec 2026, scheduled 12 Dec 03:00 (idea K of round 3 below).
+
 ### Venice Stands on a Forest (`episodes/003-venice-forest`)
 Approved 11 Dec 2026 (idea H of round 2 below).
 
@@ -24,7 +27,70 @@ Published 11 Dec 2026 (idea A of the December list below).
 - **Chain:** melts by noon → dome (ice house) → mud crumbles → sarooj mortar → warm air → vent → no water → qanat tunnel → too hot to freeze → shade wall + night sky → straw → melt trench.
 - **Payoff:** running by 400 BC; frozen dessert in summer. "A freezer with no power, no fuel, no moving parts."
 
-## Next episode: round 3 (11 Dec 2026)
+## Next episode: round 4 (11 Dec 2026)
+
+Five new candidates. ✔ = widely documented, ? = popular figure or disputed. Still waiting from earlier rounds:
+L beehive, M weaver nest, N nautilus, O Great Wall (round 3) and F spider, G castle, I termites, J mole (round 2).
+
+### P. The City Under Your Feet (Derinkuyu)
+- **Hook:** "If you dig a cellar in soft rock, you already have a hiding place."
+- **Chain:**
+  - But raiders keep coming → so you dig deeper and deeper, floor under floor, with stables, kitchens and churches. ✔ (Cappadocia, Turkey)
+  - But deep down you can't breathe → so you cut air shafts straight down from the surface. ✔
+  - But the raiders follow you in → so you roll a giant stone wheel across the tunnel, and it only moves from the inside. ✔
+- **Payoff:** room for about 20,000 people and their animals ?, and it was rediscovered in 1963 when a man knocked down a wall in his house and found a tunnel behind it. ✔ (popular story) Reframe: "That cellar isn't a cellar. It's a city upside down."
+- **Cutaway:** a hill sliced open, floor after floor going down, the rolling stone doors and the air shafts.
+- **Cost:** rooms are carved boxes in the soil face (episode 1's soil kit); the stone wheel is a cylinder.
+- **Engaging because:** a hidden city found behind a wall; the deepest cutaway we could draw.
+
+### Q. The Colosseum's Secret Elevators
+- **Hook:** "If you want to show a fight to a whole city, you already have an arena."
+- **Chain:**
+  - But a lion walking in from a gate is boring → so you hide it under the floor and lift it up through a trapdoor in a wooden elevator. ✔ (the hypogeum)
+  - But 50,000 people bake in the sun → so sailors stretch a giant cloth roof over the top. ✔ (the velarium)
+  - But 50,000 people can't get out through one door → so you build 80 numbered entrances, and everyone has a ticket for theirs. ✔
+- **Payoff:** people say the arena was even flooded for small sea battles. ? Reframe: "That Colosseum isn't a stadium. It's a giant stage machine."
+- **Cutaway:** the arena sliced through the floor: tunnels, cages, the lift coming up, the cloth roof above.
+- **Cost:** a big ring of arches (one arch repeated) plus a lion figure.
+- **Engaging because:** a famous place with a hidden basement full of animals.
+
+### R. The Dam That Needed a Fridge
+- **Hook:** "If you want to stop a giant river, you already have a wall of concrete."
+- **Chain:**
+  - But while you build it the river is still in the way → so you blast tunnels through the canyon walls and send the river around. ✔ (Hoover Dam)
+  - But the water pushes hardest at the bottom → so you make the wall much thicker at the bottom and curve it into the canyon. ✔
+  - But setting concrete gets hot and cracks → so you pour it in blocks with cold-water pipes running through them. ✔
+- **Payoff:** without the pipes, people say the concrete would have taken about 125 years to cool down. ? Reframe: "That dam isn't a wall. It's a fridge full of concrete."
+- **Cutaway:** the dam sliced through: blocks, cooling pipes, the diversion tunnels, the lake behind.
+- **Cost:** a curved wall, a canyon (hill curtains), water from episodes 2–3.
+- **Engaging because:** a huge number and the surprising problem of "concrete gets hot".
+
+### S. The Camel's Hump Isn't Water
+- **Hook:** "If you live in the desert, you already have plenty of sand and no water."
+- **Chain:**
+  - But you need energy for long walks → so you store fat in a hump on your back, not water. ✔ (myth-buster)
+  - But you lose water every time you breathe out → so your nose catches the damp air and takes the water back. ✔ (simplified)
+  - But the sand blows in your face → so you get three eyelids and nostrils you can shut. ✔
+- **Payoff:** a thirsty camel can drink about 100 litres of water in ten minutes. ✔ (some sources say more) Reframe: "That hump isn't a water tank. It's a packed lunch."
+- **Cutaway:** a camel sliced open like an X-ray: hump fat, nose, the water going in.
+- **Cost:** a new camel figure (the jointed legs from `animals.py`); desert kit from episodes 1 and 4.
+- **Engaging because:** it busts a myth almost everyone believes.
+
+### T. The Woodpecker's Crash Helmet
+- **Hook:** "If you're a bird and you want the bugs inside a tree, you already have a hammer: your face."
+- **Chain:**
+  - But hitting wood thousands of times a day would shake your brain → so your skull is spongy bone that soaks up the hits. ✔ (simplified; scientists still argue how much it helps ?)
+  - But the bugs hide deep in their tunnels → so your tongue is so long it wraps all the way around your skull, and its tip has barbs. ✔
+  - But you need to hold on while you hammer → so you grip with two toes forward, two back, and lean on your stiff tail. ✔
+- **Payoff:** a woodpecker can peck about 20 times a second. ✔ Reframe: "That beak isn't a beak. It's a jackhammer with a seatbelt."
+- **Cutaway:** a tree trunk and the bird's head sliced open, with the tongue looping around the skull.
+- **Cost:** a woodpecker figure and a tree in section.
+- **Engaging because:** the tongue wrapped around the skull is a "that can't be real" image.
+
+### My pick (round 4)
+**P (the hidden city)** for the cutaway and the story, or **Q (Colosseum)** for reach. **S (camel)** reuses the most.
+
+## Still waiting: round 3 (11 Dec 2026)
 
 Five new candidates, same engaging-first rule. ✔ = widely documented, ? = popular figure or disputed (no source lookup: owner's rule above).
 Round 2's F (underwater spider), G (castle), I (termites) and J (mole) are still waiting below.
