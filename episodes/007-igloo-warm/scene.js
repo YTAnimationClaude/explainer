@@ -16,7 +16,7 @@ export function build({ ui, T }) {
     const big = (key, html, where, t0, t1, s = 1) => { const k = popWin(t, t0, t1, 0.35); if (k > 0) ui.tag(key, html, where, { cls: 'big', s: k * s }); };
 
     label('l-place', 'the Arctic', { x: 0.5, y: 0.1 }, 0.2, T('hook', 'have') - 0.1, 'mid');
-    label('l-freeze', 'freezing', [-7.5, 4.6, CUT], T('cold', 'freezing') - 0.1, T('cold', 'so') - 0.1, 'mid', -4);
+    label('l-freeze', 'freezing', { x: 0.5, y: 0.14 }, T('cold', 'freezing') - 0.1, T('cold', 'so') - 0.1, 'mid', -4);
     label('l-trapped', 'trapped air', [-3.7, 3.1, CUT + 0.1], T('air', 'trapped') - 0.1, T('air', 'best') - 0.4, 'mid');
 
     stamp('x-fall', ICON.x, [0, HD + 2.2, CUT], T('build', 'fall') - 0.1, T('spiral') - 0.1, 1.0);
@@ -30,8 +30,8 @@ export function build({ ui, T }) {
     label('l-rises', 'warm air rises', [-0.6, 4.0, CUT + 0.4], T('bench', 'warm') - 0.1, T('bench', 'hole') - 0.1, 'mid');
     label('l-vent', 'air hole', [1.9, HD + 1.6, CUT], T('bench', 'hole') - 0.1, T('t_bench') - 0.1, 'mid', -4);
 
-    big('n-out', '−40°C', [-9.0, 8.0, CUT], T('payoff', 'minus') - 0.1, T('reframe') - 0.1, 0.9);
-    label('l-out', 'outside', [-9.0, 6.4, CUT], T('payoff', 'outside') - 0.1, T('reframe') - 0.1, 'mid');
+    big('n-out', '−40°C', { x: 0.5, y: 0.11 }, T('payoff', 'minus') - 0.1, T('reframe') - 0.1, 0.9);
+    label('l-out', 'outside', { x: 0.5, y: 0.18 }, T('payoff', 'outside') - 0.1, T('reframe') - 0.1, 'mid');
     big('n-in', '≈ 0°C', [0.4, 3.3, CUT + 0.4], T('payoff', 'zero') - 0.1, T('reframe') - 0.1, 0.8);
     label('l-in', 'inside', [0.4, 4.6, CUT + 0.4], T('payoff', 'inside') - 0.1, T('reframe') - 0.1, 'mid');
   }
