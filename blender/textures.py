@@ -117,4 +117,8 @@ if __name__ == '__main__':
     ice('ice_front2', (216, 242, 254), (180, 225, 248), 2)
     ice('ice_side', (191, 229, 250), (157, 210, 241), 3)
     ice('ice_top', (245, 252, 255), (230, 246, 254), 4, shine=False)
+    # episode 002: grass, the stick weave of the lodge and dam, and the mud plaster
+    marks('grass', (255, 255, 255, 255), (96, 150, 70, 120), 21, count=60, ring=0.0, length=6, vertical=True, width=2.2)
+    marks('sticks', (255, 255, 255, 255), (70, 40, 20, 150), 22, count=46, ring=0.12, length=34, vertical=False, width=2.4, fill=(255, 230, 190, 90))
+    flecks('plaster', (255, 255, 255, 255), 23, count=120)
     print('textures ->', OUT)
