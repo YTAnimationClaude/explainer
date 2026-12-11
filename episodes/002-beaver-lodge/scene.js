@@ -34,8 +34,9 @@ export function build({ ui, T }) {
     // ---------- the wolf walks in; then the only door is underwater
     stamp('x-land', ICON.x, [LAND[0], LAND[1] + 1.6, LAND[2]], T('wolf', 'in') - 0.1, T('door', 'only') - 0.1, 0.9);
     stamp('ok-land', ICON.check, [LAND[0], LAND[1] + 1.6, LAND[2]], T('door', 'only'), T('breath') + 0.4, 0.9, 0);
-    label('l-door', 'underwater door ↓', [DOOR[0] + 1.6, 0.0, DOOR[2]], T('door', 'underwater') - 0.1, T('t_door') + 1.2, 'mid');
-    stamp('bubbles', BUBBLES, [-17.0, -0.2, 4.6], T('breath', 'hold') - 0.1, T('t_door') - 0.2, 0.9, 0);
+    label('l-door', 'underwater door ↓', [DOOR[0] - 2.2, 0.0, DOOR[2]], T('door', 'underwater') - 0.1, T('breath') - 0.1, 'mid');
+    label('l-door2', 'underwater door ↓', [DOOR[0] - 2.2, 0.0, DOOR[2]], T('t_door') - 0.1, T('t_door') + 1.2, 'mid');
+    stamp('bubbles', BUBBLES, [-18.6, 1.4, 4.6], T('breath', 'hold') - 0.1, T('t_door') - 0.2, 1.8, 0);
 
     // ---------- winter: the ice could seal the door
     label('l-ice', 'ice', [-6.0, -3.0, CUT + 0.1], T('freeze', 'ice') - 0.1, T('dam') - 0.1, 'mid');
@@ -71,7 +72,7 @@ export function build({ ui, T }) {
     // ---------- the pantry
     stamp('x-eat', ICON.x, { x: 0.5, y: 0.3 }, T('ice', 'nothing') - 0.1, T('cache') - 0.2, 0.9);
     label('l-eat', 'nothing to eat', { x: 0.5, y: 0.37 }, T('ice', 'nothing'), T('cache') - 0.2, 'mid');
-    stamp('fridge', FRIDGE, [2.2, 0.4, CUT + 0.3], T('cache', 'fridge') - 0.2, T('t_cache') - 0.3, 0.9, 6);
+    stamp('fridge', FRIDGE, [2.2, 0.8, CUT + 0.3], T('cache', 'fridge') - 0.2, T('t_cache') - 0.3, 1.7, 6);
     label('l-cold', 'cold water keeps them fresh', { x: 0.5, y: 0.3 }, T('cache', 'cold') - 0.1, T('grab') - 0.1, 'small');
 
     // ---------- payoff: the longest dam
@@ -81,9 +82,9 @@ export function build({ ui, T }) {
     stamp('sat', SAT, { x: 0.78, y: 0.12 }, T('payoff', 'satellite') - 0.2, T('reframe') - 0.1, 1, -12);
 
     // ---------- reframe: the fortress, named part by part
-    label('r-moat', 'moat', [6.5, 0.6, CUT + 0.1], T('reframe', 'moat') - 0.1, LOOP - 0.1, 'mid');
-    label('r-pantry', 'pantry', [3.4, 2.4, CUT + 0.4], T('reframe', 'pantry') - 0.1, LOOP - 0.1, 'mid');
-    label('r-door', 'underwater door ↓', [DOOR[0] + 1.6, 0.4, DOOR[2]], T('reframe', 'underwater') - 0.1, LOOP - 0.1, 'mid');
+    label('r-moat', 'moat', [8.0, 0.6, CUT + 0.1], T('reframe', 'moat') - 0.1, LOOP - 0.1, 'mid');
+    label('r-pantry', 'pantry', [1.8, 2.6, CUT + 0.4], T('reframe', 'pantry') - 0.1, LOOP - 0.1, 'mid');
+    label('r-door', 'underwater door ↓', [DOOR[0] - 2.2, 0.2, DOOR[2]], T('reframe', 'underwater') - 0.1, LOOP - 0.1, 'mid');
   }
 
   return {
