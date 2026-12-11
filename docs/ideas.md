@@ -3,15 +3,93 @@
 All of them fit the chain: *If you… you already have… But… So you… That's the ___ … And that's how.*
 Each is a real system with a strong cutaway view, checked against the channel promise: simple stuff, clever systems (ancient engineering, animal builders, low-tech ideas that still work).
 
-Fact marks: ✔ checked against a source (listed under each idea) · ? not confirmed, keep out of the script or check again before scripting.
+Fact marks: ✔ checked against a source (listed under each idea) · ? popular claim, not confirmed.
+
+**Owner's rule (11 Dec 2026): engaging first.** The owner said strict accuracy should not block a good idea: the popular,
+simplified version of a story is fine, and `?` claims may go in the script. They are still marked here, so the owner
+can see what is solid and what is folklore; where a claim is disputed, the script can say "people say" or "scientists think".
 
 ## Made
+### The Beaver's Front Door (`episodes/002-beaver-lodge`)
+Published 11 Dec 2026 (idea A of the December list below).
+
 ### Free Ice in the Desert (`episodes/001-desert-ice`)
 - **Hook:** "If you dig a pit in the desert and fill it with ice, you already have a freezer."
 - **Chain:** melts by noon → dome (ice house) → mud crumbles → sarooj mortar → warm air → vent → no water → qanat tunnel → too hot to freeze → shade wall + night sky → straw → melt trench.
 - **Payoff:** running by 400 BC; frozen dessert in summer. "A freezer with no power, no fuel, no moving parts."
 
-## Next episode: five candidates (December 2026)
+## Next episode: five more engaging candidates (December 2026, round 2)
+
+Picked for a stronger "wait, what?" factor: danger, gross-out, records and a payoff you would repeat to a friend.
+In this round ✔ means a well-documented fact, written from what is widely known; no sources are listed yet. The chosen idea gets its sources looked up before the script is written.
+
+### F. The Spider That Lives Underwater
+- **Hook:** "If you're a spider and you hunt in a pond, you already have plenty to eat."
+- **Chain:**
+  1. But you can't breathe underwater → so you trap air in the hairs on your belly and carry it down. **That's the scuba tank.** ✔
+  2. But one bubble runs out fast → so you spin a silk tent under a water plant and fill it, bubble by bubble. **That's the diving bell.** ✔
+  3. But the air inside goes stale → the bubble pulls fresh oxygen out of the water by itself, like a gill. **That's the gill.** ✔
+  4. But your prey slips away in the water → so you drag it into the bell and eat in the dry. **That's the dining room.** ✔
+  5. But eggs would drown → so you lay them inside the bell too. **That's the nursery.** ✔
+- **Payoff:** with its bubble-gill it only has to go up for fresh air about once a day. ✔ Reframe: "That bubble isn't an accident. It's a house that breathes for you."
+- **Cutaway:** a pond in section with the silver bell glinting under a water plant. Reuses episode 2's water, ice-free.
+- **Cost:** a new spider figure (8 jointed legs: the Leg class from `animals.py` fits).
+- **Engaging because:** a spider that lives in a bubble is a "that can't be real" fact.
+
+### G. The Castle That Fights Back
+- **Hook:** "If you build a stone wall on top of a hill, you already have a castle."
+- **Chain:**
+  1. But attackers lean ladders on the wall → so you dig a deep ditch around it and flood it. **That's the moat.** ✔
+  2. But they walk across the bridge → so you make the bridge lift up. **That's the drawbridge.** ✔
+  3. But they smash the gate with a ram → so you add a second gate, trap them in between and drop rocks through holes in the ceiling. **That's the murder hole.** ✔ (some historians think the holes were also for pouring water on fires)
+  4. But they dig a tunnel under the wall to bring it down → so you set bowls of water on the floor and watch for ripples, then dig your own tunnel to meet them. **That's the countermine.** ✔ countermining · ? the water bowls are a popular story
+  5. But a long siege starves you out → so you dig a well inside the walls and fill the cellars. **That's the well.** ✔
+- **Payoff:** Harlech Castle in Wales held out for about seven years (1461–1468), said to be the longest siege in British history. ✔ the dates · ? the "longest" record. Reframe: "That pile of stones isn't a building. It's a trap with a front door."
+- **Cutaway:** a castle sliced through the gatehouse: moat, bridge, two gates, murder holes, a tunnel under the wall and the well.
+- **Cost:** biggest build of the five: stone walls and towers, plus the man as a knight and attackers.
+- **Engaging because:** siege traps and battles; boys and girls 8–14 love castles.
+
+### H. A City Standing on a Forest
+- **Hook:** "If you want to build a city in a lagoon, you already have lots of little islands."
+- **Chain:**
+  1. But the islands are soft mud, and stone houses sink → so you hammer wooden poles down to the hard clay below, millions of them. **That's the forest underground.** ✔
+  2. But wood rots → down in the mud there is no air, so rot can't start, and the wood just goes on standing. **That's the mud seal.** ✔ ? "the wood turns almost to stone" is the popular version
+  3. But salt water creeps up the brick walls and crumbles them → so you lay the first rows in white Istrian stone, which water can't soak into. **That's the stone collar.** ✔
+  4. But lagoon water is salty, so there's nothing to drink → so you turn the whole square into a rain funnel; the water soaks through sand into a tank under the well. **That's the cistern.** ✔
+- **Payoff:** one church, Santa Maria della Salute, stands on about a million wooden poles. ? (the popular figure is 1,156,627). Reframe: "Venice isn't floating. It's standing on an upside-down forest."
+- **Cutaway:** a canal, a palazzo and a square sliced open down to the clay, with the forest of piles underneath. Uses episode 1's soil kit and episode 2's water.
+- **Cost:** buildings and a gondola; the piles are easy.
+- **Engaging because:** almost everyone thinks Venice floats; the upside-down forest is a great reveal.
+
+### I. The Termite Skyscraper (back, under the new rule)
+- **Hook:** "If you're a termite and you dig a hole, you already have a nest."
+- **Chain:**
+  1. But you can't digest the grass you collect → so you grow a fungus that digests it for you. **That's the farm.** ✔
+  2. But a million termites and a fungus farm use up the air → so you build a tall tower full of tunnels; the day's heat and the night's cold push the air in and out, like breathing. **That's the lung.** ✔ (the newer science; the old "air conditioner" version is the popular one)
+  3. But sun and rain wash mud away → so you mix soil with spit and stack it grain by grain. **That's the mortar.** ✔
+  4. But your queen lays all the eggs and must not be lost → so you wall her into a hard room deep in the middle. **That's the royal chamber.** ✔
+  5. But an aardvark tears into the wall → so soldiers with huge heads plug the hole while workers rebuild it. **That's the guard.** ✔
+- **Payoff:** in Brazil there is a field of about 200 million termite mounds, big enough to see from space, and some are about 4,000 years old. ✔ (Martin et al. 2018). Reframe: "That pile of dirt isn't a hill. It's a city with lungs."
+- **Cutaway:** a tall mound sliced open: tunnels, fungus combs, the queen's room, cellar.
+- **Cost:** tiny figures (termites, queen, aardvark); the mound is a lathe plus tunnels.
+- **Engaging because:** a giant queen, a fungus farm and a record you can see from space.
+
+### J. The Mole's Worm Prison
+- **Hook:** "If you're a mole and you dig a tunnel, you already have a trap."
+- **Chain:**
+  1. But you can't chase worms through solid soil → so you dig long tunnels: worms fall in, and you patrol them. **That's the trap.** ✔
+  2. But the loose soil chokes your tunnels → so you shove it up to the surface. **That's the molehill.** ✔
+  3. But in winter worms are hard to find → so you bite the worm's head so it can't crawl away but stays alive, and you store hundreds. **That's the larder.** ✔ (one larder held about 470 worms; ? the exact count is a popular figure)
+  4. But a dirt tunnel is cold and wet → so you build a round room lined with dry grass and leaves, under a big mound. **That's the nest.** ✔
+- **Payoff:** a mole can dig around 20 metres of tunnel in a day. ? (popular figure). Reframe: "That molehill isn't a mess. It's the roof of a prison."
+- **Cutaway:** a lawn sliced open with the tunnel network, the worm larder and the nest. It's exactly episode 1's soil kit.
+- **Cost:** the cheapest of the five: soil reused, a new mole figure, worms already exist.
+- **Engaging because:** gross and funny, "zombie worms".
+
+### My pick
+**I (termites)** for the payoff (a city seen from space) or **G (castle)** for pure excitement. **J (mole)** is the fastest to make.
+
+## Earlier candidates (December 2026, round 1, not made)
 
 ### A. The Beaver's Front Door
 - **Hook:** "If you're a beaver and you pile sticks in a pond, you already have a house."
@@ -76,7 +154,7 @@ Fact marks: ✔ checked against a source (listed under each idea) · ? not confi
 - **Cost:** needs a new prairie dog figure (small and simple: a toy bean shape).
 - **Not confirmed:** clipping the grass short around the town to see further (widely said, not confirmed here); a "listening room" or toilet room (sources thin, keep out); who documented the Texas town (Bailey vs Merriam) and the year (1901 vs 1905).
 
-### Why the termite mound was dropped
+### Why the termite mound was dropped (round 1; now back as idea I, told with the newer science)
 Its core story — "the mound is a chimney that cools the nest", copied by the Eastgate Centre in Harare — is outdated: the mound works more like a lung driven by day–night temperature swings, and one of the researchers says Eastgate was built on a wrong idea of how mounds work. Too easy to get wrong in 90 seconds.
 
 ### Sources checked
@@ -88,4 +166,4 @@ Its core story — "the mound is a chimney that cools the nest", copied by the E
 - Termites (dropped): [Harvard Magazine](https://www.harvardmagazine.com/2015/10/harvard-study-finds-that-termite-mound-functions-as-lung-that-sneezes-carbon-dioxide), [ASME](https://www.asme.org/topics-resources/content/what-termites-can-teach-engineers)
 
 ## Bench
-Inca farm terraces (stone, gravel, sand, soil layers for drainage — checked, strong layered cutaway) · termite mound (see above) · leafcutter ant farm · a well that flows by itself (artesian) · the Three Sisters garden · how a lighthouse lens works · rice–fish–duck paddies · clay-pot irrigation (ollas).
+Inca farm terraces (stone, gravel, sand, soil layers for drainage — checked, strong layered cutaway) · leafcutter ant farm · nightingale floors that squeak to catch ninjas (Nijō Castle) · honeybee hive (cooling by fanning, heating by shivering) · weaver bird mega-nest · castle toilets (garderobes) · a well that flows by itself (artesian) · the Three Sisters garden · how a lighthouse lens works · rice–fish–duck paddies · clay-pot irrigation (ollas).
