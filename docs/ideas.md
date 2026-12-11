@@ -13,6 +13,9 @@ can see what is solid and what is folklore; where a claim is disputed, the scrip
 idea or a script. Write from what is widely known, keep the `?` marks, and move on to making the video.
 
 ## Made
+### The City Under Your Feet (`episodes/005-hidden-city`)
+Approved 11 Dec 2026, scheduled 12 Dec 16:00 (idea P of round 4 below).
+
 ### The Pyramid's Secret Tricks (`episodes/004-pyramid-tricks`)
 Approved 11 Dec 2026, scheduled 12 Dec 03:00 (idea K of round 3 below).
 
@@ -27,7 +30,62 @@ Published 11 Dec 2026 (idea A of the December list below).
 - **Chain:** melts by noon → dome (ice house) → mud crumbles → sarooj mortar → warm air → vent → no water → qanat tunnel → too hot to freeze → shade wall + night sky → straw → melt trench.
 - **Payoff:** running by 400 BC; frozen dessert in summer. "A freezer with no power, no fuel, no moving parts."
 
-## Next episode: round 4 (11 Dec 2026)
+## Next episodes: round 5 (11 Dec 2026), the owner picks three
+
+Eight candidates. ✔ = widely known, ? = popular figure or disputed.
+
+### U. The Tower That Grows in Summer (Eiffel Tower)
+- **Hook:** "If you want the tallest tower in the world, you already have iron."
+- **Chain:** heavy solid walls would be too heavy → lattice of thin iron bars, mostly air ✔ · the wind pushes on a tall tower → the curved legs follow the wind's push ✔ (simplified) · iron rusts → you repaint the whole thing every seven years with about 60 tonnes of paint ✔
+- **Payoff:** in summer heat the iron expands and the top grows about 15 cm ✔. Reframe: "That tower isn't a building. It's a giant breathing skeleton."
+- **Cost:** lattice from repeated thin boxes; a thermometer gag.
+
+### V. Why the Leaning Tower Didn't Fall (Pisa)
+- **Hook:** "If you want a bell tower, you already have a stack of stone rings."
+- **Chain:** the ground is soft clay → it starts leaning after three floors ✔ · a war stops the building for about 100 years → the clay squeezes firm, which probably saved it ✔ · builders try to fix it → they make the upper floors taller on one side, so the tower is actually curved like a banana ✔
+- **Payoff:** in 2001 engineers pulled about 38 m³ of soil out from under the high side, and it straightened by 45 cm ✔ (approx.). Reframe: "That tower isn't falling. It's been slowly saved for 800 years."
+- **Cutaway:** the tower and the clay under it, with the soil being drilled out. Easy shapes.
+
+### W. The Ants Who Farm (leafcutter ants)
+- **Hook:** "If you're an ant and you want food, you already have leaves everywhere."
+- **Chain:** ants can't digest leaves → they chew them into a mush and grow a fungus garden on it ✔ · the garden needs fresh air → the nest has chimneys that pull stale air out ✔ · rubbish spreads disease → special ants carry it to a separate trash chamber ✔
+- **Payoff:** one nest can hold millions of ants and dig out tonnes of soil ✔ (some nests ~40 t ?). Reframe: "That anthill isn't a hole. It's a farm with a sewer."
+- **Cutaway:** reuses episode 5's underground chambers.
+
+### X. Why an Igloo Is Warm
+- **Hook:** "If you live on the ice, you already have plenty of snow."
+- **Chain:** snow is full of trapped air → it's a great blanket ✔ · cold air sinks → the entrance tunnel is dug lower than the floor so cold air pools there ✔ · warm air rises → the sleeping bench is up high ✔ · the blocks spiral up and lean in → no support needed ✔
+- **Payoff:** outside -40°C, inside it can be around 0°C or warmer from body heat alone ✔ (figures vary ?). Reframe: "That igloo isn't a pile of snow. It's a giant winter coat."
+- **Cutaway:** igloo sliced in half, with temperature colours (like episode 1's air colours).
+
+### Y. How a Submarine Sinks and Rises
+- **Hook:** "If you want to go under the sea, you already have a boat."
+- **Chain:** a boat floats → fill tanks with seawater to sink ✔ · you need to come back up → blow compressed air into the tanks to push the water out ✔ · deep water squeezes everything → a round hull, because circles resist pressure ✔
+- **Payoff:** some submarines can stay underwater for months and make their own oxygen from seawater ✔. Reframe: "That submarine isn't a boat. It's a fish with lungs of air."
+- **Cutaway:** hull section with ballast tanks filling and emptying.
+
+### Z. Lifting Ships Over a Mountain (Panama Canal)
+- **Hook:** "If you want to cross from one ocean to the other, you already have a ship."
+- **Chain:** there's a mountain range in the way → build water steps (locks) to lift ships up ✔ · you need lots of water → dam a river and make a lake up top ✔ · pumps would be too expensive → gravity: water flows down from the lake into the lock ✔
+- **Payoff:** about 200 million litres of fresh water for every ship ✔ (approx.); ships save about 13,000 km going around South America ✔. Reframe: "That canal isn't a ditch. It's a water elevator."
+- **Cutaway:** the stepped locks in section, water filling, a ship rising.
+
+### AA. The Egg That Breathes
+- **Hook:** "If you're a chick and you need a home, you already have an egg."
+- **Chain:** the chick needs air → the shell has thousands of tiny holes ✔ · the chick needs to breathe before hatching → an air pocket at the fat end ✔ · the shell is hard → the chick grows a tiny "egg tooth" to crack it, then loses it ✔
+- **Payoff:** a hen's egg has about 7,000 to 17,000 pores ✔ (range). Reframe: "That egg isn't a shell. It's a space capsule."
+- **Cutaway:** egg sliced, chick growing day by day.
+
+### AB. The Roman Water Bridge (aqueduct)
+- **Hook:** "If you want water in your city, you already have a spring in the hills."
+- **Chain:** there are no pumps → the channel slopes down just a few centimetres per hundred metres, all the way ✔ · a valley is in the way → stack arches into a bridge ✔ · dirt gets in → settling tanks where the mud sinks ✔
+- **Payoff:** Rome's aqueducts brought about a million cubic metres of water a day ✔ (estimates vary ?). Reframe: "That bridge isn't for people. It's a river on stilts."
+- **Cutaway:** the channel on top of the arches, water flowing.
+
+### My picks (round 5)
+**X igloo** (the most surprising cutaway), **V Pisa** (huge reach), and **Z Panama** (great motion). **W ants** reuses the most from episode 5.
+
+## Still waiting: round 4 (11 Dec 2026)
 
 Five new candidates. ✔ = widely documented, ? = popular figure or disputed. Still waiting from earlier rounds:
 L beehive, M weaver nest, N nautilus, O Great Wall (round 3) and F spider, G castle, I termites, J mole (round 2).
