@@ -13,6 +13,15 @@ can see what is solid and what is folklore; where a claim is disputed, the scrip
 idea or a script. Write from what is widely known, keep the `?` marks, and move on to making the video.
 
 ## Made
+### Lifting Ships Over a Mountain (`episodes/008-panama-locks`)
+Approved 11 Dec 2026, scheduled 13 Dec 17:00 (idea Z of round 5 below).
+
+### Why an Igloo Is Warm (`episodes/007-igloo-warm`)
+Approved 11 Dec 2026, scheduled 13 Dec 09:00 (idea X of round 5 below).
+
+### The Tower That Grows in Summer (`episodes/006-eiffel-grows`)
+Approved 11 Dec 2026, scheduled 13 Dec 01:00 (idea U of round 5 below).
+
 ### The City Under Your Feet (`episodes/005-hidden-city`)
 Approved 11 Dec 2026, scheduled 12 Dec 16:00 (idea P of round 4 below).
 
@@ -30,7 +39,7 @@ Published 11 Dec 2026 (idea A of the December list below).
 - **Chain:** melts by noon → dome (ice house) → mud crumbles → sarooj mortar → warm air → vent → no water → qanat tunnel → too hot to freeze → shade wall + night sky → straw → melt trench.
 - **Payoff:** running by 400 BC; frozen dessert in summer. "A freezer with no power, no fuel, no moving parts."
 
-## Next episodes: round 5 (11 Dec 2026), the owner picks three
+## Round 5 (11 Dec 2026): U, X, Z made; the rest still waiting
 
 Eight candidates. ✔ = widely known, ? = popular figure or disputed.
 
