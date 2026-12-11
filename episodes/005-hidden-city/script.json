@@ -1,0 +1,85 @@
+{
+  "title": "The City Under Your Feet",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you dig a cellar into soft rock, you already have a hiding place."
+    },
+    {
+      "id": "raid",
+      "text": "But when raiders come, one little cellar isn't enough. They find you in minutes."
+    },
+    {
+      "id": "deep",
+      "text": "So you keep digging. Floor under floor, with stables, kitchens, wine presses, even a church, until the city goes eighteen floors down."
+    },
+    {
+      "id": "t_deep",
+      "text": "That's the deep city.",
+      "title": "deep city"
+    },
+    {
+      "id": "air",
+      "text": "But thousands of people and their animals, deep underground, soon run out of air."
+    },
+    {
+      "id": "shaft",
+      "text": "So you cut shafts straight down from the surface to the very bottom. Fresh air sinks in, and stale air rises out."
+    },
+    {
+      "id": "t_shaft",
+      "text": "That's the air shaft.",
+      "title": "air shaft"
+    },
+    {
+      "id": "follow",
+      "text": "But the raiders follow you down the tunnels."
+    },
+    {
+      "id": "door",
+      "text": "So you carve a huge round stone, like a giant coin, and roll it across the tunnel. It only moves from the inside."
+    },
+    {
+      "id": "t_door",
+      "text": "That's the stone door.",
+      "title": "stone door"
+    },
+    {
+      "id": "water",
+      "text": "But a siege can last for weeks, and you need water."
+    },
+    {
+      "id": "well",
+      "text": "So you dig your wells from the bottom of the city, where raiders on top can't reach them."
+    },
+    {
+      "id": "t_well",
+      "text": "That's the hidden well.",
+      "title": "hidden well"
+    },
+    {
+      "id": "payoff",
+      "text": "It had room for about twenty thousand people and their animals. Then it was forgotten, until nineteen sixty-three, when a man knocked down a wall in his house and found a tunnel behind it."
+    },
+    {
+      "id": "reframe",
+      "text": "That cellar isn't a cellar. It's a whole city, upside down."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}
