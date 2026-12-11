@@ -1,0 +1,1231 @@
+{
+ "title": "The Tower That Grows in Summer",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 76.571,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you want the tallest tower in the world, you already have iron.",
+   "start": 0.05,
+   "end": 3.755,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.146
+    },
+    {
+     "w": "you",
+     "start": 0.186,
+     "end": 0.226
+    },
+    {
+     "w": "want",
+     "start": 0.306,
+     "end": 0.466
+    },
+    {
+     "w": "the",
+     "start": 0.546,
+     "end": 0.626
+    },
+    {
+     "w": "tallest",
+     "start": 0.706,
+     "end": 1.106
+    },
+    {
+     "w": "tower",
+     "start": 1.266,
+     "end": 1.426
+    },
+    {
+     "w": "in",
+     "start": 1.506,
+     "end": 1.586
+    },
+    {
+     "w": "the",
+     "start": 1.626,
+     "end": 1.666
+    },
+    {
+     "w": "world",
+     "start": 1.746,
+     "end": 2.146
+    },
+    {
+     "w": "you",
+     "start": 2.546,
+     "end": 2.626
+    },
+    {
+     "w": "already",
+     "start": 2.866,
+     "end": 3.106
+    },
+    {
+     "w": "have",
+     "start": 3.186,
+     "end": 3.266
+    },
+    {
+     "w": "iron",
+     "start": 3.346,
+     "end": 3.746
+    }
+   ]
+  },
+  {
+   "id": "heavy",
+   "text": "But a solid iron tower that tall would be so heavy, it would sink into the ground.",
+   "start": 3.955,
+   "end": 9.411,
+   "words": [
+    {
+     "w": "but",
+     "start": 3.955,
+     "end": 4.075
+    },
+    {
+     "w": "a",
+     "start": 4.155,
+     "end": 4.235
+    },
+    {
+     "w": "solid",
+     "start": 4.435,
+     "end": 4.635
+    },
+    {
+     "w": "iron",
+     "start": 4.715,
+     "end": 4.955
+    },
+    {
+     "w": "tower",
+     "start": 5.115,
+     "end": 5.435
+    },
+    {
+     "w": "that",
+     "start": 5.595,
+     "end": 5.835
+    },
+    {
+     "w": "tall",
+     "start": 5.915,
+     "end": 6.235
+    },
+    {
+     "w": "would",
+     "start": 6.315,
+     "end": 6.475
+    },
+    {
+     "w": "be",
+     "start": 6.595,
+     "end": 6.715
+    },
+    {
+     "w": "so",
+     "start": 6.795,
+     "end": 7.035
+    },
+    {
+     "w": "heavy",
+     "start": 7.195,
+     "end": 7.515
+    },
+    {
+     "w": "it",
+     "start": 7.835,
+     "end": 7.915
+    },
+    {
+     "w": "would",
+     "start": 8.035,
+     "end": 8.155
+    },
+    {
+     "w": "sink",
+     "start": 8.235,
+     "end": 8.475
+    },
+    {
+     "w": "into",
+     "start": 8.595,
+     "end": 8.715
+    },
+    {
+     "w": "the",
+     "start": 8.755,
+     "end": 8.795
+    },
+    {
+     "w": "ground",
+     "start": 8.875,
+     "end": 9.355
+    }
+   ]
+  },
+  {
+   "id": "lattice",
+   "text": "So you build it from thousands of thin iron bars, crossed like a net. The tower is mostly air, and the wind blows right through it.",
+   "start": 9.611,
+   "end": 18.08,
+   "words": [
+    {
+     "w": "so",
+     "start": 9.611,
+     "end": 9.759
+    },
+    {
+     "w": "you",
+     "start": 9.839,
+     "end": 9.919
+    },
+    {
+     "w": "build",
+     "start": 9.999,
+     "end": 10.159
+    },
+    {
+     "w": "it",
+     "start": 10.239,
+     "end": 10.319
+    },
+    {
+     "w": "from",
+     "start": 10.439,
+     "end": 10.559
+    },
+    {
+     "w": "thousands",
+     "start": 10.639,
+     "end": 11.199
+    },
+    {
+     "w": "of",
+     "start": 11.279,
+     "end": 11.359
+    },
+    {
+     "w": "thin",
+     "start": 11.439,
+     "end": 11.679
+    },
+    {
+     "w": "iron",
+     "start": 11.839,
+     "end": 12.159
+    },
+    {
+     "w": "bars",
+     "start": 12.239,
+     "end": 12.719
+    },
+    {
+     "w": "crossed",
+     "start": 12.959,
+     "end": 13.279
+    },
+    {
+     "w": "like",
+     "start": 13.359,
+     "end": 13.439
+    },
+    {
+     "w": "a",
+     "start": 13.479,
+     "end": 13.519
+    },
+    {
+     "w": "net",
+     "start": 13.599,
+     "end": 13.919
+    },
+    {
+     "w": "the",
+     "start": 14.399,
+     "end": 14.439
+    },
+    {
+     "w": "tower",
+     "start": 14.479,
+     "end": 14.879
+    },
+    {
+     "w": "is",
+     "start": 14.959,
+     "end": 15.119
+    },
+    {
+     "w": "mostly",
+     "start": 15.199,
+     "end": 15.599
+    },
+    {
+     "w": "air",
+     "start": 15.679,
+     "end": 16.079
+    },
+    {
+     "w": "and",
+     "start": 16.279,
+     "end": 16.319
+    },
+    {
+     "w": "the",
+     "start": 16.399,
+     "end": 16.479
+    },
+    {
+     "w": "wind",
+     "start": 16.559,
+     "end": 16.799
+    },
+    {
+     "w": "blows",
+     "start": 16.879,
+     "end": 17.199
+    },
+    {
+     "w": "right",
+     "start": 17.359,
+     "end": 17.519
+    },
+    {
+     "w": "through",
+     "start": 17.599,
+     "end": 17.839
+    },
+    {
+     "w": "it",
+     "start": 17.919,
+     "end": 17.999
+    }
+   ]
+  },
+  {
+   "id": "t_lattice",
+   "text": "That's the lattice.",
+   "start": 18.28,
+   "end": 19.492,
+   "words": [
+    {
+     "w": "that's",
+     "start": 18.28,
+     "end": 18.655
+    },
+    {
+     "w": "the",
+     "start": 18.695,
+     "end": 18.735
+    },
+    {
+     "w": "lattice",
+     "start": 18.815,
+     "end": 19.375
+    }
+   ],
+   "title": "lattice"
+  },
+  {
+   "id": "wind",
+   "text": "But up high the wind pushes hardest, and a straight tower would bend.",
+   "start": 19.692,
+   "end": 24.341,
+   "words": [
+    {
+     "w": "but",
+     "start": 19.692,
+     "end": 19.798
+    },
+    {
+     "w": "up",
+     "start": 19.878,
+     "end": 20.038
+    },
+    {
+     "w": "high",
+     "start": 20.118,
+     "end": 20.518
+    },
+    {
+     "w": "the",
+     "start": 20.678,
+     "end": 20.758
+    },
+    {
+     "w": "wind",
+     "start": 20.838,
+     "end": 21.158
+    },
+    {
+     "w": "pushes",
+     "start": 21.238,
+     "end": 21.558
+    },
+    {
+     "w": "hardest",
+     "start": 21.718,
+     "end": 22.198
+    },
+    {
+     "w": "and",
+     "start": 22.558,
+     "end": 22.598
+    },
+    {
+     "w": "a",
+     "start": 22.678,
+     "end": 22.758
+    },
+    {
+     "w": "straight",
+     "start": 22.838,
+     "end": 23.158
+    },
+    {
+     "w": "tower",
+     "start": 23.358,
+     "end": 23.558
+    },
+    {
+     "w": "would",
+     "start": 23.638,
+     "end": 23.798
+    },
+    {
+     "w": "bend",
+     "start": 23.878,
+     "end": 24.278
+    }
+   ]
+  },
+  {
+   "id": "legs",
+   "text": "So you curve the four legs, wide at the bottom and leaning in, following the shape of the wind's push.",
+   "start": 24.541,
+   "end": 30.939,
+   "words": [
+    {
+     "w": "so",
+     "start": 24.541,
+     "end": 24.686
+    },
+    {
+     "w": "you",
+     "start": 24.766,
+     "end": 24.846
+    },
+    {
+     "w": "curve",
+     "start": 24.926,
+     "end": 25.246
+    },
+    {
+     "w": "the",
+     "start": 25.326,
+     "end": 25.406
+    },
+    {
+     "w": "four",
+     "start": 25.486,
+     "end": 25.646
+    },
+    {
+     "w": "legs",
+     "start": 25.726,
+     "end": 26.206
+    },
+    {
+     "w": "wide",
+     "start": 26.526,
+     "end": 26.766
+    },
+    {
+     "w": "at",
+     "start": 26.806,
+     "end": 26.846
+    },
+    {
+     "w": "the",
+     "start": 26.926,
+     "end": 27.006
+    },
+    {
+     "w": "bottom",
+     "start": 27.206,
+     "end": 27.406
+    },
+    {
+     "w": "and",
+     "start": 27.486,
+     "end": 27.566
+    },
+    {
+     "w": "leaning",
+     "start": 27.726,
+     "end": 28.046
+    },
+    {
+     "w": "in",
+     "start": 28.206,
+     "end": 28.446
+    },
+    {
+     "w": "following",
+     "start": 28.846,
+     "end": 29.246
+    },
+    {
+     "w": "the",
+     "start": 29.286,
+     "end": 29.326
+    },
+    {
+     "w": "shape",
+     "start": 29.486,
+     "end": 29.726
+    },
+    {
+     "w": "of",
+     "start": 29.806,
+     "end": 29.886
+    },
+    {
+     "w": "the",
+     "start": 29.926,
+     "end": 29.966
+    },
+    {
+     "w": "wind's",
+     "start": 30.046,
+     "end": 30.446
+    },
+    {
+     "w": "push",
+     "start": 30.646,
+     "end": 30.846
+    }
+   ]
+  },
+  {
+   "id": "t_legs",
+   "text": "That's the curve.",
+   "start": 31.139,
+   "end": 32.167,
+   "words": [
+    {
+     "w": "that's",
+     "start": 31.139,
+     "end": 31.465
+    },
+    {
+     "w": "the",
+     "start": 31.505,
+     "end": 31.545
+    },
+    {
+     "w": "curve",
+     "start": 31.625,
+     "end": 32.105
+    }
+   ],
+   "title": "curve"
+  },
+  {
+   "id": "rust",
+   "text": "But iron left out in the rain turns to rust and crumbles.",
+   "start": 32.367,
+   "end": 36.262,
+   "words": [
+    {
+     "w": "but",
+     "start": 32.367,
+     "end": 32.564
+    },
+    {
+     "w": "iron",
+     "start": 32.644,
+     "end": 32.964
+    },
+    {
+     "w": "left",
+     "start": 33.124,
+     "end": 33.284
+    },
+    {
+     "w": "out",
+     "start": 33.364,
+     "end": 33.444
+    },
+    {
+     "w": "in",
+     "start": 33.524,
+     "end": 33.564
+    },
+    {
+     "w": "the",
+     "start": 33.604,
+     "end": 33.684
+    },
+    {
+     "w": "rain",
+     "start": 33.764,
+     "end": 34.164
+    },
+    {
+     "w": "turns",
+     "start": 34.244,
+     "end": 34.484
+    },
+    {
+     "w": "to",
+     "start": 34.564,
+     "end": 34.724
+    },
+    {
+     "w": "rust",
+     "start": 34.804,
+     "end": 35.284
+    },
+    {
+     "w": "and",
+     "start": 35.404,
+     "end": 35.524
+    },
+    {
+     "w": "crumbles",
+     "start": 35.604,
+     "end": 36.164
+    }
+   ]
+  },
+  {
+   "id": "paint",
+   "text": "So every seven years, painters climb the whole tower by hand and cover it in about sixty tonnes of paint.",
+   "start": 36.462,
+   "end": 43.772,
+   "words": [
+    {
+     "w": "so",
+     "start": 36.462,
+     "end": 36.645
+    },
+    {
+     "w": "every",
+     "start": 36.845,
+     "end": 37.045
+    },
+    {
+     "w": "seven",
+     "start": 37.125,
+     "end": 37.445
+    },
+    {
+     "w": "years",
+     "start": 37.525,
+     "end": 37.925
+    },
+    {
+     "w": "painters",
+     "start": 38.165,
+     "end": 38.565
+    },
+    {
+     "w": "climb",
+     "start": 38.605,
+     "end": 38.885
+    },
+    {
+     "w": "the",
+     "start": 39.005,
+     "end": 39.125
+    },
+    {
+     "w": "whole",
+     "start": 39.285,
+     "end": 39.445
+    },
+    {
+     "w": "tower",
+     "start": 39.645,
+     "end": 39.845
+    },
+    {
+     "w": "by",
+     "start": 39.925,
+     "end": 40.165
+    },
+    {
+     "w": "hand",
+     "start": 40.485,
+     "end": 40.805
+    },
+    {
+     "w": "and",
+     "start": 40.925,
+     "end": 41.045
+    },
+    {
+     "w": "cover",
+     "start": 41.205,
+     "end": 41.365
+    },
+    {
+     "w": "it",
+     "start": 41.445,
+     "end": 41.525
+    },
+    {
+     "w": "in",
+     "start": 41.565,
+     "end": 41.605
+    },
+    {
+     "w": "about",
+     "start": 41.685,
+     "end": 42.085
+    },
+    {
+     "w": "sixty",
+     "start": 42.245,
+     "end": 42.645
+    },
+    {
+     "w": "tonnes",
+     "start": 42.765,
+     "end": 43.125
+    },
+    {
+     "w": "of",
+     "start": 43.205,
+     "end": 43.285
+    },
+    {
+     "w": "paint",
+     "start": 43.365,
+     "end": 43.685
+    }
+   ]
+  },
+  {
+   "id": "t_paint",
+   "text": "That's the paint coat.",
+   "start": 43.972,
+   "end": 45.194,
+   "words": [
+    {
+     "w": "that's",
+     "start": 43.972,
+     "end": 44.255
+    },
+    {
+     "w": "the",
+     "start": 44.335,
+     "end": 44.415
+    },
+    {
+     "w": "paint",
+     "start": 44.495,
+     "end": 44.735
+    },
+    {
+     "w": "coat",
+     "start": 44.815,
+     "end": 45.135
+    }
+   ],
+   "title": "paint coat"
+  },
+  {
+   "id": "hot",
+   "text": "But when the summer sun heats the iron, every bar gets a little longer.",
+   "start": 45.394,
+   "end": 49.863,
+   "words": [
+    {
+     "w": "but",
+     "start": 45.394,
+     "end": 45.486
+    },
+    {
+     "w": "when",
+     "start": 45.566,
+     "end": 45.646
+    },
+    {
+     "w": "the",
+     "start": 45.686,
+     "end": 45.726
+    },
+    {
+     "w": "summer",
+     "start": 45.806,
+     "end": 46.046
+    },
+    {
+     "w": "sun",
+     "start": 46.206,
+     "end": 46.446
+    },
+    {
+     "w": "heats",
+     "start": 46.606,
+     "end": 46.846
+    },
+    {
+     "w": "the",
+     "start": 46.926,
+     "end": 47.006
+    },
+    {
+     "w": "iron",
+     "start": 47.086,
+     "end": 47.406
+    },
+    {
+     "w": "every",
+     "start": 47.806,
+     "end": 48.046
+    },
+    {
+     "w": "bar",
+     "start": 48.206,
+     "end": 48.526
+    },
+    {
+     "w": "gets",
+     "start": 48.606,
+     "end": 48.766
+    },
+    {
+     "w": "a",
+     "start": 48.846,
+     "end": 48.926
+    },
+    {
+     "w": "little",
+     "start": 49.006,
+     "end": 49.246
+    },
+    {
+     "w": "longer",
+     "start": 49.326,
+     "end": 49.726
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "text": "So the tower grows. On a hot day the top rises about fifteen centimetres, and leans away from the sun.",
+   "start": 50.063,
+   "end": 57.285,
+   "words": [
+    {
+     "w": "so",
+     "start": 50.063,
+     "end": 50.253
+    },
+    {
+     "w": "the",
+     "start": 50.493,
+     "end": 50.573
+    },
+    {
+     "w": "tower",
+     "start": 50.653,
+     "end": 50.973
+    },
+    {
+     "w": "grows",
+     "start": 51.053,
+     "end": 51.613
+    },
+    {
+     "w": "on",
+     "start": 52.093,
+     "end": 52.173
+    },
+    {
+     "w": "a",
+     "start": 52.253,
+     "end": 52.293
+    },
+    {
+     "w": "hot",
+     "start": 52.333,
+     "end": 52.573
+    },
+    {
+     "w": "day",
+     "start": 52.653,
+     "end": 52.893
+    },
+    {
+     "w": "the",
+     "start": 53.053,
+     "end": 53.133
+    },
+    {
+     "w": "top",
+     "start": 53.253,
+     "end": 53.373
+    },
+    {
+     "w": "rises",
+     "start": 53.453,
+     "end": 53.853
+    },
+    {
+     "w": "about",
+     "start": 53.933,
+     "end": 54.173
+    },
+    {
+     "w": "fifteen",
+     "start": 54.333,
+     "end": 54.733
+    },
+    {
+     "w": "centimetres",
+     "start": 54.893,
+     "end": 55.533
+    },
+    {
+     "w": "and",
+     "start": 55.773,
+     "end": 55.853
+    },
+    {
+     "w": "leans",
+     "start": 55.933,
+     "end": 56.173
+    },
+    {
+     "w": "away",
+     "start": 56.333,
+     "end": 56.493
+    },
+    {
+     "w": "from",
+     "start": 56.573,
+     "end": 56.733
+    },
+    {
+     "w": "the",
+     "start": 56.773,
+     "end": 56.813
+    },
+    {
+     "w": "sun",
+     "start": 56.893,
+     "end": 57.213
+    }
+   ]
+  },
+  {
+   "id": "t_grow",
+   "text": "That's the summer stretch.",
+   "start": 57.485,
+   "end": 58.969,
+   "words": [
+    {
+     "w": "that's",
+     "start": 57.485,
+     "end": 57.808
+    },
+    {
+     "w": "the",
+     "start": 57.888,
+     "end": 57.968
+    },
+    {
+     "w": "summer",
+     "start": 58.048,
+     "end": 58.288
+    },
+    {
+     "w": "stretch",
+     "start": 58.368,
+     "end": 58.848
+    }
+   ],
+   "title": "summer stretch"
+  },
+  {
+   "id": "payoff",
+   "text": "It's made of eighteen thousand iron pieces and two and a half million rivets. And if you melted it all down, the iron would cover its base only six centimetres deep.",
+   "start": 59.169,
+   "end": 69.066,
+   "words": [
+    {
+     "w": "it's",
+     "start": 59.169,
+     "end": 59.303
+    },
+    {
+     "w": "made",
+     "start": 59.343,
+     "end": 59.503
+    },
+    {
+     "w": "of",
+     "start": 59.623,
+     "end": 59.743
+    },
+    {
+     "w": "eighteen",
+     "start": 59.903,
+     "end": 60.223
+    },
+    {
+     "w": "thousand",
+     "start": 60.463,
+     "end": 60.943
+    },
+    {
+     "w": "iron",
+     "start": 61.023,
+     "end": 61.263
+    },
+    {
+     "w": "pieces",
+     "start": 61.343,
+     "end": 61.823
+    },
+    {
+     "w": "and",
+     "start": 61.903,
+     "end": 62.143
+    },
+    {
+     "w": "two",
+     "start": 62.223,
+     "end": 62.303
+    },
+    {
+     "w": "and",
+     "start": 62.383,
+     "end": 62.423
+    },
+    {
+     "w": "a",
+     "start": 62.463,
+     "end": 62.543
+    },
+    {
+     "w": "half",
+     "start": 62.663,
+     "end": 62.783
+    },
+    {
+     "w": "million",
+     "start": 63.023,
+     "end": 63.423
+    },
+    {
+     "w": "rivets",
+     "start": 63.503,
+     "end": 63.903
+    },
+    {
+     "w": "and",
+     "start": 64.343,
+     "end": 64.383
+    },
+    {
+     "w": "if",
+     "start": 64.463,
+     "end": 64.543
+    },
+    {
+     "w": "you",
+     "start": 64.623,
+     "end": 64.703
+    },
+    {
+     "w": "melted",
+     "start": 64.783,
+     "end": 65.023
+    },
+    {
+     "w": "it",
+     "start": 65.063,
+     "end": 65.103
+    },
+    {
+     "w": "all",
+     "start": 65.183,
+     "end": 65.263
+    },
+    {
+     "w": "down",
+     "start": 65.343,
+     "end": 65.663
+    },
+    {
+     "w": "the",
+     "start": 65.983,
+     "end": 66.063
+    },
+    {
+     "w": "iron",
+     "start": 66.143,
+     "end": 66.383
+    },
+    {
+     "w": "would",
+     "start": 66.463,
+     "end": 66.543
+    },
+    {
+     "w": "cover",
+     "start": 66.623,
+     "end": 66.783
+    },
+    {
+     "w": "its",
+     "start": 66.863,
+     "end": 67.023
+    },
+    {
+     "w": "base",
+     "start": 67.103,
+     "end": 67.343
+    },
+    {
+     "w": "only",
+     "start": 67.423,
+     "end": 67.823
+    },
+    {
+     "w": "six",
+     "start": 67.943,
+     "end": 68.063
+    },
+    {
+     "w": "centimetres",
+     "start": 68.143,
+     "end": 68.623
+    },
+    {
+     "w": "deep",
+     "start": 68.703,
+     "end": 68.943
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That tower isn't a building. It's a giant iron skeleton that breathes with the seasons.",
+   "start": 69.266,
+   "end": 75.095,
+   "words": [
+    {
+     "w": "that",
+     "start": 69.266,
+     "end": 69.495
+    },
+    {
+     "w": "tower",
+     "start": 69.695,
+     "end": 69.895
+    },
+    {
+     "w": "isn't",
+     "start": 69.975,
+     "end": 70.175
+    },
+    {
+     "w": "a",
+     "start": 70.215,
+     "end": 70.375
+    },
+    {
+     "w": "building",
+     "start": 70.615,
+     "end": 70.855
+    },
+    {
+     "w": "it's",
+     "start": 71.255,
+     "end": 71.375
+    },
+    {
+     "w": "a",
+     "start": 71.415,
+     "end": 71.575
+    },
+    {
+     "w": "giant",
+     "start": 71.655,
+     "end": 72.055
+    },
+    {
+     "w": "iron",
+     "start": 72.135,
+     "end": 72.375
+    },
+    {
+     "w": "skeleton",
+     "start": 72.535,
+     "end": 73.095
+    },
+    {
+     "w": "that",
+     "start": 73.215,
+     "end": 73.335
+    },
+    {
+     "w": "breathes",
+     "start": 73.415,
+     "end": 73.975
+    },
+    {
+     "w": "with",
+     "start": 74.055,
+     "end": 74.135
+    },
+    {
+     "w": "the",
+     "start": 74.215,
+     "end": 74.295
+    },
+    {
+     "w": "seasons",
+     "start": 74.495,
+     "end": 74.935
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 75.295,
+   "end": 76.371,
+   "words": [
+    {
+     "w": "and",
+     "start": 75.295,
+     "end": 75.473
+    },
+    {
+     "w": "that's",
+     "start": 75.593,
+     "end": 75.793
+    },
+    {
+     "w": "how",
+     "start": 75.993,
+     "end": 76.193
+    }
+   ]
+  }
+ ]
+}

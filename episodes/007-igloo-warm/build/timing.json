@@ -1,0 +1,1206 @@
+{
+ "title": "Why an Igloo Is Warm",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 70.089,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you live on the ice, you already have plenty of snow.",
+   "start": 0.05,
+   "end": 3.31,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.165
+    },
+    {
+     "w": "you",
+     "start": 0.205,
+     "end": 0.245
+    },
+    {
+     "w": "live",
+     "start": 0.325,
+     "end": 0.485
+    },
+    {
+     "w": "on",
+     "start": 0.525,
+     "end": 0.565
+    },
+    {
+     "w": "the",
+     "start": 0.645,
+     "end": 0.725
+    },
+    {
+     "w": "ice",
+     "start": 0.805,
+     "end": 1.285
+    },
+    {
+     "w": "you",
+     "start": 1.605,
+     "end": 1.685
+    },
+    {
+     "w": "already",
+     "start": 1.885,
+     "end": 2.085
+    },
+    {
+     "w": "have",
+     "start": 2.165,
+     "end": 2.405
+    },
+    {
+     "w": "plenty",
+     "start": 2.485,
+     "end": 2.725
+    },
+    {
+     "w": "of",
+     "start": 2.765,
+     "end": 2.805
+    },
+    {
+     "w": "snow",
+     "start": 2.885,
+     "end": 3.205
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "text": "But snow is freezing cold. So how can a house of snow keep you warm?",
+   "start": 3.51,
+   "end": 8.663,
+   "words": [
+    {
+     "w": "but",
+     "start": 3.51,
+     "end": 3.598
+    },
+    {
+     "w": "snow",
+     "start": 3.758,
+     "end": 4.078
+    },
+    {
+     "w": "is",
+     "start": 4.158,
+     "end": 4.318
+    },
+    {
+     "w": "freezing",
+     "start": 4.478,
+     "end": 4.958
+    },
+    {
+     "w": "cold",
+     "start": 5.118,
+     "end": 5.598
+    },
+    {
+     "w": "so",
+     "start": 5.998,
+     "end": 6.158
+    },
+    {
+     "w": "how",
+     "start": 6.398,
+     "end": 6.558
+    },
+    {
+     "w": "can",
+     "start": 6.638,
+     "end": 6.718
+    },
+    {
+     "w": "a",
+     "start": 6.758,
+     "end": 6.798
+    },
+    {
+     "w": "house",
+     "start": 6.878,
+     "end": 7.118
+    },
+    {
+     "w": "of",
+     "start": 7.158,
+     "end": 7.198
+    },
+    {
+     "w": "snow",
+     "start": 7.358,
+     "end": 7.758
+    },
+    {
+     "w": "keep",
+     "start": 7.838,
+     "end": 7.998
+    },
+    {
+     "w": "you",
+     "start": 8.078,
+     "end": 8.158
+    },
+    {
+     "w": "warm",
+     "start": 8.238,
+     "end": 8.638
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "text": "Because packed snow is full of tiny pockets of trapped air, and trapped air is one of the best blankets there is.",
+   "start": 8.863,
+   "end": 15.763,
+   "words": [
+    {
+     "w": "because",
+     "start": 8.863,
+     "end": 9.11
+    },
+    {
+     "w": "packed",
+     "start": 9.19,
+     "end": 9.51
+    },
+    {
+     "w": "snow",
+     "start": 9.59,
+     "end": 9.91
+    },
+    {
+     "w": "is",
+     "start": 9.99,
+     "end": 10.15
+    },
+    {
+     "w": "full",
+     "start": 10.23,
+     "end": 10.31
+    },
+    {
+     "w": "of",
+     "start": 10.39,
+     "end": 10.55
+    },
+    {
+     "w": "tiny",
+     "start": 10.75,
+     "end": 10.95
+    },
+    {
+     "w": "pockets",
+     "start": 11.03,
+     "end": 11.43
+    },
+    {
+     "w": "of",
+     "start": 11.51,
+     "end": 11.59
+    },
+    {
+     "w": "trapped",
+     "start": 11.67,
+     "end": 11.99
+    },
+    {
+     "w": "air",
+     "start": 12.07,
+     "end": 12.39
+    },
+    {
+     "w": "and",
+     "start": 12.79,
+     "end": 12.87
+    },
+    {
+     "w": "trapped",
+     "start": 12.95,
+     "end": 13.19
+    },
+    {
+     "w": "air",
+     "start": 13.35,
+     "end": 13.59
+    },
+    {
+     "w": "is",
+     "start": 13.75,
+     "end": 13.83
+    },
+    {
+     "w": "one",
+     "start": 13.91,
+     "end": 13.99
+    },
+    {
+     "w": "of",
+     "start": 14.03,
+     "end": 14.07
+    },
+    {
+     "w": "the",
+     "start": 14.19,
+     "end": 14.31
+    },
+    {
+     "w": "best",
+     "start": 14.47,
+     "end": 14.63
+    },
+    {
+     "w": "blankets",
+     "start": 14.71,
+     "end": 15.11
+    },
+    {
+     "w": "there",
+     "start": 15.23,
+     "end": 15.35
+    },
+    {
+     "w": "is",
+     "start": 15.43,
+     "end": 15.67
+    }
+   ]
+  },
+  {
+   "id": "t_air",
+   "text": "That's the snow blanket.",
+   "start": 15.963,
+   "end": 17.384,
+   "words": [
+    {
+     "w": "that's",
+     "start": 15.963,
+     "end": 16.279
+    },
+    {
+     "w": "the",
+     "start": 16.319,
+     "end": 16.359
+    },
+    {
+     "w": "snow",
+     "start": 16.519,
+     "end": 16.759
+    },
+    {
+     "w": "blanket",
+     "start": 16.839,
+     "end": 17.319
+    }
+   ],
+   "title": "snow blanket"
+  },
+  {
+   "id": "build",
+   "text": "But a dome made of snow blocks should just fall in.",
+   "start": 17.584,
+   "end": 20.638,
+   "words": [
+    {
+     "w": "but",
+     "start": 17.584,
+     "end": 17.701
+    },
+    {
+     "w": "a",
+     "start": 17.781,
+     "end": 17.861
+    },
+    {
+     "w": "dome",
+     "start": 17.941,
+     "end": 18.181
+    },
+    {
+     "w": "made",
+     "start": 18.261,
+     "end": 18.341
+    },
+    {
+     "w": "of",
+     "start": 18.421,
+     "end": 18.501
+    },
+    {
+     "w": "snow",
+     "start": 18.661,
+     "end": 18.901
+    },
+    {
+     "w": "blocks",
+     "start": 18.981,
+     "end": 19.381
+    },
+    {
+     "w": "should",
+     "start": 19.501,
+     "end": 19.621
+    },
+    {
+     "w": "just",
+     "start": 19.741,
+     "end": 19.861
+    },
+    {
+     "w": "fall",
+     "start": 20.021,
+     "end": 20.261
+    },
+    {
+     "w": "in",
+     "start": 20.341,
+     "end": 20.581
+    }
+   ]
+  },
+  {
+   "id": "spiral",
+   "text": "So you cut every block with a slant and lay them in a rising spiral. Each block leans on the one before, and the last block locks the top.",
+   "start": 20.838,
+   "end": 29.617,
+   "words": [
+    {
+     "w": "so",
+     "start": 20.838,
+     "end": 20.984
+    },
+    {
+     "w": "you",
+     "start": 21.064,
+     "end": 21.144
+    },
+    {
+     "w": "cut",
+     "start": 21.264,
+     "end": 21.384
+    },
+    {
+     "w": "every",
+     "start": 21.464,
+     "end": 21.704
+    },
+    {
+     "w": "block",
+     "start": 21.784,
+     "end": 22.104
+    },
+    {
+     "w": "with",
+     "start": 22.184,
+     "end": 22.264
+    },
+    {
+     "w": "a",
+     "start": 22.344,
+     "end": 22.424
+    },
+    {
+     "w": "slant",
+     "start": 22.504,
+     "end": 22.984
+    },
+    {
+     "w": "and",
+     "start": 23.064,
+     "end": 23.224
+    },
+    {
+     "w": "lay",
+     "start": 23.304,
+     "end": 23.384
+    },
+    {
+     "w": "them",
+     "start": 23.464,
+     "end": 23.624
+    },
+    {
+     "w": "in",
+     "start": 23.704,
+     "end": 23.784
+    },
+    {
+     "w": "a",
+     "start": 23.864,
+     "end": 23.944
+    },
+    {
+     "w": "rising",
+     "start": 24.144,
+     "end": 24.344
+    },
+    {
+     "w": "spiral",
+     "start": 24.424,
+     "end": 24.904
+    },
+    {
+     "w": "each",
+     "start": 25.464,
+     "end": 25.624
+    },
+    {
+     "w": "block",
+     "start": 25.704,
+     "end": 26.024
+    },
+    {
+     "w": "leans",
+     "start": 26.104,
+     "end": 26.424
+    },
+    {
+     "w": "on",
+     "start": 26.464,
+     "end": 26.504
+    },
+    {
+     "w": "the",
+     "start": 26.584,
+     "end": 26.664
+    },
+    {
+     "w": "one",
+     "start": 26.744,
+     "end": 26.824
+    },
+    {
+     "w": "before",
+     "start": 26.904,
+     "end": 27.384
+    },
+    {
+     "w": "and",
+     "start": 27.704,
+     "end": 27.784
+    },
+    {
+     "w": "the",
+     "start": 27.824,
+     "end": 27.864
+    },
+    {
+     "w": "last",
+     "start": 27.944,
+     "end": 28.264
+    },
+    {
+     "w": "block",
+     "start": 28.344,
+     "end": 28.584
+    },
+    {
+     "w": "locks",
+     "start": 28.824,
+     "end": 29.064
+    },
+    {
+     "w": "the",
+     "start": 29.144,
+     "end": 29.224
+    },
+    {
+     "w": "top",
+     "start": 29.384,
+     "end": 29.544
+    }
+   ]
+  },
+  {
+   "id": "t_spiral",
+   "text": "That's the spiral.",
+   "start": 29.817,
+   "end": 30.89,
+   "words": [
+    {
+     "w": "that's",
+     "start": 29.817,
+     "end": 30.145
+    },
+    {
+     "w": "the",
+     "start": 30.185,
+     "end": 30.225
+    },
+    {
+     "w": "spiral",
+     "start": 30.305,
+     "end": 30.865
+    }
+   ],
+   "title": "spiral"
+  },
+  {
+   "id": "door",
+   "text": "But every time someone comes in, the warm air rushes out.",
+   "start": 31.09,
+   "end": 34.946,
+   "words": [
+    {
+     "w": "but",
+     "start": 31.09,
+     "end": 31.181
+    },
+    {
+     "w": "every",
+     "start": 31.261,
+     "end": 31.501
+    },
+    {
+     "w": "time",
+     "start": 31.621,
+     "end": 31.741
+    },
+    {
+     "w": "someone",
+     "start": 31.821,
+     "end": 32.141
+    },
+    {
+     "w": "comes",
+     "start": 32.301,
+     "end": 32.461
+    },
+    {
+     "w": "in",
+     "start": 32.541,
+     "end": 32.781
+    },
+    {
+     "w": "the",
+     "start": 33.061,
+     "end": 33.101
+    },
+    {
+     "w": "warm",
+     "start": 33.261,
+     "end": 33.581
+    },
+    {
+     "w": "air",
+     "start": 33.661,
+     "end": 33.901
+    },
+    {
+     "w": "rushes",
+     "start": 34.141,
+     "end": 34.541
+    },
+    {
+     "w": "out",
+     "start": 34.621,
+     "end": 34.861
+    }
+   ]
+  },
+  {
+   "id": "tunnel",
+   "text": "So you dig the entrance tunnel lower than the floor. Cold air is heavy, so it sinks and stays down in the tunnel.",
+   "start": 35.146,
+   "end": 42.015,
+   "words": [
+    {
+     "w": "so",
+     "start": 35.146,
+     "end": 35.293
+    },
+    {
+     "w": "you",
+     "start": 35.373,
+     "end": 35.453
+    },
+    {
+     "w": "dig",
+     "start": 35.533,
+     "end": 35.693
+    },
+    {
+     "w": "the",
+     "start": 35.773,
+     "end": 35.853
+    },
+    {
+     "w": "entrance",
+     "start": 35.933,
+     "end": 36.253
+    },
+    {
+     "w": "tunnel",
+     "start": 36.333,
+     "end": 36.653
+    },
+    {
+     "w": "lower",
+     "start": 36.733,
+     "end": 37.053
+    },
+    {
+     "w": "than",
+     "start": 37.133,
+     "end": 37.213
+    },
+    {
+     "w": "the",
+     "start": 37.293,
+     "end": 37.373
+    },
+    {
+     "w": "floor",
+     "start": 37.453,
+     "end": 37.773
+    },
+    {
+     "w": "cold",
+     "start": 38.253,
+     "end": 38.493
+    },
+    {
+     "w": "air",
+     "start": 38.653,
+     "end": 38.813
+    },
+    {
+     "w": "is",
+     "start": 38.893,
+     "end": 39.053
+    },
+    {
+     "w": "heavy",
+     "start": 39.133,
+     "end": 39.453
+    },
+    {
+     "w": "so",
+     "start": 39.693,
+     "end": 39.773
+    },
+    {
+     "w": "it",
+     "start": 39.853,
+     "end": 39.933
+    },
+    {
+     "w": "sinks",
+     "start": 40.093,
+     "end": 40.493
+    },
+    {
+     "w": "and",
+     "start": 40.573,
+     "end": 40.653
+    },
+    {
+     "w": "stays",
+     "start": 40.733,
+     "end": 41.133
+    },
+    {
+     "w": "down",
+     "start": 41.253,
+     "end": 41.373
+    },
+    {
+     "w": "in",
+     "start": 41.413,
+     "end": 41.453
+    },
+    {
+     "w": "the",
+     "start": 41.533,
+     "end": 41.573
+    },
+    {
+     "w": "tunnel",
+     "start": 41.613,
+     "end": 41.933
+    }
+   ]
+  },
+  {
+   "id": "t_tunnel",
+   "text": "That's the cold trap.",
+   "start": 42.215,
+   "end": 43.596,
+   "words": [
+    {
+     "w": "that's",
+     "start": 42.215,
+     "end": 42.544
+    },
+    {
+     "w": "the",
+     "start": 42.624,
+     "end": 42.704
+    },
+    {
+     "w": "cold",
+     "start": 42.784,
+     "end": 43.024
+    },
+    {
+     "w": "trap",
+     "start": 43.104,
+     "end": 43.424
+    }
+   ],
+   "title": "cold trap"
+  },
+  {
+   "id": "sleep",
+   "text": "But where do you sleep?",
+   "start": 43.796,
+   "end": 45.211,
+   "words": [
+    {
+     "w": "but",
+     "start": 43.796,
+     "end": 43.978
+    },
+    {
+     "w": "where",
+     "start": 44.218,
+     "end": 44.378
+    },
+    {
+     "w": "do",
+     "start": 44.418,
+     "end": 44.458
+    },
+    {
+     "w": "you",
+     "start": 44.538,
+     "end": 44.618
+    },
+    {
+     "w": "sleep",
+     "start": 44.698,
+     "end": 45.098
+    }
+   ]
+  },
+  {
+   "id": "bench",
+   "text": "Up high, on a bench of snow covered in furs, because warm air rises. And a little hole in the roof lets the stale air out.",
+   "start": 45.411,
+   "end": 53.702,
+   "words": [
+    {
+     "w": "up",
+     "start": 45.411,
+     "end": 45.587
+    },
+    {
+     "w": "high",
+     "start": 45.667,
+     "end": 45.987
+    },
+    {
+     "w": "on",
+     "start": 46.307,
+     "end": 46.347
+    },
+    {
+     "w": "a",
+     "start": 46.387,
+     "end": 46.467
+    },
+    {
+     "w": "bench",
+     "start": 46.547,
+     "end": 46.707
+    },
+    {
+     "w": "of",
+     "start": 46.787,
+     "end": 46.867
+    },
+    {
+     "w": "snow",
+     "start": 46.947,
+     "end": 47.267
+    },
+    {
+     "w": "covered",
+     "start": 47.427,
+     "end": 47.747
+    },
+    {
+     "w": "in",
+     "start": 47.827,
+     "end": 47.907
+    },
+    {
+     "w": "furs",
+     "start": 48.067,
+     "end": 48.547
+    },
+    {
+     "w": "because",
+     "start": 48.947,
+     "end": 49.107
+    },
+    {
+     "w": "warm",
+     "start": 49.187,
+     "end": 49.427
+    },
+    {
+     "w": "air",
+     "start": 49.507,
+     "end": 49.747
+    },
+    {
+     "w": "rises",
+     "start": 49.827,
+     "end": 50.307
+    },
+    {
+     "w": "and",
+     "start": 50.827,
+     "end": 50.867
+    },
+    {
+     "w": "a",
+     "start": 50.947,
+     "end": 50.987
+    },
+    {
+     "w": "little",
+     "start": 51.027,
+     "end": 51.187
+    },
+    {
+     "w": "hole",
+     "start": 51.347,
+     "end": 51.587
+    },
+    {
+     "w": "in",
+     "start": 51.627,
+     "end": 51.667
+    },
+    {
+     "w": "the",
+     "start": 51.747,
+     "end": 51.827
+    },
+    {
+     "w": "roof",
+     "start": 51.907,
+     "end": 52.147
+    },
+    {
+     "w": "lets",
+     "start": 52.227,
+     "end": 52.467
+    },
+    {
+     "w": "the",
+     "start": 52.547,
+     "end": 52.627
+    },
+    {
+     "w": "stale",
+     "start": 52.707,
+     "end": 53.027
+    },
+    {
+     "w": "air",
+     "start": 53.107,
+     "end": 53.347
+    },
+    {
+     "w": "out",
+     "start": 53.427,
+     "end": 53.667
+    }
+   ]
+  },
+  {
+   "id": "t_bench",
+   "text": "That's the warm shelf.",
+   "start": 53.902,
+   "end": 55.363,
+   "words": [
+    {
+     "w": "that's",
+     "start": 53.902,
+     "end": 54.213
+    },
+    {
+     "w": "the",
+     "start": 54.293,
+     "end": 54.373
+    },
+    {
+     "w": "warm",
+     "start": 54.453,
+     "end": 54.773
+    },
+    {
+     "w": "shelf",
+     "start": 54.853,
+     "end": 55.253
+    }
+   ],
+   "title": "warm shelf"
+  },
+  {
+   "id": "payoff",
+   "text": "Outside it can be minus forty degrees. Inside, with just a small lamp and your body heat, it can stay around zero, or even warmer.",
+   "start": 55.563,
+   "end": 63.864,
+   "words": [
+    {
+     "w": "outside",
+     "start": 55.563,
+     "end": 56.116
+    },
+    {
+     "w": "it",
+     "start": 56.276,
+     "end": 56.356
+    },
+    {
+     "w": "can",
+     "start": 56.396,
+     "end": 56.436
+    },
+    {
+     "w": "be",
+     "start": 56.516,
+     "end": 56.676
+    },
+    {
+     "w": "minus",
+     "start": 56.756,
+     "end": 57.076
+    },
+    {
+     "w": "forty",
+     "start": 57.236,
+     "end": 57.516
+    },
+    {
+     "w": "degrees",
+     "start": 57.556,
+     "end": 58.196
+    },
+    {
+     "w": "inside",
+     "start": 58.676,
+     "end": 59.156
+    },
+    {
+     "w": "with",
+     "start": 59.396,
+     "end": 59.476
+    },
+    {
+     "w": "just",
+     "start": 59.556,
+     "end": 59.636
+    },
+    {
+     "w": "a",
+     "start": 59.716,
+     "end": 59.796
+    },
+    {
+     "w": "small",
+     "start": 59.876,
+     "end": 60.116
+    },
+    {
+     "w": "lamp",
+     "start": 60.196,
+     "end": 60.436
+    },
+    {
+     "w": "and",
+     "start": 60.476,
+     "end": 60.516
+    },
+    {
+     "w": "your",
+     "start": 60.596,
+     "end": 60.676
+    },
+    {
+     "w": "body",
+     "start": 60.796,
+     "end": 60.916
+    },
+    {
+     "w": "heat",
+     "start": 60.996,
+     "end": 61.236
+    },
+    {
+     "w": "it",
+     "start": 61.556,
+     "end": 61.596
+    },
+    {
+     "w": "can",
+     "start": 61.636,
+     "end": 61.716
+    },
+    {
+     "w": "stay",
+     "start": 61.796,
+     "end": 61.956
+    },
+    {
+     "w": "around",
+     "start": 62.116,
+     "end": 62.276
+    },
+    {
+     "w": "zero",
+     "start": 62.356,
+     "end": 62.676
+    },
+    {
+     "w": "or",
+     "start": 62.996,
+     "end": 63.076
+    },
+    {
+     "w": "even",
+     "start": 63.196,
+     "end": 63.316
+    },
+    {
+     "w": "warmer",
+     "start": 63.396,
+     "end": 63.796
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That igloo isn't a pile of snow. It's a giant winter coat you can live in.",
+   "start": 64.064,
+   "end": 68.684,
+   "words": [
+    {
+     "w": "that",
+     "start": 64.064,
+     "end": 64.266
+    },
+    {
+     "w": "igloo",
+     "start": 64.346,
+     "end": 64.746
+    },
+    {
+     "w": "isn't",
+     "start": 64.826,
+     "end": 64.986
+    },
+    {
+     "w": "a",
+     "start": 65.066,
+     "end": 65.146
+    },
+    {
+     "w": "pile",
+     "start": 65.306,
+     "end": 65.466
+    },
+    {
+     "w": "of",
+     "start": 65.506,
+     "end": 65.546
+    },
+    {
+     "w": "snow",
+     "start": 65.706,
+     "end": 66.106
+    },
+    {
+     "w": "it's",
+     "start": 66.426,
+     "end": 66.546
+    },
+    {
+     "w": "a",
+     "start": 66.586,
+     "end": 66.666
+    },
+    {
+     "w": "giant",
+     "start": 66.746,
+     "end": 67.066
+    },
+    {
+     "w": "winter",
+     "start": 67.226,
+     "end": 67.466
+    },
+    {
+     "w": "coat",
+     "start": 67.546,
+     "end": 67.786
+    },
+    {
+     "w": "you",
+     "start": 67.866,
+     "end": 67.946
+    },
+    {
+     "w": "can",
+     "start": 68.026,
+     "end": 68.106
+    },
+    {
+     "w": "live",
+     "start": 68.186,
+     "end": 68.346
+    },
+    {
+     "w": "in",
+     "start": 68.426,
+     "end": 68.586
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 68.884,
+   "end": 69.889,
+   "words": [
+    {
+     "w": "and",
+     "start": 68.884,
+     "end": 69.016
+    },
+    {
+     "w": "that's",
+     "start": 69.136,
+     "end": 69.336
+    },
+    {
+     "w": "how",
+     "start": 69.536,
+     "end": 69.736
+    }
+   ]
+  }
+ ]
+}

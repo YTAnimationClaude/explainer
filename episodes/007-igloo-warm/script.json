@@ -1,0 +1,85 @@
+{
+  "title": "Why an Igloo Is Warm",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you live on the ice, you already have plenty of snow."
+    },
+    {
+      "id": "cold",
+      "text": "But snow is freezing cold. So how can a house of snow keep you warm?"
+    },
+    {
+      "id": "air",
+      "text": "Because packed snow is full of tiny pockets of trapped air, and trapped air is one of the best blankets there is."
+    },
+    {
+      "id": "t_air",
+      "text": "That's the snow blanket.",
+      "title": "snow blanket"
+    },
+    {
+      "id": "build",
+      "text": "But a dome made of snow blocks should just fall in."
+    },
+    {
+      "id": "spiral",
+      "text": "So you cut every block with a slant and lay them in a rising spiral. Each block leans on the one before, and the last block locks the top."
+    },
+    {
+      "id": "t_spiral",
+      "text": "That's the spiral.",
+      "title": "spiral"
+    },
+    {
+      "id": "door",
+      "text": "But every time someone comes in, the warm air rushes out."
+    },
+    {
+      "id": "tunnel",
+      "text": "So you dig the entrance tunnel lower than the floor. Cold air is heavy, so it sinks and stays down in the tunnel."
+    },
+    {
+      "id": "t_tunnel",
+      "text": "That's the cold trap.",
+      "title": "cold trap"
+    },
+    {
+      "id": "sleep",
+      "text": "But where do you sleep?"
+    },
+    {
+      "id": "bench",
+      "text": "Up high, on a bench of snow covered in furs, because warm air rises. And a little hole in the roof lets the stale air out."
+    },
+    {
+      "id": "t_bench",
+      "text": "That's the warm shelf.",
+      "title": "warm shelf"
+    },
+    {
+      "id": "payoff",
+      "text": "Outside it can be minus forty degrees. Inside, with just a small lamp and your body heat, it can stay around zero, or even warmer."
+    },
+    {
+      "id": "reframe",
+      "text": "That igloo isn't a pile of snow. It's a giant winter coat you can live in."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

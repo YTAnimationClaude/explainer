@@ -1,0 +1,85 @@
+{
+  "title": "The Tower That Grows in Summer",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want the tallest tower in the world, you already have iron."
+    },
+    {
+      "id": "heavy",
+      "text": "But a solid iron tower that tall would be so heavy, it would sink into the ground."
+    },
+    {
+      "id": "lattice",
+      "text": "So you build it from thousands of thin iron bars, crossed like a net. The tower is mostly air, and the wind blows right through it."
+    },
+    {
+      "id": "t_lattice",
+      "text": "That's the lattice.",
+      "title": "lattice"
+    },
+    {
+      "id": "wind",
+      "text": "But up high the wind pushes hardest, and a straight tower would bend."
+    },
+    {
+      "id": "legs",
+      "text": "So you curve the four legs, wide at the bottom and leaning in, following the shape of the wind's push."
+    },
+    {
+      "id": "t_legs",
+      "text": "That's the curve.",
+      "title": "curve"
+    },
+    {
+      "id": "rust",
+      "text": "But iron left out in the rain turns to rust and crumbles."
+    },
+    {
+      "id": "paint",
+      "text": "So every seven years, painters climb the whole tower by hand and cover it in about sixty tonnes of paint."
+    },
+    {
+      "id": "t_paint",
+      "text": "That's the paint coat.",
+      "title": "paint coat"
+    },
+    {
+      "id": "hot",
+      "text": "But when the summer sun heats the iron, every bar gets a little longer."
+    },
+    {
+      "id": "grow",
+      "text": "So the tower grows. On a hot day the top rises about fifteen centimetres, and leans away from the sun."
+    },
+    {
+      "id": "t_grow",
+      "text": "That's the summer stretch.",
+      "title": "summer stretch"
+    },
+    {
+      "id": "payoff",
+      "text": "It's made of eighteen thousand iron pieces and two and a half million rivets. And if you melted it all down, the iron would cover its base only six centimetres deep."
+    },
+    {
+      "id": "reframe",
+      "text": "That tower isn't a building. It's a giant iron skeleton that breathes with the seasons."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

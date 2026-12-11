@@ -1,0 +1,84 @@
+{
+  "title": "Lifting Ships Over a Mountain",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want to sail from one ocean to the other, you already have a ship."
+    },
+    {
+      "id": "long",
+      "text": "But the way around South America is about thirteen thousand kilometres long."
+    },
+    {
+      "id": "cut",
+      "text": "So you cut through the narrowest land you can find, in Panama."
+    },
+    {
+      "id": "hills",
+      "text": "But in the middle there are hills, and digging all of them down to sea level is too much."
+    },
+    {
+      "id": "locks",
+      "text": "So instead of digging the hills away, you lift the ship over them, using giant water steps called locks."
+    },
+    {
+      "id": "t_locks",
+      "text": "That's the water step.",
+      "title": "water step"
+    },
+    {
+      "id": "lift",
+      "text": "The ship sails into a box of water, the gates close, and water pours in until the ship floats up, step by step, twenty-six metres high."
+    },
+    {
+      "id": "water",
+      "text": "But all that water has to come from somewhere."
+    },
+    {
+      "id": "lake",
+      "text": "So you dam a river and make a giant lake right on top of the hills."
+    },
+    {
+      "id": "t_lake",
+      "text": "That's the lake on top.",
+      "title": "lake on top"
+    },
+    {
+      "id": "pumps",
+      "text": "But pumping that much water would cost a fortune."
+    },
+    {
+      "id": "gravity",
+      "text": "So you don't pump at all. The water just flows down from the lake into the locks, and the rain fills the lake again."
+    },
+    {
+      "id": "t_gravity",
+      "text": "That's free gravity.",
+      "title": "free gravity"
+    },
+    {
+      "id": "payoff",
+      "text": "Every ship uses about two hundred million litres of fresh water. And more than ten thousand ships cross every year."
+    },
+    {
+      "id": "reframe",
+      "text": "That canal isn't a ditch. It's a water elevator over a mountain."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}
