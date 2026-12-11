@@ -1,0 +1,28 @@
+{
+  "title": "Venice Stands on a Forest",
+  "voice": { "engine": "kokoro", "name": "am_michael", "speed": 0.9, "gap": 0.2 },
+  "voice_paid": {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_v4", "gap": 0.2},
+  "lines": [
+    { "id": "hook",    "text": "If you want to build a town in a lagoon, you already have plenty of little islands." },
+    { "id": "sink",    "text": "But the islands are soft mud, and a stone house slowly sinks right into it." },
+    { "id": "piles",   "text": "So you hammer tree trunks straight down through the mud, until they hit a layer of hard clay. Thousands of them, packed side by side." },
+    { "id": "t_piles", "text": "That's the forest.", "title": "forest" },
+
+    { "id": "rot",     "text": "But wood rots. Give it a few years and those trunks turn to mush." },
+    { "id": "mud",     "text": "So you keep them buried deep in the wet mud, where there's no air. The fungus that rots wood can't live without air, so the trunks stay strong." },
+    { "id": "t_mud",   "text": "That's the mud seal.", "title": "mud seal" },
+
+    { "id": "salt",    "text": "But the lagoon is salty, and salt water creeps up into your bricks and crumbles them." },
+    { "id": "stone",   "text": "So you start every wall with a thick band of white Istrian stone. Water can't soak into it, so the salt stays out." },
+    { "id": "t_stone", "text": "That's the stone base.", "title": "stone base" },
+
+    { "id": "drink",   "text": "But you're surrounded by water, and you can't drink a drop of it." },
+    { "id": "square",  "text": "So you turn the whole town square into a funnel. Rain runs into hidden grates, soaks down through clean sand, and fills a giant clay tank." },
+    { "id": "well",    "text": "Then you drop a bucket down the well in the middle, and pull up fresh water." },
+    { "id": "t_well",  "text": "That's the cistern.", "title": "cistern" },
+
+    { "id": "payoff",  "text": "One church in Venice, Santa Maria della Salute, stands on more than a million wooden poles. Some of the poles under the city have been down there for over a thousand years." },
+    { "id": "reframe", "text": "Venice isn't floating. It's standing on an upside-down forest." },
+    { "id": "loop",    "text": "And that's how," }
+  ]
+}

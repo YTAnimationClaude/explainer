@@ -1,0 +1,1404 @@
+{
+ "title": "Venice Stands on a Forest",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 85.793,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you want to build a town in a lagoon, you already have plenty of little islands.",
+   "start": 0.05,
+   "end": 4.827,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.173
+    },
+    {
+     "w": "you",
+     "start": 0.213,
+     "end": 0.253
+    },
+    {
+     "w": "want",
+     "start": 0.333,
+     "end": 0.413
+    },
+    {
+     "w": "to",
+     "start": 0.493,
+     "end": 0.573
+    },
+    {
+     "w": "build",
+     "start": 0.653,
+     "end": 0.813
+    },
+    {
+     "w": "a",
+     "start": 0.853,
+     "end": 0.893
+    },
+    {
+     "w": "town",
+     "start": 0.973,
+     "end": 1.373
+    },
+    {
+     "w": "in",
+     "start": 1.413,
+     "end": 1.453
+    },
+    {
+     "w": "a",
+     "start": 1.533,
+     "end": 1.573
+    },
+    {
+     "w": "lagoon",
+     "start": 1.613,
+     "end": 2.173
+    },
+    {
+     "w": "you",
+     "start": 2.493,
+     "end": 2.653
+    },
+    {
+     "w": "already",
+     "start": 2.893,
+     "end": 3.133
+    },
+    {
+     "w": "have",
+     "start": 3.293,
+     "end": 3.453
+    },
+    {
+     "w": "plenty",
+     "start": 3.533,
+     "end": 3.853
+    },
+    {
+     "w": "of",
+     "start": 3.893,
+     "end": 3.933
+    },
+    {
+     "w": "little",
+     "start": 4.013,
+     "end": 4.173
+    },
+    {
+     "w": "islands",
+     "start": 4.253,
+     "end": 4.733
+    }
+   ]
+  },
+  {
+   "id": "sink",
+   "text": "But the islands are soft mud, and a stone house slowly sinks right into it.",
+   "start": 5.027,
+   "end": 10.181,
+   "words": [
+    {
+     "w": "but",
+     "start": 5.027,
+     "end": 5.108
+    },
+    {
+     "w": "the",
+     "start": 5.148,
+     "end": 5.188
+    },
+    {
+     "w": "islands",
+     "start": 5.348,
+     "end": 5.748
+    },
+    {
+     "w": "are",
+     "start": 5.868,
+     "end": 5.988
+    },
+    {
+     "w": "soft",
+     "start": 6.188,
+     "end": 6.388
+    },
+    {
+     "w": "mud",
+     "start": 6.548,
+     "end": 6.868
+    },
+    {
+     "w": "and",
+     "start": 7.148,
+     "end": 7.188
+    },
+    {
+     "w": "a",
+     "start": 7.268,
+     "end": 7.348
+    },
+    {
+     "w": "stone",
+     "start": 7.428,
+     "end": 7.748
+    },
+    {
+     "w": "house",
+     "start": 7.828,
+     "end": 8.228
+    },
+    {
+     "w": "slowly",
+     "start": 8.428,
+     "end": 8.868
+    },
+    {
+     "w": "sinks",
+     "start": 8.948,
+     "end": 9.348
+    },
+    {
+     "w": "right",
+     "start": 9.428,
+     "end": 9.588
+    },
+    {
+     "w": "into",
+     "start": 9.668,
+     "end": 9.908
+    },
+    {
+     "w": "it",
+     "start": 9.988,
+     "end": 10.068
+    }
+   ]
+  },
+  {
+   "id": "piles",
+   "text": "So you hammer tree trunks straight down through the mud, until they hit a layer of hard clay. Thousands of them, packed side by side.",
+   "start": 10.381,
+   "end": 18.445,
+   "words": [
+    {
+     "w": "so",
+     "start": 10.381,
+     "end": 10.528
+    },
+    {
+     "w": "you",
+     "start": 10.608,
+     "end": 10.688
+    },
+    {
+     "w": "hammer",
+     "start": 10.768,
+     "end": 11.088
+    },
+    {
+     "w": "tree",
+     "start": 11.168,
+     "end": 11.328
+    },
+    {
+     "w": "trunks",
+     "start": 11.408,
+     "end": 11.808
+    },
+    {
+     "w": "straight",
+     "start": 12.048,
+     "end": 12.288
+    },
+    {
+     "w": "down",
+     "start": 12.448,
+     "end": 12.608
+    },
+    {
+     "w": "through",
+     "start": 12.728,
+     "end": 12.848
+    },
+    {
+     "w": "the",
+     "start": 12.928,
+     "end": 13.008
+    },
+    {
+     "w": "mud",
+     "start": 13.088,
+     "end": 13.328
+    },
+    {
+     "w": "until",
+     "start": 13.608,
+     "end": 13.728
+    },
+    {
+     "w": "they",
+     "start": 13.808,
+     "end": 13.888
+    },
+    {
+     "w": "hit",
+     "start": 13.968,
+     "end": 14.048
+    },
+    {
+     "w": "a",
+     "start": 14.101,
+     "end": 14.155
+    },
+    {
+     "w": "layer",
+     "start": 14.208,
+     "end": 14.448
+    },
+    {
+     "w": "of",
+     "start": 14.528,
+     "end": 14.608
+    },
+    {
+     "w": "hard",
+     "start": 14.688,
+     "end": 15.008
+    },
+    {
+     "w": "clay",
+     "start": 15.168,
+     "end": 15.488
+    },
+    {
+     "w": "thousands",
+     "start": 16.048,
+     "end": 16.528
+    },
+    {
+     "w": "of",
+     "start": 16.608,
+     "end": 16.688
+    },
+    {
+     "w": "them",
+     "start": 16.768,
+     "end": 16.848
+    },
+    {
+     "w": "packed",
+     "start": 17.248,
+     "end": 17.408
+    },
+    {
+     "w": "side",
+     "start": 17.488,
+     "end": 17.728
+    },
+    {
+     "w": "by",
+     "start": 17.808,
+     "end": 17.968
+    },
+    {
+     "w": "side",
+     "start": 18.048,
+     "end": 18.368
+    }
+   ]
+  },
+  {
+   "id": "t_piles",
+   "text": "That's the forest.",
+   "start": 18.645,
+   "end": 20.087,
+   "words": [
+    {
+     "w": "that's",
+     "start": 18.645,
+     "end": 18.967
+    },
+    {
+     "w": "the",
+     "start": 19.007,
+     "end": 19.047
+    },
+    {
+     "w": "forest",
+     "start": 19.207,
+     "end": 19.687
+    }
+   ],
+   "title": "forest"
+  },
+  {
+   "id": "rot",
+   "text": "But wood rots. Give it a few years and those trunks turn to mush.",
+   "start": 20.287,
+   "end": 24.873,
+   "words": [
+    {
+     "w": "but",
+     "start": 20.287,
+     "end": 20.473
+    },
+    {
+     "w": "wood",
+     "start": 20.633,
+     "end": 20.873
+    },
+    {
+     "w": "rots",
+     "start": 21.033,
+     "end": 21.593
+    },
+    {
+     "w": "give",
+     "start": 21.993,
+     "end": 22.073
+    },
+    {
+     "w": "it",
+     "start": 22.113,
+     "end": 22.153
+    },
+    {
+     "w": "a",
+     "start": 22.193,
+     "end": 22.233
+    },
+    {
+     "w": "few",
+     "start": 22.313,
+     "end": 22.473
+    },
+    {
+     "w": "years",
+     "start": 22.553,
+     "end": 22.873
+    },
+    {
+     "w": "and",
+     "start": 22.953,
+     "end": 23.033
+    },
+    {
+     "w": "those",
+     "start": 23.153,
+     "end": 23.273
+    },
+    {
+     "w": "trunks",
+     "start": 23.353,
+     "end": 23.753
+    },
+    {
+     "w": "turn",
+     "start": 23.873,
+     "end": 23.993
+    },
+    {
+     "w": "to",
+     "start": 24.073,
+     "end": 24.153
+    },
+    {
+     "w": "mush",
+     "start": 24.313,
+     "end": 24.713
+    }
+   ]
+  },
+  {
+   "id": "mud",
+   "text": "So you keep them buried deep in the wet mud, where there's no air. The fungus that rots wood can't live without air, so the trunks stay strong.",
+   "start": 25.073,
+   "end": 34.374,
+   "words": [
+    {
+     "w": "so",
+     "start": 25.073,
+     "end": 25.221
+    },
+    {
+     "w": "you",
+     "start": 25.301,
+     "end": 25.381
+    },
+    {
+     "w": "keep",
+     "start": 25.501,
+     "end": 25.621
+    },
+    {
+     "w": "them",
+     "start": 25.701,
+     "end": 25.781
+    },
+    {
+     "w": "buried",
+     "start": 25.861,
+     "end": 26.261
+    },
+    {
+     "w": "deep",
+     "start": 26.341,
+     "end": 26.581
+    },
+    {
+     "w": "in",
+     "start": 26.661,
+     "end": 26.741
+    },
+    {
+     "w": "the",
+     "start": 26.781,
+     "end": 26.821
+    },
+    {
+     "w": "wet",
+     "start": 26.981,
+     "end": 27.141
+    },
+    {
+     "w": "mud",
+     "start": 27.301,
+     "end": 27.541
+    },
+    {
+     "w": "where",
+     "start": 27.861,
+     "end": 27.941
+    },
+    {
+     "w": "there's",
+     "start": 27.981,
+     "end": 28.181
+    },
+    {
+     "w": "no",
+     "start": 28.261,
+     "end": 28.501
+    },
+    {
+     "w": "air",
+     "start": 28.581,
+     "end": 28.821
+    },
+    {
+     "w": "the",
+     "start": 29.381,
+     "end": 29.461
+    },
+    {
+     "w": "fungus",
+     "start": 29.581,
+     "end": 29.861
+    },
+    {
+     "w": "that",
+     "start": 29.941,
+     "end": 30.021
+    },
+    {
+     "w": "rots",
+     "start": 30.101,
+     "end": 30.421
+    },
+    {
+     "w": "wood",
+     "start": 30.501,
+     "end": 30.821
+    },
+    {
+     "w": "can't",
+     "start": 30.941,
+     "end": 31.221
+    },
+    {
+     "w": "live",
+     "start": 31.301,
+     "end": 31.461
+    },
+    {
+     "w": "without",
+     "start": 31.621,
+     "end": 31.781
+    },
+    {
+     "w": "air",
+     "start": 31.861,
+     "end": 32.181
+    },
+    {
+     "w": "so",
+     "start": 32.501,
+     "end": 32.741
+    },
+    {
+     "w": "the",
+     "start": 32.821,
+     "end": 32.981
+    },
+    {
+     "w": "trunks",
+     "start": 33.061,
+     "end": 33.461
+    },
+    {
+     "w": "stay",
+     "start": 33.541,
+     "end": 33.701
+    },
+    {
+     "w": "strong",
+     "start": 33.861,
+     "end": 34.341
+    }
+   ]
+  },
+  {
+   "id": "t_mud",
+   "text": "That's the mud seal.",
+   "start": 34.574,
+   "end": 35.871,
+   "words": [
+    {
+     "w": "that's",
+     "start": 34.574,
+     "end": 34.903
+    },
+    {
+     "w": "the",
+     "start": 34.983,
+     "end": 35.063
+    },
+    {
+     "w": "mud",
+     "start": 35.143,
+     "end": 35.303
+    },
+    {
+     "w": "seal",
+     "start": 35.463,
+     "end": 35.783
+    }
+   ],
+   "title": "mud seal"
+  },
+  {
+   "id": "salt",
+   "text": "But the lagoon is salty, and salt water creeps up into your bricks and crumbles them.",
+   "start": 36.071,
+   "end": 41.095,
+   "words": [
+    {
+     "w": "but",
+     "start": 36.071,
+     "end": 36.152
+    },
+    {
+     "w": "the",
+     "start": 36.232,
+     "end": 36.272
+    },
+    {
+     "w": "lagoon",
+     "start": 36.312,
+     "end": 36.712
+    },
+    {
+     "w": "is",
+     "start": 36.792,
+     "end": 36.952
+    },
+    {
+     "w": "salty",
+     "start": 37.032,
+     "end": 37.512
+    },
+    {
+     "w": "and",
+     "start": 37.832,
+     "end": 37.912
+    },
+    {
+     "w": "salt",
+     "start": 37.992,
+     "end": 38.232
+    },
+    {
+     "w": "water",
+     "start": 38.312,
+     "end": 38.632
+    },
+    {
+     "w": "creeps",
+     "start": 38.712,
+     "end": 39.032
+    },
+    {
+     "w": "up",
+     "start": 39.112,
+     "end": 39.192
+    },
+    {
+     "w": "into",
+     "start": 39.272,
+     "end": 39.432
+    },
+    {
+     "w": "your",
+     "start": 39.552,
+     "end": 39.672
+    },
+    {
+     "w": "bricks",
+     "start": 39.712,
+     "end": 40.072
+    },
+    {
+     "w": "and",
+     "start": 40.192,
+     "end": 40.312
+    },
+    {
+     "w": "crumbles",
+     "start": 40.392,
+     "end": 40.792
+    },
+    {
+     "w": "them",
+     "start": 40.872,
+     "end": 41.032
+    }
+   ]
+  },
+  {
+   "id": "stone",
+   "text": "So you start every wall with a thick band of white Istrian stone. Water can't soak into it, so the salt stays out.",
+   "start": 41.295,
+   "end": 48.463,
+   "words": [
+    {
+     "w": "so",
+     "start": 41.295,
+     "end": 41.442
+    },
+    {
+     "w": "you",
+     "start": 41.522,
+     "end": 41.602
+    },
+    {
+     "w": "start",
+     "start": 41.762,
+     "end": 41.922
+    },
+    {
+     "w": "every",
+     "start": 42.002,
+     "end": 42.242
+    },
+    {
+     "w": "wall",
+     "start": 42.402,
+     "end": 42.642
+    },
+    {
+     "w": "with",
+     "start": 42.722,
+     "end": 42.802
+    },
+    {
+     "w": "a",
+     "start": 42.882,
+     "end": 43.042
+    },
+    {
+     "w": "thick",
+     "start": 43.122,
+     "end": 43.282
+    },
+    {
+     "w": "band",
+     "start": 43.442,
+     "end": 43.682
+    },
+    {
+     "w": "of",
+     "start": 43.762,
+     "end": 43.842
+    },
+    {
+     "w": "white",
+     "start": 43.922,
+     "end": 44.162
+    },
+    {
+     "w": "istrian",
+     "start": 44.242,
+     "end": 44.722
+    },
+    {
+     "w": "stone",
+     "start": 44.802,
+     "end": 45.202
+    },
+    {
+     "w": "water",
+     "start": 45.682,
+     "end": 45.922
+    },
+    {
+     "w": "can't",
+     "start": 46.002,
+     "end": 46.162
+    },
+    {
+     "w": "soak",
+     "start": 46.242,
+     "end": 46.482
+    },
+    {
+     "w": "into",
+     "start": 46.602,
+     "end": 46.722
+    },
+    {
+     "w": "it",
+     "start": 46.802,
+     "end": 46.882
+    },
+    {
+     "w": "so",
+     "start": 47.202,
+     "end": 47.282
+    },
+    {
+     "w": "the",
+     "start": 47.322,
+     "end": 47.362
+    },
+    {
+     "w": "salt",
+     "start": 47.442,
+     "end": 47.762
+    },
+    {
+     "w": "stays",
+     "start": 47.842,
+     "end": 48.082
+    },
+    {
+     "w": "out",
+     "start": 48.162,
+     "end": 48.402
+    }
+   ]
+  },
+  {
+   "id": "t_stone",
+   "text": "That's the stone base.",
+   "start": 48.663,
+   "end": 50.051,
+   "words": [
+    {
+     "w": "that's",
+     "start": 48.663,
+     "end": 48.97
+    },
+    {
+     "w": "the",
+     "start": 49.01,
+     "end": 49.05
+    },
+    {
+     "w": "stone",
+     "start": 49.13,
+     "end": 49.45
+    },
+    {
+     "w": "base",
+     "start": 49.53,
+     "end": 49.93
+    }
+   ],
+   "title": "stone base"
+  },
+  {
+   "id": "drink",
+   "text": "But you're surrounded by water, and you can't drink a drop of it.",
+   "start": 50.252,
+   "end": 54.244,
+   "words": [
+    {
+     "w": "but",
+     "start": 50.252,
+     "end": 50.351
+    },
+    {
+     "w": "you're",
+     "start": 50.391,
+     "end": 50.591
+    },
+    {
+     "w": "surrounded",
+     "start": 50.711,
+     "end": 51.231
+    },
+    {
+     "w": "by",
+     "start": 51.351,
+     "end": 51.471
+    },
+    {
+     "w": "water",
+     "start": 51.551,
+     "end": 51.951
+    },
+    {
+     "w": "and",
+     "start": 52.351,
+     "end": 52.431
+    },
+    {
+     "w": "you",
+     "start": 52.511,
+     "end": 52.671
+    },
+    {
+     "w": "can't",
+     "start": 52.751,
+     "end": 52.991
+    },
+    {
+     "w": "drink",
+     "start": 53.071,
+     "end": 53.231
+    },
+    {
+     "w": "a",
+     "start": 53.311,
+     "end": 53.471
+    },
+    {
+     "w": "drop",
+     "start": 53.631,
+     "end": 53.791
+    },
+    {
+     "w": "of",
+     "start": 53.871,
+     "end": 53.951
+    },
+    {
+     "w": "it",
+     "start": 54.071,
+     "end": 54.191
+    }
+   ]
+  },
+  {
+   "id": "square",
+   "text": "So you turn the whole town square into a funnel. Rain runs into hidden grates, soaks down through clean sand, and fills a giant clay tank.",
+   "start": 54.444,
+   "end": 63.666,
+   "words": [
+    {
+     "w": "so",
+     "start": 54.444,
+     "end": 54.591
+    },
+    {
+     "w": "you",
+     "start": 54.671,
+     "end": 54.751
+    },
+    {
+     "w": "turn",
+     "start": 54.871,
+     "end": 54.991
+    },
+    {
+     "w": "the",
+     "start": 55.071,
+     "end": 55.151
+    },
+    {
+     "w": "whole",
+     "start": 55.231,
+     "end": 55.471
+    },
+    {
+     "w": "town",
+     "start": 55.551,
+     "end": 55.791
+    },
+    {
+     "w": "square",
+     "start": 55.871,
+     "end": 56.351
+    },
+    {
+     "w": "into",
+     "start": 56.431,
+     "end": 56.591
+    },
+    {
+     "w": "a",
+     "start": 56.671,
+     "end": 56.831
+    },
+    {
+     "w": "funnel",
+     "start": 56.911,
+     "end": 57.231
+    },
+    {
+     "w": "rain",
+     "start": 57.711,
+     "end": 57.951
+    },
+    {
+     "w": "runs",
+     "start": 58.031,
+     "end": 58.271
+    },
+    {
+     "w": "into",
+     "start": 58.391,
+     "end": 58.511
+    },
+    {
+     "w": "hidden",
+     "start": 58.631,
+     "end": 58.751
+    },
+    {
+     "w": "grates",
+     "start": 58.831,
+     "end": 59.231
+    },
+    {
+     "w": "soaks",
+     "start": 59.631,
+     "end": 59.951
+    },
+    {
+     "w": "down",
+     "start": 60.071,
+     "end": 60.191
+    },
+    {
+     "w": "through",
+     "start": 60.271,
+     "end": 60.511
+    },
+    {
+     "w": "clean",
+     "start": 60.671,
+     "end": 60.831
+    },
+    {
+     "w": "sand",
+     "start": 60.911,
+     "end": 61.311
+    },
+    {
+     "w": "and",
+     "start": 61.551,
+     "end": 61.711
+    },
+    {
+     "w": "fills",
+     "start": 61.791,
+     "end": 62.111
+    },
+    {
+     "w": "a",
+     "start": 62.191,
+     "end": 62.351
+    },
+    {
+     "w": "giant",
+     "start": 62.431,
+     "end": 62.831
+    },
+    {
+     "w": "clay",
+     "start": 62.871,
+     "end": 63.071
+    },
+    {
+     "w": "tank",
+     "start": 63.231,
+     "end": 63.551
+    }
+   ]
+  },
+  {
+   "id": "well",
+   "text": "Then you drop a bucket down the well in the middle, and pull up fresh water.",
+   "start": 63.867,
+   "end": 68.002,
+   "words": [
+    {
+     "w": "then",
+     "start": 63.867,
+     "end": 64.106
+    },
+    {
+     "w": "you",
+     "start": 64.186,
+     "end": 64.267
+    },
+    {
+     "w": "drop",
+     "start": 64.386,
+     "end": 64.507
+    },
+    {
+     "w": "a",
+     "start": 64.587,
+     "end": 64.666
+    },
+    {
+     "w": "bucket",
+     "start": 64.867,
+     "end": 65.067
+    },
+    {
+     "w": "down",
+     "start": 65.186,
+     "end": 65.306
+    },
+    {
+     "w": "the",
+     "start": 65.347,
+     "end": 65.386
+    },
+    {
+     "w": "well",
+     "start": 65.466,
+     "end": 65.707
+    },
+    {
+     "w": "in",
+     "start": 65.746,
+     "end": 65.787
+    },
+    {
+     "w": "the",
+     "start": 65.867,
+     "end": 65.947
+    },
+    {
+     "w": "middle",
+     "start": 66.106,
+     "end": 66.267
+    },
+    {
+     "w": "and",
+     "start": 66.627,
+     "end": 66.746
+    },
+    {
+     "w": "pull",
+     "start": 66.826,
+     "end": 66.907
+    },
+    {
+     "w": "up",
+     "start": 66.987,
+     "end": 67.147
+    },
+    {
+     "w": "fresh",
+     "start": 67.227,
+     "end": 67.466
+    },
+    {
+     "w": "water",
+     "start": 67.547,
+     "end": 67.867
+    }
+   ]
+  },
+  {
+   "id": "t_well",
+   "text": "That's the cistern.",
+   "start": 68.201,
+   "end": 69.367,
+   "words": [
+    {
+     "w": "that's",
+     "start": 68.201,
+     "end": 68.532
+    },
+    {
+     "w": "the",
+     "start": 68.572,
+     "end": 68.612
+    },
+    {
+     "w": "cistern",
+     "start": 68.692,
+     "end": 69.252
+    }
+   ],
+   "title": "cistern"
+  },
+  {
+   "id": "payoff",
+   "text": "One church in Venice, Santa Maria della Salute, stands on more than a million wooden poles. Some of the poles under the city have been down there for over a thousand years.",
+   "start": 69.567,
+   "end": 79.871,
+   "words": [
+    {
+     "w": "one",
+     "start": 69.567,
+     "end": 69.805
+    },
+    {
+     "w": "church",
+     "start": 69.885,
+     "end": 70.045
+    },
+    {
+     "w": "in",
+     "start": 70.125,
+     "end": 70.205
+    },
+    {
+     "w": "venice",
+     "start": 70.285,
+     "end": 70.685
+    },
+    {
+     "w": "santa",
+     "start": 71.005,
+     "end": 71.245
+    },
+    {
+     "w": "maria",
+     "start": 71.325,
+     "end": 71.565
+    },
+    {
+     "w": "della",
+     "start": 71.645,
+     "end": 71.805
+    },
+    {
+     "w": "salute",
+     "start": 71.885,
+     "end": 72.365
+    },
+    {
+     "w": "stands",
+     "start": 72.685,
+     "end": 73.005
+    },
+    {
+     "w": "on",
+     "start": 73.085,
+     "end": 73.245
+    },
+    {
+     "w": "more",
+     "start": 73.325,
+     "end": 73.405
+    },
+    {
+     "w": "than",
+     "start": 73.485,
+     "end": 73.565
+    },
+    {
+     "w": "a",
+     "start": 73.685,
+     "end": 73.805
+    },
+    {
+     "w": "million",
+     "start": 73.885,
+     "end": 74.285
+    },
+    {
+     "w": "wooden",
+     "start": 74.445,
+     "end": 74.685
+    },
+    {
+     "w": "poles",
+     "start": 74.845,
+     "end": 75.325
+    },
+    {
+     "w": "some",
+     "start": 75.885,
+     "end": 75.965
+    },
+    {
+     "w": "of",
+     "start": 76.005,
+     "end": 76.045
+    },
+    {
+     "w": "the",
+     "start": 76.125,
+     "end": 76.205
+    },
+    {
+     "w": "poles",
+     "start": 76.285,
+     "end": 76.525
+    },
+    {
+     "w": "under",
+     "start": 76.645,
+     "end": 76.765
+    },
+    {
+     "w": "the",
+     "start": 76.845,
+     "end": 76.925
+    },
+    {
+     "w": "city",
+     "start": 77.085,
+     "end": 77.245
+    },
+    {
+     "w": "have",
+     "start": 77.325,
+     "end": 77.405
+    },
+    {
+     "w": "been",
+     "start": 77.485,
+     "end": 77.565
+    },
+    {
+     "w": "down",
+     "start": 77.645,
+     "end": 77.805
+    },
+    {
+     "w": "there",
+     "start": 77.885,
+     "end": 78.045
+    },
+    {
+     "w": "for",
+     "start": 78.125,
+     "end": 78.205
+    },
+    {
+     "w": "over",
+     "start": 78.325,
+     "end": 78.445
+    },
+    {
+     "w": "a",
+     "start": 78.565,
+     "end": 78.685
+    },
+    {
+     "w": "thousand",
+     "start": 78.765,
+     "end": 79.165
+    },
+    {
+     "w": "years",
+     "start": 79.325,
+     "end": 79.805
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "Venice isn't floating. It's standing on an upside-down forest.",
+   "start": 80.071,
+   "end": 84.363,
+   "words": [
+    {
+     "w": "venice",
+     "start": 80.071,
+     "end": 80.462
+    },
+    {
+     "w": "isn't",
+     "start": 80.542,
+     "end": 80.782
+    },
+    {
+     "w": "floating",
+     "start": 80.942,
+     "end": 81.422
+    },
+    {
+     "w": "it's",
+     "start": 81.902,
+     "end": 82.062
+    },
+    {
+     "w": "standing",
+     "start": 82.302,
+     "end": 82.542
+    },
+    {
+     "w": "on",
+     "start": 82.622,
+     "end": 82.702
+    },
+    {
+     "w": "an",
+     "start": 82.782,
+     "end": 82.862
+    },
+    {
+     "w": "upside-down",
+     "start": 82.942,
+     "end": 83.582
+    },
+    {
+     "w": "forest",
+     "start": 83.742,
+     "end": 84.302
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 84.563,
+   "end": 85.593,
+   "words": [
+    {
+     "w": "and",
+     "start": 84.563,
+     "end": 84.739
+    },
+    {
+     "w": "that's",
+     "start": 84.859,
+     "end": 85.059
+    },
+    {
+     "w": "how",
+     "start": 85.259,
+     "end": 85.459
+    }
+   ]
+  }
+ ]
+}
