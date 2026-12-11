@@ -1,5 +1,10 @@
 {
   "youtube": {
-    "slot_conflict": "001-desert-ice"
+    "done": true,
+    "at": "2026-12-11T10:20:36Z",
+    "id": "oCq0H-5mLVM",
+    "url": "https://youtube.com/shorts/oCq0H-5mLVM",
+    "scheduled_for": "2026-12-11T17:00:00Z",
+    "thumbnail": "refused: POST https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=oCq0H-5mLVM&uploadType=media -> HTTP 403: b'{\\n  \"error\": {\\n    \"code\": 403,\\n    \"message\": \"The authenticated user doesn\\'t have permissions to upload and set custom video thumbnails.\",\\n    \"errors\": [\\n      {\\n        \"me"
   }
 }
