@@ -1,0 +1,33 @@
+{
+  "title": "The Beaver's Front Door",
+  "voice": { "engine": "kokoro", "name": "am_michael", "speed": 0.9, "gap": 0.2 },
+  "voice_paid": {"engine": "elevenlabs", "name": "Jarnathan", "model": "eleven_v4", "gap": 0.2},
+  "lines": [
+    { "id": "hook",     "text": "If you're a beaver and you pile sticks in a pond, you already have a house." },
+    { "id": "wolf",     "text": "But a wolf can just walk right in." },
+    { "id": "door",     "text": "So you chew your way in from below, and the only door is underwater." },
+    { "id": "breath",   "text": "Anything that wants in has to hold its breath." },
+    { "id": "t_door",   "text": "That's the front door.", "title": "front door" },
+
+    { "id": "freeze",   "text": "But in winter the pond freezes, and the ice could seal that door shut." },
+    { "id": "dam",      "text": "So you block the stream with sticks, stones and mud, until the water is about three feet deep. Too deep to freeze to the bottom." },
+    { "id": "t_dam",    "text": "That's the dam.", "title": "dam" },
+
+    { "id": "bear",     "text": "But a hungry bear can rip a pile of sticks apart." },
+    { "id": "mud",      "text": "So you pack mud all over the outside. When winter comes, it freezes as hard as concrete." },
+    { "id": "t_mud",    "text": "That's the plaster.", "title": "plaster" },
+
+    { "id": "air",      "text": "But now you're sealed inside a ball of frozen mud, with no fresh air." },
+    { "id": "top",      "text": "So you leave the very top bare, just loose sticks. Warm air drifts out, and fresh air comes in." },
+    { "id": "t_vent",   "text": "That's the chimney.", "title": "chimney" },
+
+    { "id": "ice",      "text": "But for months the pond is under ice, and there's nothing to eat." },
+    { "id": "cache",    "text": "So all autumn, you push branches into the mud right outside your door. The cold water keeps them fresh, like a fridge." },
+    { "id": "grab",     "text": "When you're hungry, you swim out under the ice and grab one." },
+    { "id": "t_cache",  "text": "That's the pantry.", "title": "pantry" },
+
+    { "id": "payoff",   "text": "The longest beaver dam ever found is in Canada. It's about half a mile long, and it was first spotted on satellite photos." },
+    { "id": "reframe",  "text": "That pile of sticks isn't a mess. It's a fortress with a moat, a pantry, and an underwater door." },
+    { "id": "loop",     "text": "And that's how," }
+  ]
+}

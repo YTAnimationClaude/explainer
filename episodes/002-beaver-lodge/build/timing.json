@@ -1,0 +1,1457 @@
+{
+ "title": "The Beaver's Front Door",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 86.604,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you're a beaver and you pile sticks in a pond, you already have a house.",
+   "start": 0.05,
+   "end": 4.588,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.188
+    },
+    {
+     "w": "you're",
+     "start": 0.228,
+     "end": 0.348
+    },
+    {
+     "w": "a",
+     "start": 0.388,
+     "end": 0.428
+    },
+    {
+     "w": "beaver",
+     "start": 0.588,
+     "end": 1.068
+    },
+    {
+     "w": "and",
+     "start": 1.148,
+     "end": 1.308
+    },
+    {
+     "w": "you",
+     "start": 1.348,
+     "end": 1.388
+    },
+    {
+     "w": "pile",
+     "start": 1.468,
+     "end": 1.708
+    },
+    {
+     "w": "sticks",
+     "start": 1.788,
+     "end": 2.108
+    },
+    {
+     "w": "in",
+     "start": 2.148,
+     "end": 2.188
+    },
+    {
+     "w": "a",
+     "start": 2.228,
+     "end": 2.268
+    },
+    {
+     "w": "pond",
+     "start": 2.348,
+     "end": 2.828
+    },
+    {
+     "w": "you",
+     "start": 3.228,
+     "end": 3.308
+    },
+    {
+     "w": "already",
+     "start": 3.508,
+     "end": 3.708
+    },
+    {
+     "w": "have",
+     "start": 3.788,
+     "end": 3.868
+    },
+    {
+     "w": "a",
+     "start": 3.908,
+     "end": 3.948
+    },
+    {
+     "w": "house",
+     "start": 4.148,
+     "end": 4.348
+    }
+   ]
+  },
+  {
+   "id": "wolf",
+   "text": "But a wolf can just walk right in.",
+   "start": 4.788,
+   "end": 6.791,
+   "words": [
+    {
+     "w": "but",
+     "start": 4.788,
+     "end": 4.851
+    },
+    {
+     "w": "a",
+     "start": 4.891,
+     "end": 4.931
+    },
+    {
+     "w": "wolf",
+     "start": 5.091,
+     "end": 5.411
+    },
+    {
+     "w": "can",
+     "start": 5.491,
+     "end": 5.651
+    },
+    {
+     "w": "just",
+     "start": 5.731,
+     "end": 5.811
+    },
+    {
+     "w": "walk",
+     "start": 5.971,
+     "end": 6.211
+    },
+    {
+     "w": "right",
+     "start": 6.291,
+     "end": 6.451
+    },
+    {
+     "w": "in",
+     "start": 6.531,
+     "end": 6.771
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "text": "So you chew your way in from below, and the only door is underwater.",
+   "start": 6.991,
+   "end": 11.655,
+   "words": [
+    {
+     "w": "so",
+     "start": 6.991,
+     "end": 7.229
+    },
+    {
+     "w": "you",
+     "start": 7.389,
+     "end": 7.55
+    },
+    {
+     "w": "chew",
+     "start": 7.629,
+     "end": 7.869
+    },
+    {
+     "w": "your",
+     "start": 7.949,
+     "end": 8.029
+    },
+    {
+     "w": "way",
+     "start": 8.11,
+     "end": 8.269
+    },
+    {
+     "w": "in",
+     "start": 8.349,
+     "end": 8.509
+    },
+    {
+     "w": "from",
+     "start": 8.589,
+     "end": 8.669
+    },
+    {
+     "w": "below",
+     "start": 8.749,
+     "end": 9.229
+    },
+    {
+     "w": "and",
+     "start": 9.509,
+     "end": 9.55
+    },
+    {
+     "w": "the",
+     "start": 9.63,
+     "end": 9.749
+    },
+    {
+     "w": "only",
+     "start": 9.869,
+     "end": 10.11
+    },
+    {
+     "w": "door",
+     "start": 10.189,
+     "end": 10.589
+    },
+    {
+     "w": "is",
+     "start": 10.669,
+     "end": 10.749
+    },
+    {
+     "w": "underwater",
+     "start": 10.909,
+     "end": 11.549
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "text": "Anything that wants in has to hold its breath.",
+   "start": 11.855,
+   "end": 14.836,
+   "words": [
+    {
+     "w": "anything",
+     "start": 11.855,
+     "end": 12.251
+    },
+    {
+     "w": "that",
+     "start": 12.331,
+     "end": 12.411
+    },
+    {
+     "w": "wants",
+     "start": 12.491,
+     "end": 12.731
+    },
+    {
+     "w": "in",
+     "start": 12.891,
+     "end": 13.131
+    },
+    {
+     "w": "has",
+     "start": 13.371,
+     "end": 13.611
+    },
+    {
+     "w": "to",
+     "start": 13.651,
+     "end": 13.691
+    },
+    {
+     "w": "hold",
+     "start": 13.851,
+     "end": 14.011
+    },
+    {
+     "w": "its",
+     "start": 14.091,
+     "end": 14.251
+    },
+    {
+     "w": "breath",
+     "start": 14.331,
+     "end": 14.731
+    }
+   ]
+  },
+  {
+   "id": "t_door",
+   "text": "That's the front door.",
+   "start": 15.036,
+   "end": 16.27,
+   "words": [
+    {
+     "w": "that's",
+     "start": 15.036,
+     "end": 15.327
+    },
+    {
+     "w": "the",
+     "start": 15.367,
+     "end": 15.407
+    },
+    {
+     "w": "front",
+     "start": 15.567,
+     "end": 15.727
+    },
+    {
+     "w": "door",
+     "start": 15.807,
+     "end": 16.207
+    }
+   ],
+   "title": "front door"
+  },
+  {
+   "id": "freeze",
+   "text": "But in winter the pond freezes, and the ice could seal that door shut.",
+   "start": 16.47,
+   "end": 21.047,
+   "words": [
+    {
+     "w": "but",
+     "start": 16.47,
+     "end": 16.586
+    },
+    {
+     "w": "in",
+     "start": 16.666,
+     "end": 16.746
+    },
+    {
+     "w": "winter",
+     "start": 16.826,
+     "end": 17.226
+    },
+    {
+     "w": "the",
+     "start": 17.386,
+     "end": 17.546
+    },
+    {
+     "w": "pond",
+     "start": 17.626,
+     "end": 17.866
+    },
+    {
+     "w": "freezes",
+     "start": 18.026,
+     "end": 18.586
+    },
+    {
+     "w": "and",
+     "start": 18.866,
+     "end": 18.906
+    },
+    {
+     "w": "the",
+     "start": 18.986,
+     "end": 19.066
+    },
+    {
+     "w": "ice",
+     "start": 19.146,
+     "end": 19.386
+    },
+    {
+     "w": "could",
+     "start": 19.466,
+     "end": 19.626
+    },
+    {
+     "w": "seal",
+     "start": 19.786,
+     "end": 20.026
+    },
+    {
+     "w": "that",
+     "start": 20.146,
+     "end": 20.266
+    },
+    {
+     "w": "door",
+     "start": 20.386,
+     "end": 20.506
+    },
+    {
+     "w": "shut",
+     "start": 20.666,
+     "end": 20.986
+    }
+   ]
+  },
+  {
+   "id": "dam",
+   "text": "So you block the stream with sticks, stones and mud, until the water is about three feet deep. Too deep to freeze to the bottom.",
+   "start": 21.247,
+   "end": 28.867,
+   "words": [
+    {
+     "w": "so",
+     "start": 21.247,
+     "end": 21.395
+    },
+    {
+     "w": "you",
+     "start": 21.475,
+     "end": 21.555
+    },
+    {
+     "w": "block",
+     "start": 21.715,
+     "end": 21.875
+    },
+    {
+     "w": "the",
+     "start": 21.915,
+     "end": 21.955
+    },
+    {
+     "w": "stream",
+     "start": 22.035,
+     "end": 22.435
+    },
+    {
+     "w": "with",
+     "start": 22.515,
+     "end": 22.595
+    },
+    {
+     "w": "sticks",
+     "start": 22.675,
+     "end": 23.155
+    },
+    {
+     "w": "stones",
+     "start": 23.395,
+     "end": 23.875
+    },
+    {
+     "w": "and",
+     "start": 23.955,
+     "end": 24.035
+    },
+    {
+     "w": "mud",
+     "start": 24.195,
+     "end": 24.435
+    },
+    {
+     "w": "until",
+     "start": 24.795,
+     "end": 24.915
+    },
+    {
+     "w": "the",
+     "start": 24.955,
+     "end": 24.995
+    },
+    {
+     "w": "water",
+     "start": 25.075,
+     "end": 25.395
+    },
+    {
+     "w": "is",
+     "start": 25.475,
+     "end": 25.555
+    },
+    {
+     "w": "about",
+     "start": 25.715,
+     "end": 25.875
+    },
+    {
+     "w": "three",
+     "start": 25.955,
+     "end": 26.115
+    },
+    {
+     "w": "feet",
+     "start": 26.275,
+     "end": 26.435
+    },
+    {
+     "w": "deep",
+     "start": 26.515,
+     "end": 26.835
+    },
+    {
+     "w": "too",
+     "start": 27.315,
+     "end": 27.475
+    },
+    {
+     "w": "deep",
+     "start": 27.555,
+     "end": 27.715
+    },
+    {
+     "w": "to",
+     "start": 27.795,
+     "end": 27.875
+    },
+    {
+     "w": "freeze",
+     "start": 27.955,
+     "end": 28.195
+    },
+    {
+     "w": "to",
+     "start": 28.235,
+     "end": 28.275
+    },
+    {
+     "w": "the",
+     "start": 28.355,
+     "end": 28.435
+    },
+    {
+     "w": "bottom",
+     "start": 28.635,
+     "end": 28.835
+    }
+   ]
+  },
+  {
+   "id": "t_dam",
+   "text": "That's the dam.",
+   "start": 29.067,
+   "end": 30.1,
+   "words": [
+    {
+     "w": "that's",
+     "start": 29.067,
+     "end": 29.396
+    },
+    {
+     "w": "the",
+     "start": 29.436,
+     "end": 29.476
+    },
+    {
+     "w": "dam",
+     "start": 29.556,
+     "end": 29.956
+    }
+   ],
+   "title": "dam"
+  },
+  {
+   "id": "bear",
+   "text": "But a hungry bear can rip a pile of sticks apart.",
+   "start": 30.3,
+   "end": 33.627,
+   "words": [
+    {
+     "w": "but",
+     "start": 30.3,
+     "end": 30.417
+    },
+    {
+     "w": "a",
+     "start": 30.457,
+     "end": 30.497
+    },
+    {
+     "w": "hungry",
+     "start": 30.577,
+     "end": 30.977
+    },
+    {
+     "w": "bear",
+     "start": 31.057,
+     "end": 31.377
+    },
+    {
+     "w": "can",
+     "start": 31.457,
+     "end": 31.697
+    },
+    {
+     "w": "rip",
+     "start": 31.777,
+     "end": 31.937
+    },
+    {
+     "w": "a",
+     "start": 32.017,
+     "end": 32.097
+    },
+    {
+     "w": "pile",
+     "start": 32.177,
+     "end": 32.417
+    },
+    {
+     "w": "of",
+     "start": 32.457,
+     "end": 32.497
+    },
+    {
+     "w": "sticks",
+     "start": 32.657,
+     "end": 32.977
+    },
+    {
+     "w": "apart",
+     "start": 33.097,
+     "end": 33.537
+    }
+   ]
+  },
+  {
+   "id": "mud",
+   "text": "So you pack mud all over the outside. When winter comes, it freezes as hard as concrete.",
+   "start": 33.827,
+   "end": 39.802,
+   "words": [
+    {
+     "w": "so",
+     "start": 33.827,
+     "end": 33.975
+    },
+    {
+     "w": "you",
+     "start": 34.055,
+     "end": 34.135
+    },
+    {
+     "w": "pack",
+     "start": 34.295,
+     "end": 34.455
+    },
+    {
+     "w": "mud",
+     "start": 34.535,
+     "end": 34.855
+    },
+    {
+     "w": "all",
+     "start": 34.935,
+     "end": 35.175
+    },
+    {
+     "w": "over",
+     "start": 35.255,
+     "end": 35.415
+    },
+    {
+     "w": "the",
+     "start": 35.455,
+     "end": 35.495
+    },
+    {
+     "w": "outside",
+     "start": 35.575,
+     "end": 36.135
+    },
+    {
+     "w": "when",
+     "start": 36.535,
+     "end": 36.615
+    },
+    {
+     "w": "winter",
+     "start": 36.695,
+     "end": 36.935
+    },
+    {
+     "w": "comes",
+     "start": 37.015,
+     "end": 37.415
+    },
+    {
+     "w": "it",
+     "start": 37.575,
+     "end": 37.655
+    },
+    {
+     "w": "freezes",
+     "start": 37.815,
+     "end": 38.215
+    },
+    {
+     "w": "as",
+     "start": 38.295,
+     "end": 38.455
+    },
+    {
+     "w": "hard",
+     "start": 38.615,
+     "end": 38.855
+    },
+    {
+     "w": "as",
+     "start": 38.935,
+     "end": 39.015
+    },
+    {
+     "w": "concrete",
+     "start": 39.095,
+     "end": 39.735
+    }
+   ]
+  },
+  {
+   "id": "t_mud",
+   "text": "That's the plaster.",
+   "start": 40.002,
+   "end": 41.116,
+   "words": [
+    {
+     "w": "that's",
+     "start": 40.002,
+     "end": 40.299
+    },
+    {
+     "w": "the",
+     "start": 40.339,
+     "end": 40.379
+    },
+    {
+     "w": "plaster",
+     "start": 40.459,
+     "end": 41.019
+    }
+   ],
+   "title": "plaster"
+  },
+  {
+   "id": "air",
+   "text": "But now you're sealed inside a ball of frozen mud, with no fresh air.",
+   "start": 41.316,
+   "end": 46.104,
+   "words": [
+    {
+     "w": "but",
+     "start": 41.316,
+     "end": 41.411
+    },
+    {
+     "w": "now",
+     "start": 41.491,
+     "end": 41.811
+    },
+    {
+     "w": "you're",
+     "start": 41.971,
+     "end": 42.211
+    },
+    {
+     "w": "sealed",
+     "start": 42.291,
+     "end": 42.531
+    },
+    {
+     "w": "inside",
+     "start": 42.611,
+     "end": 42.931
+    },
+    {
+     "w": "a",
+     "start": 43.011,
+     "end": 43.091
+    },
+    {
+     "w": "ball",
+     "start": 43.251,
+     "end": 43.411
+    },
+    {
+     "w": "of",
+     "start": 43.491,
+     "end": 43.571
+    },
+    {
+     "w": "frozen",
+     "start": 43.651,
+     "end": 44.051
+    },
+    {
+     "w": "mud",
+     "start": 44.211,
+     "end": 44.531
+    },
+    {
+     "w": "with",
+     "start": 44.971,
+     "end": 45.091
+    },
+    {
+     "w": "no",
+     "start": 45.171,
+     "end": 45.331
+    },
+    {
+     "w": "fresh",
+     "start": 45.411,
+     "end": 45.651
+    },
+    {
+     "w": "air",
+     "start": 45.731,
+     "end": 45.971
+    }
+   ]
+  },
+  {
+   "id": "top",
+   "text": "So you leave the very top bare, just loose sticks. Warm air drifts out, and fresh air comes in.",
+   "start": 46.304,
+   "end": 52.745,
+   "words": [
+    {
+     "w": "so",
+     "start": 46.304,
+     "end": 46.452
+    },
+    {
+     "w": "you",
+     "start": 46.532,
+     "end": 46.612
+    },
+    {
+     "w": "leave",
+     "start": 46.692,
+     "end": 46.772
+    },
+    {
+     "w": "the",
+     "start": 46.852,
+     "end": 47.012
+    },
+    {
+     "w": "very",
+     "start": 47.172,
+     "end": 47.332
+    },
+    {
+     "w": "top",
+     "start": 47.412,
+     "end": 47.652
+    },
+    {
+     "w": "bare",
+     "start": 47.812,
+     "end": 48.132
+    },
+    {
+     "w": "just",
+     "start": 48.452,
+     "end": 48.612
+    },
+    {
+     "w": "loose",
+     "start": 48.772,
+     "end": 49.012
+    },
+    {
+     "w": "sticks",
+     "start": 49.252,
+     "end": 49.492
+    },
+    {
+     "w": "warm",
+     "start": 49.972,
+     "end": 50.212
+    },
+    {
+     "w": "air",
+     "start": 50.292,
+     "end": 50.532
+    },
+    {
+     "w": "drifts",
+     "start": 50.612,
+     "end": 50.932
+    },
+    {
+     "w": "out",
+     "start": 51.012,
+     "end": 51.252
+    },
+    {
+     "w": "and",
+     "start": 51.452,
+     "end": 51.492
+    },
+    {
+     "w": "fresh",
+     "start": 51.652,
+     "end": 51.892
+    },
+    {
+     "w": "air",
+     "start": 51.972,
+     "end": 52.132
+    },
+    {
+     "w": "comes",
+     "start": 52.212,
+     "end": 52.452
+    },
+    {
+     "w": "in",
+     "start": 52.532,
+     "end": 52.692
+    }
+   ]
+  },
+  {
+   "id": "t_vent",
+   "text": "That's the chimney.",
+   "start": 52.945,
+   "end": 53.966,
+   "words": [
+    {
+     "w": "that's",
+     "start": 52.945,
+     "end": 53.275
+    },
+    {
+     "w": "the",
+     "start": 53.315,
+     "end": 53.355
+    },
+    {
+     "w": "chimney",
+     "start": 53.515,
+     "end": 53.915
+    }
+   ],
+   "title": "chimney"
+  },
+  {
+   "id": "ice",
+   "text": "But for months the pond is under ice, and there's nothing to eat.",
+   "start": 54.166,
+   "end": 58.131,
+   "words": [
+    {
+     "w": "but",
+     "start": 54.166,
+     "end": 54.237
+    },
+    {
+     "w": "for",
+     "start": 54.317,
+     "end": 54.477
+    },
+    {
+     "w": "months",
+     "start": 54.637,
+     "end": 55.037
+    },
+    {
+     "w": "the",
+     "start": 55.117,
+     "end": 55.197
+    },
+    {
+     "w": "pond",
+     "start": 55.277,
+     "end": 55.597
+    },
+    {
+     "w": "is",
+     "start": 55.677,
+     "end": 55.757
+    },
+    {
+     "w": "under",
+     "start": 55.917,
+     "end": 56.077
+    },
+    {
+     "w": "ice",
+     "start": 56.157,
+     "end": 56.557
+    },
+    {
+     "w": "and",
+     "start": 56.837,
+     "end": 56.877
+    },
+    {
+     "w": "there's",
+     "start": 56.957,
+     "end": 57.197
+    },
+    {
+     "w": "nothing",
+     "start": 57.357,
+     "end": 57.517
+    },
+    {
+     "w": "to",
+     "start": 57.597,
+     "end": 57.677
+    },
+    {
+     "w": "eat",
+     "start": 57.757,
+     "end": 57.997
+    }
+   ]
+  },
+  {
+   "id": "cache",
+   "text": "So all autumn, you push branches into the mud right outside your door. The cold water keeps them fresh, like a fridge.",
+   "start": 58.331,
+   "end": 65.491,
+   "words": [
+    {
+     "w": "so",
+     "start": 58.331,
+     "end": 58.54
+    },
+    {
+     "w": "all",
+     "start": 58.7,
+     "end": 58.94
+    },
+    {
+     "w": "autumn",
+     "start": 59.02,
+     "end": 59.42
+    },
+    {
+     "w": "you",
+     "start": 59.58,
+     "end": 59.66
+    },
+    {
+     "w": "push",
+     "start": 59.74,
+     "end": 59.9
+    },
+    {
+     "w": "branches",
+     "start": 59.98,
+     "end": 60.46
+    },
+    {
+     "w": "into",
+     "start": 60.54,
+     "end": 60.7
+    },
+    {
+     "w": "the",
+     "start": 60.78,
+     "end": 60.86
+    },
+    {
+     "w": "mud",
+     "start": 60.94,
+     "end": 61.26
+    },
+    {
+     "w": "right",
+     "start": 61.34,
+     "end": 61.5
+    },
+    {
+     "w": "outside",
+     "start": 61.58,
+     "end": 61.9
+    },
+    {
+     "w": "your",
+     "start": 61.98,
+     "end": 62.06
+    },
+    {
+     "w": "door",
+     "start": 62.14,
+     "end": 62.46
+    },
+    {
+     "w": "the",
+     "start": 62.94,
+     "end": 63.02
+    },
+    {
+     "w": "cold",
+     "start": 63.14,
+     "end": 63.26
+    },
+    {
+     "w": "water",
+     "start": 63.34,
+     "end": 63.58
+    },
+    {
+     "w": "keeps",
+     "start": 63.66,
+     "end": 63.82
+    },
+    {
+     "w": "them",
+     "start": 63.9,
+     "end": 64.06
+    },
+    {
+     "w": "fresh",
+     "start": 64.14,
+     "end": 64.54
+    },
+    {
+     "w": "like",
+     "start": 64.86,
+     "end": 64.94
+    },
+    {
+     "w": "a",
+     "start": 64.98,
+     "end": 65.02
+    },
+    {
+     "w": "fridge",
+     "start": 65.06,
+     "end": 65.42
+    }
+   ]
+  },
+  {
+   "id": "grab",
+   "text": "When you're hungry, you swim out under the ice and grab one.",
+   "start": 65.691,
+   "end": 69.081,
+   "words": [
+    {
+     "w": "when",
+     "start": 65.691,
+     "end": 65.785
+    },
+    {
+     "w": "you're",
+     "start": 65.865,
+     "end": 65.945
+    },
+    {
+     "w": "hungry",
+     "start": 66.025,
+     "end": 66.505
+    },
+    {
+     "w": "you",
+     "start": 66.745,
+     "end": 66.905
+    },
+    {
+     "w": "swim",
+     "start": 66.985,
+     "end": 67.145
+    },
+    {
+     "w": "out",
+     "start": 67.225,
+     "end": 67.385
+    },
+    {
+     "w": "under",
+     "start": 67.465,
+     "end": 67.625
+    },
+    {
+     "w": "the",
+     "start": 67.705,
+     "end": 67.785
+    },
+    {
+     "w": "ice",
+     "start": 67.865,
+     "end": 68.185
+    },
+    {
+     "w": "and",
+     "start": 68.265,
+     "end": 68.425
+    },
+    {
+     "w": "grab",
+     "start": 68.585,
+     "end": 68.745
+    },
+    {
+     "w": "one",
+     "start": 68.825,
+     "end": 68.985
+    }
+   ]
+  },
+  {
+   "id": "t_cache",
+   "text": "That's the pantry.",
+   "start": 69.281,
+   "end": 70.377,
+   "words": [
+    {
+     "w": "that's",
+     "start": 69.281,
+     "end": 69.605
+    },
+    {
+     "w": "the",
+     "start": 69.685,
+     "end": 69.765
+    },
+    {
+     "w": "pantry",
+     "start": 69.845,
+     "end": 70.325
+    }
+   ],
+   "title": "pantry"
+  },
+  {
+   "id": "payoff",
+   "text": "The longest beaver dam ever found is in Canada. It's about half a mile long, and it was first spotted on satellite photos.",
+   "start": 70.577,
+   "end": 78.527,
+   "words": [
+    {
+     "w": "the",
+     "start": 70.577,
+     "end": 70.699
+    },
+    {
+     "w": "longest",
+     "start": 70.779,
+     "end": 71.179
+    },
+    {
+     "w": "beaver",
+     "start": 71.259,
+     "end": 71.499
+    },
+    {
+     "w": "dam",
+     "start": 71.579,
+     "end": 71.819
+    },
+    {
+     "w": "ever",
+     "start": 71.979,
+     "end": 72.219
+    },
+    {
+     "w": "found",
+     "start": 72.379,
+     "end": 72.779
+    },
+    {
+     "w": "is",
+     "start": 72.859,
+     "end": 72.939
+    },
+    {
+     "w": "in",
+     "start": 73.019,
+     "end": 73.099
+    },
+    {
+     "w": "canada",
+     "start": 73.179,
+     "end": 73.659
+    },
+    {
+     "w": "it's",
+     "start": 74.139,
+     "end": 74.299
+    },
+    {
+     "w": "about",
+     "start": 74.419,
+     "end": 74.539
+    },
+    {
+     "w": "half",
+     "start": 74.699,
+     "end": 74.939
+    },
+    {
+     "w": "a",
+     "start": 75.019,
+     "end": 75.059
+    },
+    {
+     "w": "mile",
+     "start": 75.099,
+     "end": 75.339
+    },
+    {
+     "w": "long",
+     "start": 75.499,
+     "end": 75.819
+    },
+    {
+     "w": "and",
+     "start": 76.099,
+     "end": 76.139
+    },
+    {
+     "w": "it",
+     "start": 76.219,
+     "end": 76.272
+    },
+    {
+     "w": "was",
+     "start": 76.326,
+     "end": 76.379
+    },
+    {
+     "w": "first",
+     "start": 76.459,
+     "end": 76.699
+    },
+    {
+     "w": "spotted",
+     "start": 76.779,
+     "end": 77.179
+    },
+    {
+     "w": "on",
+     "start": 77.259,
+     "end": 77.339
+    },
+    {
+     "w": "satellite",
+     "start": 77.499,
+     "end": 77.899
+    },
+    {
+     "w": "photos",
+     "start": 77.979,
+     "end": 78.459
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That pile of sticks isn't a mess. It's a fortress with a moat, a pantry, and an underwater door.",
+   "start": 78.727,
+   "end": 85.164,
+   "words": [
+    {
+     "w": "that",
+     "start": 78.727,
+     "end": 78.938
+    },
+    {
+     "w": "pile",
+     "start": 79.058,
+     "end": 79.178
+    },
+    {
+     "w": "of",
+     "start": 79.218,
+     "end": 79.258
+    },
+    {
+     "w": "sticks",
+     "start": 79.418,
+     "end": 79.818
+    },
+    {
+     "w": "isn't",
+     "start": 79.898,
+     "end": 80.058
+    },
+    {
+     "w": "a",
+     "start": 80.098,
+     "end": 80.138
+    },
+    {
+     "w": "mess",
+     "start": 80.218,
+     "end": 80.698
+    },
+    {
+     "w": "it's",
+     "start": 81.018,
+     "end": 81.178
+    },
+    {
+     "w": "a",
+     "start": 81.258,
+     "end": 81.338
+    },
+    {
+     "w": "fortress",
+     "start": 81.418,
+     "end": 81.898
+    },
+    {
+     "w": "with",
+     "start": 81.978,
+     "end": 82.138
+    },
+    {
+     "w": "a",
+     "start": 82.178,
+     "end": 82.218
+    },
+    {
+     "w": "moat",
+     "start": 82.298,
+     "end": 82.618
+    },
+    {
+     "w": "a",
+     "start": 82.858,
+     "end": 82.938
+    },
+    {
+     "w": "pantry",
+     "start": 83.058,
+     "end": 83.418
+    },
+    {
+     "w": "and",
+     "start": 83.698,
+     "end": 83.818
+    },
+    {
+     "w": "an",
+     "start": 83.898,
+     "end": 84.058
+    },
+    {
+     "w": "underwater",
+     "start": 84.218,
+     "end": 84.618
+    },
+    {
+     "w": "door",
+     "start": 84.698,
+     "end": 85.098
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 85.364,
+   "end": 86.404,
+   "words": [
+    {
+     "w": "and",
+     "start": 85.364,
+     "end": 85.541
+    },
+    {
+     "w": "that's",
+     "start": 85.661,
+     "end": 85.861
+    },
+    {
+     "w": "how",
+     "start": 86.061,
+     "end": 86.261
+    }
+   ]
+  }
+ ]
+}
