@@ -9,6 +9,9 @@ Fact marks: ✔ checked against a source (listed under each idea) · ? popular c
 simplified version of a story is fine, and `?` claims may go in the script. They are still marked here, so the owner
 can see what is solid and what is folklore; where a claim is disputed, the script can say "people say" or "scientists think".
 
+**Owner's rule (11 Dec 2026): sources are not that important.** Do not spend time looking up or listing sources for an
+idea or a script. Write from what is widely known, keep the `?` marks, and move on to making the video.
+
 ## Made
 ### Venice Stands on a Forest (`episodes/003-venice-forest`)
 Approved 11 Dec 2026 (idea H of round 2 below).
@@ -23,7 +26,7 @@ Published 11 Dec 2026 (idea A of the December list below).
 
 ## Next episode: round 3 (11 Dec 2026)
 
-Five new candidates, same engaging-first rule. ✔ = widely documented (sources looked up once one is picked), ? = popular figure or disputed.
+Five new candidates, same engaging-first rule. ✔ = widely documented, ? = popular figure or disputed (no source lookup: owner's rule above).
 Round 2's F (underwater spider), G (castle), I (termites) and J (mole) are still waiting below.
 
 ### K. The Pyramid's Secret Tricks
@@ -87,7 +90,7 @@ Round 2's F (underwater spider), G (castle), I (termites) and J (mole) are still
 ## Still waiting: round 2 (December 2026)
 
 Picked for a stronger "wait, what?" factor: danger, gross-out, records and a payoff you would repeat to a friend.
-In this round ✔ means a well-documented fact, written from what is widely known; no sources are listed yet. The chosen idea gets its sources looked up before the script is written.
+In this round ✔ means a well-documented fact, written from what is widely known; no sources are listed (owner's rule above).
 
 ### F. The Spider That Lives Underwater
 - **Hook:** "If you're a spider and you hunt in a pond, you already have plenty to eat."

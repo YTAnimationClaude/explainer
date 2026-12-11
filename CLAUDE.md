@@ -14,7 +14,7 @@ Changing the voice changes the word timings, and the animation is keyed to them,
 
 Everything lives on `main`. The only other branches are `media/<slug>`, which hold one finished video each for the publisher.
 
-1. **Script**: `episodes/<slug>/script.json` (format and voice rules in `docs/style-guide.md`).
+1. **Script**: `episodes/<slug>/script.json` (format and voice rules in `docs/style-guide.md`). Engaging first, and sources are not that important (owner, 11 Dec 2026): write from what is widely known, mark shaky claims `?` in `docs/ideas.md`, use "scientists think" wording for disputed points, and don't spend time on source lookups.
 2. **Free voice**: `.venv/bin/python tools/tts_kokoro.py episodes/<slug>` writes `build/voice.wav` and `build/timing.json`. The animation is keyed to these word timings.
 3. **Picture**: build the scene in `blender/` (see README, "Blender side"). Check stills against the reference look first, then render all frames: `tools/blender-frames.sh <slug> 2 --samples 8` (two Blender processes is the most an 8 GB Mac takes).
 4. **Captions and encode**: `node tools/render.mjs <slug> --bl` writes `out/<slug>.mp4`. Run `tools/flicker_check.py` on held shots.
