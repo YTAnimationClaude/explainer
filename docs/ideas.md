@@ -10,6 +10,9 @@ simplified version of a story is fine, and `?` claims may go in the script. They
 can see what is solid and what is folklore; where a claim is disputed, the script can say "people say" or "scientists think".
 
 ## Made
+### Venice Stands on a Forest (`episodes/003-venice-forest`)
+Approved 11 Dec 2026 (idea H of round 2 below).
+
 ### The Beaver's Front Door (`episodes/002-beaver-lodge`)
 Published 11 Dec 2026 (idea A of the December list below).
 
@@ -18,7 +21,70 @@ Published 11 Dec 2026 (idea A of the December list below).
 - **Chain:** melts by noon → dome (ice house) → mud crumbles → sarooj mortar → warm air → vent → no water → qanat tunnel → too hot to freeze → shade wall + night sky → straw → melt trench.
 - **Payoff:** running by 400 BC; frozen dessert in summer. "A freezer with no power, no fuel, no moving parts."
 
-## Next episode: five more engaging candidates (December 2026, round 2)
+## Next episode: round 3 (11 Dec 2026)
+
+Five new candidates, same engaging-first rule. ✔ = widely documented (sources looked up once one is picked), ? = popular figure or disputed.
+Round 2's F (underwater spider), G (castle), I (termites) and J (mole) are still waiting below.
+
+### K. The Pyramid's Secret Tricks
+- **Hook:** "If you want to stack stone blocks really high, you already have a pyramid."
+- **Chain:**
+  - But a block weighs more than two cars, and a sledge sticks in the sand → so you pour water in front of it, and wet sand lets it slide. ✔ (a 2014 Amsterdam physics study; the trick is painted in an Egyptian tomb)
+  - But a straight ramp to the top would be longer than the pyramid → so you build a ramp that winds around it, or inside it. ? (theories, no proof)
+  - But robbers want the gold → so you seal the passages with giant granite plugs and dig false tunnels. ✔ plugs · ? false tunnels
+- **Payoff:** about 2.3 million blocks, and it was the tallest building on Earth for about 3,800 years. ✔ Reframe: "That pyramid isn't a pile of stones. It's a safe the size of a mountain."
+- **Cutaway:** the Great Pyramid sliced through its passages: sledge, ramp, the King's Chamber, the plugs. Desert kit from episode 1.
+- **Cost:** the pyramid is easy (stepped blocks); the man and a few workers.
+- **Engaging because:** everyone has wondered how; the wet-sand trick is simple and surprising.
+
+### L. The Beehive Air Conditioner
+- **Hook:** "If you're a bee and you find a hollow tree, you already have a home."
+- **Chain:**
+  - But wax is precious → so you build hexagons: they hold the most honey for the least wax. ✔
+  - But on a hot day the babies would cook → so bees fan their wings at the door and spread water drops that cool the air as they dry. ✔
+  - But in winter it freezes → so they huddle in a ball and shiver their wing muscles to make heat. ✔
+- **Payoff:** they keep the nursery at about 35 °C, summer and winter. ✔ For one jar of honey, bees fly about three times around the world. ? (popular figure) Reframe: "That beehive isn't a nest. It's a sweet factory with air conditioning."
+- **Cutaway:** a tree trunk sliced open with the combs, the fanning bees at the entrance, the winter cluster.
+- **Cost:** a small bee figure repeated many times; combs are a hex pattern.
+- **Engaging because:** an animal with air conditioning, and a number you'd repeat to a friend.
+
+### M. The Bird Apartment That Breaks Trees
+- **Hook:** "If you're a little bird and you weave some grass, you already have a nest."
+- **Chain:**
+  - But in the Kalahari days are scorching and nights are freezing → so hundreds of birds build one huge thatched roof together, and each family gets its own room. ✔ (sociable weavers)
+  - But snakes climb trees → so every entrance is a long tunnel from below, lined with sharp straws pointing down. ✔
+  - But it keeps growing → so new rooms get added every year, for generations. ✔
+- **Payoff:** some nests are over 100 years old and weigh up to a tonne, heavy enough to snap the tree. ✔ age · ? the tonne. Reframe: "That haystack isn't a mess. It's a block of flats with security."
+- **Cutaway:** the giant nest sliced open: rooms, tunnels, a snake trying to get in.
+- **Cost:** a nest made of a thatched mass plus a small bird and a snake.
+- **Engaging because:** most people have never seen one; "a nest that breaks the tree" is a great line.
+
+### N. The Shell That Is a Submarine
+- **Hook:** "If you live in the sea inside a heavy shell, you already have armour."
+- **Chain:**
+  - But armour sinks → so you fill the back of your shell with gas chambers that float. ✔ (nautilus)
+  - But you need to go up at night to eat and down in the day to hide → so a thin tube pumps water into the chambers or out of them, like a submarine. ✔ (simplified)
+  - But you also need to swim → so you squirt water out of a funnel: jet power. ✔
+- **Payoff:** nautiluses have been doing this for about 500 million years, since before the dinosaurs. ✔ (their family line; "living fossil") Reframe: "That shell isn't armour. It's a submarine that grew itself."
+- **Cutaway:** the spiral shell sliced in half (it is already a famous cutaway), the sea from the surface down to the reef.
+- **Cost:** a lathe-style spiral shell; the tentacles are tubes.
+- **Engaging because:** a real animal submarine, and the sliced shell is beautiful.
+
+### O. The Great Wall's Secret Glue
+- **Hook:** "If you want to stop an army, you already have a wall."
+- **Chain:**
+  - But stone walls crack and fall apart → so you mix sticky rice soup into the lime mortar. ✔ (Ming dynasty, chemical studies)
+  - But one soldier can't see an army coming from far away → so you build watchtowers on every hilltop. ✔
+  - But towers are kilometres apart → so you send smoke by day and fire by night, tower to tower. ✔ · ? the "wolf-dung smoke" story
+- **Payoff:** all its branches together run about 21,000 km, half way around the world. ✔ (2012 survey) Reframe: "That wall isn't just a wall. It's a telephone line made of smoke."
+- **Cutaway:** a section of wall sliced through a tower: rammed earth core, brick, mortar, the soldiers and the beacon.
+- **Cost:** wall and towers are boxes; the man as a soldier.
+- **Engaging because:** sticky rice in a wall is a "no way" fact; famous place.
+
+### My pick (round 3)
+**K (pyramids)** for reach (huge search interest) or **N (nautilus)** for the best-looking cutaway. **O** is the quickest to build.
+
+## Still waiting: round 2 (December 2026)
 
 Picked for a stronger "wait, what?" factor: danger, gross-out, records and a payoff you would repeat to a friend.
 In this round ✔ means a well-documented fact, written from what is widely known; no sources are listed yet. The chosen idea gets its sources looked up before the script is written.
