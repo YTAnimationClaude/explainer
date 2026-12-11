@@ -588,21 +588,22 @@ def build(T, duration):
             if lv is not None and lvk[lv] < 0.5:
                 k = 0.0
             scale(o, k if k > 0.002 else 0)
+            return k
         prop(R['cellar'], -1)
-        prop(R['kitchen'], T('deep', 'kitchens') - 0.15, 2)
+        kit_k = prop(R['kitchen'], T('deep', 'kitchens') - 0.15, 2)
         prop(R['kjars'], T('deep', 'kitchens') + 0.05, 2)
         for i, f in enumerate(R['fire']):
-            if R['kitchen'].scale[0] > 0.01:
+            if kit_k > 0.01:
                 f.scale = (1, 0.8 + 0.3 * math.sin(t * 17 + i * 2), 1)
         show(R['press'], lvk[3] > 0.5 and t > T('deep', 'wine') - 0.15 and not dark)
         prop(R['grapes'], T('deep', 'presses') - 0.2, 3)
         show(R['church'], lvk[4] > 0.5 and t > T('deep', 'church') - 0.2 and not dark)
         show(R['beds'], lvk[5] > 0.5 and not dark)
         prop(R['store'], T('deep', 'until'), 6)
-        prop(R['wellhead'], T('well', 'dig') - 0.3, 7)
+        well_k = prop(R['wellhead'], T('well', 'dig') - 0.3, 7)
         show(P['wellShaft'], T('well', 'dig') - 0.3 < t < LOOP + 0.3)
         # the bucket goes down to the water and back
-        wk = R['wellhead'].scale[0] > 0.5 and t < forgot0
+        wk = well_k > 0.5 and t < forgot0
         if wk:
             ph = ((t - T('well', 'dig')) / 3.4) % 1
             depth = (1 - math.cos(2 * math.pi * ph)) / 2
