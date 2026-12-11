@@ -1,0 +1,85 @@
+{
+  "title": "The Pyramid's Secret Tricks",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want to stack stone blocks really high, you already have a pyramid."
+    },
+    {
+      "id": "heavy",
+      "text": "But each block weighs as much as two cars, and a wooden sledge just digs into the sand."
+    },
+    {
+      "id": "wet",
+      "text": "So you pour water on the sand in front of it. Wet sand turns firm, and the sledge slides with half the people pulling."
+    },
+    {
+      "id": "t_wet",
+      "text": "That's the wet sand.",
+      "title": "wet sand"
+    },
+    {
+      "id": "high",
+      "text": "But the higher you build, the longer a straight ramp has to be. Soon the ramp is bigger than the pyramid."
+    },
+    {
+      "id": "ramp",
+      "text": "So, some scientists think, you hide the ramp inside the pyramid, winding up around the corners like a staircase."
+    },
+    {
+      "id": "t_ramp",
+      "text": "That's the secret ramp.",
+      "title": "secret ramp"
+    },
+    {
+      "id": "rob",
+      "text": "But a king's tomb is full of gold, and robbers will dig for it."
+    },
+    {
+      "id": "plug",
+      "text": "So once the king is inside, you slide giant granite blocks down the passage and jam it shut forever."
+    },
+    {
+      "id": "t_plug",
+      "text": "That's the plug.",
+      "title": "plug"
+    },
+    {
+      "id": "see",
+      "text": "But you want everyone to see it from far away."
+    },
+    {
+      "id": "shine",
+      "text": "So you cover the whole thing in polished white limestone, smooth as glass, shining in the sun like a mirror."
+    },
+    {
+      "id": "t_shine",
+      "text": "That's the white coat.",
+      "title": "white coat"
+    },
+    {
+      "id": "payoff",
+      "text": "The Great Pyramid has about two point three million blocks. And for almost four thousand years, it was the tallest building on Earth."
+    },
+    {
+      "id": "reframe",
+      "text": "That pyramid isn't a pile of stones. It's a safe the size of a mountain."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

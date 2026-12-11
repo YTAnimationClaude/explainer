@@ -1,0 +1,1215 @@
+{
+ "title": "The Pyramid's Secret Tricks",
+ "voice": "am_michael",
+ "speed": 0.9,
+ "duration": 75.617,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you want to stack stone blocks really high, you already have a pyramid.",
+   "start": 0.05,
+   "end": 4.514,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.161
+    },
+    {
+     "w": "you",
+     "start": 0.161,
+     "end": 0.286
+    },
+    {
+     "w": "want",
+     "start": 0.286,
+     "end": 0.474
+    },
+    {
+     "w": "to",
+     "start": 0.474,
+     "end": 0.561
+    },
+    {
+     "w": "stack",
+     "start": 0.561,
+     "end": 0.911
+    },
+    {
+     "w": "stone",
+     "start": 0.911,
+     "end": 1.311
+    },
+    {
+     "w": "blocks",
+     "start": 1.311,
+     "end": 1.749
+    },
+    {
+     "w": "really",
+     "start": 1.749,
+     "end": 2.099
+    },
+    {
+     "w": "high",
+     "start": 2.099,
+     "end": 2.736
+    },
+    {
+     "w": "you",
+     "start": 2.924,
+     "end": 3.124
+    },
+    {
+     "w": "already",
+     "start": 3.124,
+     "end": 3.536
+    },
+    {
+     "w": "have",
+     "start": 3.536,
+     "end": 3.724
+    },
+    {
+     "w": "a",
+     "start": 3.724,
+     "end": 3.824
+    },
+    {
+     "w": "pyramid",
+     "start": 3.824,
+     "end": 4.514
+    }
+   ]
+  },
+  {
+   "id": "heavy",
+   "text": "But each block weighs as much as two cars, and a wooden sledge just digs into the sand.",
+   "start": 4.714,
+   "end": 10.577,
+   "words": [
+    {
+     "w": "but",
+     "start": 4.714,
+     "end": 4.838
+    },
+    {
+     "w": "each",
+     "start": 4.838,
+     "end": 5.163
+    },
+    {
+     "w": "block",
+     "start": 5.163,
+     "end": 5.55
+    },
+    {
+     "w": "weighs",
+     "start": 5.55,
+     "end": 5.95
+    },
+    {
+     "w": "as",
+     "start": 5.95,
+     "end": 6.113
+    },
+    {
+     "w": "much",
+     "start": 6.113,
+     "end": 6.35
+    },
+    {
+     "w": "as",
+     "start": 6.35,
+     "end": 6.513
+    },
+    {
+     "w": "two",
+     "start": 6.513,
+     "end": 6.763
+    },
+    {
+     "w": "cars",
+     "start": 6.763,
+     "end": 7.7
+    },
+    {
+     "w": "and",
+     "start": 7.838,
+     "end": 7.963
+    },
+    {
+     "w": "a",
+     "start": 7.963,
+     "end": 8.063
+    },
+    {
+     "w": "wooden",
+     "start": 8.063,
+     "end": 8.413
+    },
+    {
+     "w": "sledge",
+     "start": 8.413,
+     "end": 8.9
+    },
+    {
+     "w": "just",
+     "start": 8.9,
+     "end": 9.175
+    },
+    {
+     "w": "digs",
+     "start": 9.175,
+     "end": 9.613
+    },
+    {
+     "w": "into",
+     "start": 9.613,
+     "end": 9.8
+    },
+    {
+     "w": "the",
+     "start": 9.8,
+     "end": 9.95
+    },
+    {
+     "w": "sand",
+     "start": 9.95,
+     "end": 10.577
+    }
+   ]
+  },
+  {
+   "id": "wet",
+   "text": "So you pour water on the sand in front of it. Wet sand turns firm, and the sledge slides with half the people pulling.",
+   "start": 10.777,
+   "end": 18.415,
+   "words": [
+    {
+     "w": "so",
+     "start": 10.798,
+     "end": 10.898
+    },
+    {
+     "w": "you",
+     "start": 10.898,
+     "end": 11.061
+    },
+    {
+     "w": "pour",
+     "start": 11.061,
+     "end": 11.361
+    },
+    {
+     "w": "water",
+     "start": 11.361,
+     "end": 11.736
+    },
+    {
+     "w": "on",
+     "start": 11.736,
+     "end": 11.861
+    },
+    {
+     "w": "the",
+     "start": 11.861,
+     "end": 11.973
+    },
+    {
+     "w": "sand",
+     "start": 11.973,
+     "end": 12.361
+    },
+    {
+     "w": "in",
+     "start": 12.361,
+     "end": 12.511
+    },
+    {
+     "w": "front",
+     "start": 12.511,
+     "end": 12.761
+    },
+    {
+     "w": "of",
+     "start": 12.761,
+     "end": 12.848
+    },
+    {
+     "w": "it",
+     "start": 12.848,
+     "end": 13.423
+    },
+    {
+     "w": "wet",
+     "start": 13.598,
+     "end": 13.898
+    },
+    {
+     "w": "sand",
+     "start": 13.898,
+     "end": 14.323
+    },
+    {
+     "w": "turns",
+     "start": 14.323,
+     "end": 14.748
+    },
+    {
+     "w": "firm",
+     "start": 14.748,
+     "end": 15.498
+    },
+    {
+     "w": "and",
+     "start": 15.598,
+     "end": 15.711
+    },
+    {
+     "w": "the",
+     "start": 15.711,
+     "end": 15.823
+    },
+    {
+     "w": "sledge",
+     "start": 15.823,
+     "end": 16.336
+    },
+    {
+     "w": "slides",
+     "start": 16.336,
+     "end": 16.973
+    },
+    {
+     "w": "with",
+     "start": 16.973,
+     "end": 17.161
+    },
+    {
+     "w": "half",
+     "start": 17.161,
+     "end": 17.473
+    },
+    {
+     "w": "the",
+     "start": 17.473,
+     "end": 17.573
+    },
+    {
+     "w": "people",
+     "start": 17.573,
+     "end": 17.961
+    },
+    {
+     "w": "pulling",
+     "start": 17.961,
+     "end": 18.415
+    }
+   ]
+  },
+  {
+   "id": "t_wet",
+   "text": "That's the wet sand.",
+   "start": 18.614,
+   "end": 19.933,
+   "words": [
+    {
+     "w": "that's",
+     "start": 18.652,
+     "end": 18.952
+    },
+    {
+     "w": "the",
+     "start": 18.952,
+     "end": 19.077
+    },
+    {
+     "w": "wet",
+     "start": 19.077,
+     "end": 19.34
+    },
+    {
+     "w": "sand",
+     "start": 19.34,
+     "end": 19.933
+    }
+   ],
+   "title": "wet sand"
+  },
+  {
+   "id": "high",
+   "text": "But the higher you build, the longer a straight ramp has to be. Soon the ramp is bigger than the pyramid.",
+   "start": 20.133,
+   "end": 26.795,
+   "words": [
+    {
+     "w": "but",
+     "start": 20.133,
+     "end": 20.219
+    },
+    {
+     "w": "the",
+     "start": 20.219,
+     "end": 20.356
+    },
+    {
+     "w": "higher",
+     "start": 20.356,
+     "end": 20.769
+    },
+    {
+     "w": "you",
+     "start": 20.769,
+     "end": 20.931
+    },
+    {
+     "w": "build",
+     "start": 20.931,
+     "end": 21.619
+    },
+    {
+     "w": "the",
+     "start": 21.744,
+     "end": 21.881
+    },
+    {
+     "w": "longer",
+     "start": 21.881,
+     "end": 22.294
+    },
+    {
+     "w": "a",
+     "start": 22.294,
+     "end": 22.406
+    },
+    {
+     "w": "straight",
+     "start": 22.406,
+     "end": 22.831
+    },
+    {
+     "w": "ramp",
+     "start": 22.831,
+     "end": 23.169
+    },
+    {
+     "w": "has",
+     "start": 23.169,
+     "end": 23.419
+    },
+    {
+     "w": "to",
+     "start": 23.419,
+     "end": 23.544
+    },
+    {
+     "w": "be",
+     "start": 23.544,
+     "end": 24.169
+    },
+    {
+     "w": "soon",
+     "start": 24.406,
+     "end": 24.744
+    },
+    {
+     "w": "the",
+     "start": 24.744,
+     "end": 24.881
+    },
+    {
+     "w": "ramp",
+     "start": 24.881,
+     "end": 25.269
+    },
+    {
+     "w": "is",
+     "start": 25.269,
+     "end": 25.469
+    },
+    {
+     "w": "bigger",
+     "start": 25.469,
+     "end": 25.869
+    },
+    {
+     "w": "than",
+     "start": 25.869,
+     "end": 26.006
+    },
+    {
+     "w": "the",
+     "start": 26.006,
+     "end": 26.106
+    },
+    {
+     "w": "pyramid",
+     "start": 26.106,
+     "end": 26.795
+    }
+   ]
+  },
+  {
+   "id": "ramp",
+   "text": "So, some scientists think, you hide the ramp inside the pyramid, winding up around the corners like a staircase.",
+   "start": 26.995,
+   "end": 34.629,
+   "words": [
+    {
+     "w": "so",
+     "start": 27.037,
+     "end": 27.237
+    },
+    {
+     "w": "some",
+     "start": 27.325,
+     "end": 27.625
+    },
+    {
+     "w": "scientists",
+     "start": 27.625,
+     "end": 28.375
+    },
+    {
+     "w": "think",
+     "start": 28.375,
+     "end": 29.037
+    },
+    {
+     "w": "you",
+     "start": 29.175,
+     "end": 29.35
+    },
+    {
+     "w": "hide",
+     "start": 29.35,
+     "end": 29.687
+    },
+    {
+     "w": "the",
+     "start": 29.687,
+     "end": 29.825
+    },
+    {
+     "w": "ramp",
+     "start": 29.825,
+     "end": 30.212
+    },
+    {
+     "w": "inside",
+     "start": 30.212,
+     "end": 30.7
+    },
+    {
+     "w": "the",
+     "start": 30.7,
+     "end": 30.8
+    },
+    {
+     "w": "pyramid",
+     "start": 30.8,
+     "end": 31.662
+    },
+    {
+     "w": "winding",
+     "start": 31.837,
+     "end": 32.287
+    },
+    {
+     "w": "up",
+     "start": 32.287,
+     "end": 32.487
+    },
+    {
+     "w": "around",
+     "start": 32.487,
+     "end": 32.85
+    },
+    {
+     "w": "the",
+     "start": 32.85,
+     "end": 32.95
+    },
+    {
+     "w": "corners",
+     "start": 32.95,
+     "end": 33.462
+    },
+    {
+     "w": "like",
+     "start": 33.462,
+     "end": 33.65
+    },
+    {
+     "w": "a",
+     "start": 33.65,
+     "end": 33.75
+    },
+    {
+     "w": "staircase",
+     "start": 33.75,
+     "end": 34.629
+    }
+   ]
+  },
+  {
+   "id": "t_ramp",
+   "text": "That's the secret ramp.",
+   "start": 34.829,
+   "end": 36.297,
+   "words": [
+    {
+     "w": "that's",
+     "start": 34.863,
+     "end": 35.163
+    },
+    {
+     "w": "the",
+     "start": 35.163,
+     "end": 35.313
+    },
+    {
+     "w": "secret",
+     "start": 35.313,
+     "end": 35.75
+    },
+    {
+     "w": "ramp",
+     "start": 35.75,
+     "end": 36.297
+    }
+   ],
+   "title": "secret ramp"
+  },
+  {
+   "id": "rob",
+   "text": "But a king's tomb is full of gold, and robbers will dig for it.",
+   "start": 36.497,
+   "end": 40.407,
+   "words": [
+    {
+     "w": "but",
+     "start": 36.497,
+     "end": 36.565
+    },
+    {
+     "w": "a",
+     "start": 36.565,
+     "end": 36.665
+    },
+    {
+     "w": "king's",
+     "start": 36.665,
+     "end": 37.065
+    },
+    {
+     "w": "tomb",
+     "start": 37.065,
+     "end": 37.453
+    },
+    {
+     "w": "is",
+     "start": 37.453,
+     "end": 37.615
+    },
+    {
+     "w": "full",
+     "start": 37.615,
+     "end": 37.84
+    },
+    {
+     "w": "of",
+     "start": 37.84,
+     "end": 37.99
+    },
+    {
+     "w": "gold",
+     "start": 37.99,
+     "end": 38.778
+    },
+    {
+     "w": "and",
+     "start": 38.903,
+     "end": 39.04
+    },
+    {
+     "w": "robbers",
+     "start": 39.04,
+     "end": 39.553
+    },
+    {
+     "w": "will",
+     "start": 39.553,
+     "end": 39.74
+    },
+    {
+     "w": "dig",
+     "start": 39.74,
+     "end": 40.04
+    },
+    {
+     "w": "for",
+     "start": 40.04,
+     "end": 40.278
+    },
+    {
+     "w": "it",
+     "start": 40.278,
+     "end": 40.407
+    }
+   ]
+  },
+  {
+   "id": "plug",
+   "text": "So once the king is inside, you slide giant granite blocks down the passage and jam it shut forever.",
+   "start": 40.607,
+   "end": 47.301,
+   "words": [
+    {
+     "w": "so",
+     "start": 40.617,
+     "end": 40.767
+    },
+    {
+     "w": "once",
+     "start": 40.767,
+     "end": 41.017
+    },
+    {
+     "w": "the",
+     "start": 41.017,
+     "end": 41.154
+    },
+    {
+     "w": "king",
+     "start": 41.154,
+     "end": 41.417
+    },
+    {
+     "w": "is",
+     "start": 41.417,
+     "end": 41.567
+    },
+    {
+     "w": "inside",
+     "start": 41.567,
+     "end": 42.592
+    },
+    {
+     "w": "you",
+     "start": 42.729,
+     "end": 42.917
+    },
+    {
+     "w": "slide",
+     "start": 42.917,
+     "end": 43.392
+    },
+    {
+     "w": "giant",
+     "start": 43.392,
+     "end": 43.854
+    },
+    {
+     "w": "granite",
+     "start": 43.854,
+     "end": 44.292
+    },
+    {
+     "w": "blocks",
+     "start": 44.292,
+     "end": 44.742
+    },
+    {
+     "w": "down",
+     "start": 44.742,
+     "end": 44.979
+    },
+    {
+     "w": "the",
+     "start": 44.979,
+     "end": 45.079
+    },
+    {
+     "w": "passage",
+     "start": 45.079,
+     "end": 45.792
+    },
+    {
+     "w": "and",
+     "start": 45.792,
+     "end": 45.942
+    },
+    {
+     "w": "jam",
+     "start": 45.942,
+     "end": 46.292
+    },
+    {
+     "w": "it",
+     "start": 46.292,
+     "end": 46.467
+    },
+    {
+     "w": "shut",
+     "start": 46.467,
+     "end": 46.754
+    },
+    {
+     "w": "forever",
+     "start": 46.754,
+     "end": 47.301
+    }
+   ]
+  },
+  {
+   "id": "t_plug",
+   "text": "That's the plug.",
+   "start": 47.501,
+   "end": 48.608,
+   "words": [
+    {
+     "w": "that's",
+     "start": 47.555,
+     "end": 47.855
+    },
+    {
+     "w": "the",
+     "start": 47.855,
+     "end": 47.992
+    },
+    {
+     "w": "plug",
+     "start": 47.992,
+     "end": 48.608
+    }
+   ],
+   "title": "plug"
+  },
+  {
+   "id": "see",
+   "text": "But you want everyone to see it from far away.",
+   "start": 48.808,
+   "end": 51.298,
+   "words": [
+    {
+     "w": "but",
+     "start": 48.808,
+     "end": 48.894
+    },
+    {
+     "w": "you",
+     "start": 48.894,
+     "end": 49.044
+    },
+    {
+     "w": "want",
+     "start": 49.044,
+     "end": 49.344
+    },
+    {
+     "w": "everyone",
+     "start": 49.344,
+     "end": 49.819
+    },
+    {
+     "w": "to",
+     "start": 49.819,
+     "end": 49.957
+    },
+    {
+     "w": "see",
+     "start": 49.957,
+     "end": 50.169
+    },
+    {
+     "w": "it",
+     "start": 50.169,
+     "end": 50.294
+    },
+    {
+     "w": "from",
+     "start": 50.294,
+     "end": 50.519
+    },
+    {
+     "w": "far",
+     "start": 50.519,
+     "end": 50.844
+    },
+    {
+     "w": "away",
+     "start": 50.844,
+     "end": 51.298
+    }
+   ]
+  },
+  {
+   "id": "shine",
+   "text": "So you cover the whole thing in polished white limestone, smooth as glass, shining in the sun like a mirror.",
+   "start": 51.498,
+   "end": 58.592,
+   "words": [
+    {
+     "w": "so",
+     "start": 51.514,
+     "end": 51.614
+    },
+    {
+     "w": "you",
+     "start": 51.614,
+     "end": 51.776
+    },
+    {
+     "w": "cover",
+     "start": 51.776,
+     "end": 52.139
+    },
+    {
+     "w": "the",
+     "start": 52.139,
+     "end": 52.239
+    },
+    {
+     "w": "whole",
+     "start": 52.239,
+     "end": 52.539
+    },
+    {
+     "w": "thing",
+     "start": 52.539,
+     "end": 52.889
+    },
+    {
+     "w": "in",
+     "start": 52.889,
+     "end": 53.051
+    },
+    {
+     "w": "polished",
+     "start": 53.051,
+     "end": 53.576
+    },
+    {
+     "w": "white",
+     "start": 53.576,
+     "end": 53.889
+    },
+    {
+     "w": "limestone",
+     "start": 53.889,
+     "end": 54.964
+    },
+    {
+     "w": "smooth",
+     "start": 55.126,
+     "end": 55.614
+    },
+    {
+     "w": "as",
+     "start": 55.614,
+     "end": 55.776
+    },
+    {
+     "w": "glass",
+     "start": 55.776,
+     "end": 56.614
+    },
+    {
+     "w": "shining",
+     "start": 56.801,
+     "end": 57.226
+    },
+    {
+     "w": "in",
+     "start": 57.226,
+     "end": 57.301
+    },
+    {
+     "w": "the",
+     "start": 57.301,
+     "end": 57.451
+    },
+    {
+     "w": "sun",
+     "start": 57.451,
+     "end": 57.814
+    },
+    {
+     "w": "like",
+     "start": 57.814,
+     "end": 58.001
+    },
+    {
+     "w": "a",
+     "start": 58.001,
+     "end": 58.101
+    },
+    {
+     "w": "mirror",
+     "start": 58.101,
+     "end": 58.592
+    }
+   ]
+  },
+  {
+   "id": "t_shine",
+   "text": "That's the white coat.",
+   "start": 58.792,
+   "end": 60.064,
+   "words": [
+    {
+     "w": "that's",
+     "start": 58.84,
+     "end": 59.14
+    },
+    {
+     "w": "the",
+     "start": 59.14,
+     "end": 59.265
+    },
+    {
+     "w": "white",
+     "start": 59.265,
+     "end": 59.577
+    },
+    {
+     "w": "coat",
+     "start": 59.577,
+     "end": 60.064
+    }
+   ],
+   "title": "white coat"
+  },
+  {
+   "id": "payoff",
+   "text": "The Great Pyramid has about two point three million blocks. And for almost four thousand years, it was the tallest building on Earth.",
+   "start": 60.264,
+   "end": 69.025,
+   "words": [
+    {
+     "w": "the",
+     "start": 60.264,
+     "end": 60.347
+    },
+    {
+     "w": "great",
+     "start": 60.347,
+     "end": 60.634
+    },
+    {
+     "w": "pyramid",
+     "start": 60.634,
+     "end": 61.197
+    },
+    {
+     "w": "has",
+     "start": 61.197,
+     "end": 61.422
+    },
+    {
+     "w": "about",
+     "start": 61.422,
+     "end": 61.797
+    },
+    {
+     "w": "two",
+     "start": 61.797,
+     "end": 62.084
+    },
+    {
+     "w": "point",
+     "start": 62.084,
+     "end": 62.434
+    },
+    {
+     "w": "three",
+     "start": 62.434,
+     "end": 62.709
+    },
+    {
+     "w": "million",
+     "start": 62.709,
+     "end": 63.147
+    },
+    {
+     "w": "blocks",
+     "start": 63.147,
+     "end": 64.122
+    },
+    {
+     "w": "and",
+     "start": 64.222,
+     "end": 64.372
+    },
+    {
+     "w": "for",
+     "start": 64.372,
+     "end": 64.559
+    },
+    {
+     "w": "almost",
+     "start": 64.559,
+     "end": 65.084
+    },
+    {
+     "w": "four",
+     "start": 65.084,
+     "end": 65.497
+    },
+    {
+     "w": "thousand",
+     "start": 65.497,
+     "end": 66.034
+    },
+    {
+     "w": "years",
+     "start": 66.034,
+     "end": 66.822
+    },
+    {
+     "w": "it",
+     "start": 66.934,
+     "end": 67.059
+    },
+    {
+     "w": "was",
+     "start": 67.059,
+     "end": 67.222
+    },
+    {
+     "w": "the",
+     "start": 67.222,
+     "end": 67.359
+    },
+    {
+     "w": "tallest",
+     "start": 67.359,
+     "end": 67.934
+    },
+    {
+     "w": "building",
+     "start": 67.934,
+     "end": 68.347
+    },
+    {
+     "w": "on",
+     "start": 68.347,
+     "end": 68.559
+    },
+    {
+     "w": "earth",
+     "start": 68.559,
+     "end": 69.025
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That pyramid isn't a pile of stones. It's a safe the size of a mountain.",
+   "start": 69.225,
+   "end": 74.211,
+   "words": [
+    {
+     "w": "that",
+     "start": 69.233,
+     "end": 69.495
+    },
+    {
+     "w": "pyramid",
+     "start": 69.495,
+     "end": 70.058
+    },
+    {
+     "w": "isn't",
+     "start": 70.058,
+     "end": 70.32
+    },
+    {
+     "w": "a",
+     "start": 70.32,
+     "end": 70.42
+    },
+    {
+     "w": "pile",
+     "start": 70.42,
+     "end": 70.82
+    },
+    {
+     "w": "of",
+     "start": 70.82,
+     "end": 70.945
+    },
+    {
+     "w": "stones",
+     "start": 70.945,
+     "end": 71.933
+    },
+    {
+     "w": "it's",
+     "start": 72.058,
+     "end": 72.27
+    },
+    {
+     "w": "a",
+     "start": 72.27,
+     "end": 72.395
+    },
+    {
+     "w": "safe",
+     "start": 72.395,
+     "end": 72.808
+    },
+    {
+     "w": "the",
+     "start": 72.808,
+     "end": 72.958
+    },
+    {
+     "w": "size",
+     "start": 72.958,
+     "end": 73.445
+    },
+    {
+     "w": "of",
+     "start": 73.445,
+     "end": 73.52
+    },
+    {
+     "w": "a",
+     "start": 73.52,
+     "end": 73.62
+    },
+    {
+     "w": "mountain",
+     "start": 73.62,
+     "end": 74.211
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 74.411,
+   "end": 75.417,
+   "words": [
+    {
+     "w": "and",
+     "start": 74.415,
+     "end": 74.615
+    },
+    {
+     "w": "that's",
+     "start": 74.615,
+     "end": 74.965
+    },
+    {
+     "w": "how",
+     "start": 74.965,
+     "end": 75.417
+    }
+   ]
+  }
+ ]
+}
