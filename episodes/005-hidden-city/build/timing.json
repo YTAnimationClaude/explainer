@@ -1,308 +1,309 @@
 {
  "title": "The City Under Your Feet",
- "voice": "am_michael",
- "speed": 0.9,
- "duration": 75.988,
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 74.426,
  "lines": [
   {
    "id": "hook",
    "text": "If you dig a cellar into soft rock, you already have a hiding place.",
    "start": 0.05,
-   "end": 4.459,
+   "end": 4.144,
    "words": [
     {
      "w": "if",
      "start": 0.05,
-     "end": 0.191
+     "end": 0.177
     },
     {
      "w": "you",
-     "start": 0.191,
-     "end": 0.366
+     "start": 0.257,
+     "end": 0.337
     },
     {
      "w": "dig",
-     "start": 0.366,
-     "end": 0.641
+     "start": 0.417,
+     "end": 0.497
     },
     {
      "w": "a",
-     "start": 0.641,
-     "end": 0.766
+     "start": 0.577,
+     "end": 0.657
     },
     {
      "w": "cellar",
-     "start": 0.766,
-     "end": 1.128
+     "start": 0.777,
+     "end": 0.977
     },
     {
      "w": "into",
-     "start": 1.128,
-     "end": 1.403
+     "start": 1.057,
+     "end": 1.297
     },
     {
      "w": "soft",
-     "start": 1.403,
-     "end": 1.816
+     "start": 1.377,
+     "end": 1.697
     },
     {
      "w": "rock",
-     "start": 1.816,
-     "end": 2.491
+     "start": 1.857,
+     "end": 2.017
     },
     {
      "w": "you",
-     "start": 2.653,
-     "end": 2.828
+     "start": 2.337,
+     "end": 2.497
     },
     {
      "w": "already",
-     "start": 2.828,
-     "end": 3.216
+     "start": 2.577,
+     "end": 2.977
     },
     {
      "w": "have",
-     "start": 3.216,
-     "end": 3.403
+     "start": 3.097,
+     "end": 3.217
     },
     {
      "w": "a",
-     "start": 3.403,
-     "end": 3.478
+     "start": 3.257,
+     "end": 3.297
     },
     {
      "w": "hiding",
-     "start": 3.478,
-     "end": 3.891
+     "start": 3.337,
+     "end": 3.617
     },
     {
      "w": "place",
-     "start": 3.891,
-     "end": 4.459
+     "start": 3.697,
+     "end": 4.017
     }
    ]
   },
   {
    "id": "raid",
    "text": "But when raiders come, one little cellar isn't enough. They find you in minutes.",
-   "start": 4.659,
-   "end": 9.718,
+   "start": 4.344,
+   "end": 9.085,
    "words": [
     {
      "w": "but",
-     "start": 4.659,
-     "end": 4.745
+     "start": 4.344,
+     "end": 4.412
     },
     {
      "w": "when",
-     "start": 4.745,
-     "end": 4.957
+     "start": 4.492,
+     "end": 4.572
     },
     {
      "w": "raiders",
-     "start": 4.957,
-     "end": 5.432
+     "start": 4.652,
+     "end": 5.052
     },
     {
      "w": "come",
-     "start": 5.432,
-     "end": 5.97
+     "start": 5.132,
+     "end": 5.372
     },
     {
      "w": "one",
-     "start": 6.107,
-     "end": 6.37
+     "start": 5.772,
+     "end": 5.932
     },
     {
      "w": "little",
-     "start": 6.37,
-     "end": 6.645
+     "start": 6.052,
+     "end": 6.172
     },
     {
      "w": "cellar",
-     "start": 6.645,
-     "end": 7.02
+     "start": 6.252,
+     "end": 6.572
     },
     {
      "w": "isn't",
-     "start": 7.02,
-     "end": 7.295
+     "start": 6.652,
+     "end": 6.852
     },
     {
      "w": "enough",
-     "start": 7.295,
-     "end": 8.07
+     "start": 6.892,
+     "end": 7.372
     },
     {
      "w": "they",
-     "start": 8.207,
-     "end": 8.42
+     "start": 7.692,
+     "end": 7.852
     },
     {
      "w": "find",
-     "start": 8.42,
-     "end": 8.82
+     "start": 7.932,
+     "end": 8.172
     },
     {
      "w": "you",
-     "start": 8.82,
-     "end": 8.97
+     "start": 8.212,
+     "end": 8.252
     },
     {
      "w": "in",
-     "start": 8.97,
-     "end": 9.12
+     "start": 8.332,
+     "end": 8.412
     },
     {
      "w": "minutes",
-     "start": 9.12,
-     "end": 9.718
+     "start": 8.492,
+     "end": 8.972
     }
    ]
   },
   {
    "id": "deep",
    "text": "So you keep digging. Floor under floor, with stables, kitchens, wine presses, even a church, until the city goes eighteen floors down.",
-   "start": 9.918,
-   "end": 19.323,
+   "start": 9.285,
+   "end": 18.941,
    "words": [
     {
      "w": "so",
-     "start": 9.936,
-     "end": 10.061
+     "start": 9.285,
+     "end": 9.486
     },
     {
      "w": "you",
-     "start": 10.061,
-     "end": 10.223
+     "start": 9.726,
+     "end": 9.886
     },
     {
      "w": "keep",
-     "start": 10.223,
-     "end": 10.523
+     "start": 9.966,
+     "end": 10.126
     },
     {
      "w": "digging",
-     "start": 10.523,
-     "end": 11.336
+     "start": 10.206,
+     "end": 10.526
     },
     {
      "w": "floor",
-     "start": 11.498,
-     "end": 11.873
+     "start": 11.086,
+     "end": 11.486
     },
     {
      "w": "under",
-     "start": 11.873,
-     "end": 12.136
+     "start": 11.566,
+     "end": 11.806
     },
     {
      "w": "floor",
-     "start": 12.136,
-     "end": 12.586
+     "start": 11.966,
+     "end": 12.366
     },
     {
      "w": "with",
-     "start": 12.623,
-     "end": 12.798
+     "start": 12.606,
+     "end": 12.686
     },
     {
      "w": "stables",
-     "start": 12.798,
-     "end": 13.411
+     "start": 12.766,
+     "end": 13.406
     },
     {
      "w": "kitchens",
-     "start": 13.498,
-     "end": 14.111
+     "start": 13.606,
+     "end": 14.126
     },
     {
      "w": "wine",
-     "start": 14.198,
-     "end": 14.573
+     "start": 14.446,
+     "end": 14.606
     },
     {
      "w": "presses",
-     "start": 14.573,
-     "end": 15.311
+     "start": 14.726,
+     "end": 15.006
     },
     {
      "w": "even",
-     "start": 15.411,
-     "end": 15.661
+     "start": 15.406,
+     "end": 15.486
     },
     {
      "w": "a",
-     "start": 15.661,
-     "end": 15.798
+     "start": 15.566,
+     "end": 15.646
     },
     {
      "w": "church",
-     "start": 15.798,
-     "end": 16.586
+     "start": 15.726,
+     "end": 16.126
     },
     {
      "w": "until",
-     "start": 16.711,
-     "end": 16.986
+     "start": 16.566,
+     "end": 16.686
     },
     {
      "w": "the",
-     "start": 16.986,
-     "end": 17.136
+     "start": 16.726,
+     "end": 16.766
     },
     {
      "w": "city",
-     "start": 17.136,
-     "end": 17.461
+     "start": 16.846,
+     "end": 17.086
     },
     {
      "w": "goes",
-     "start": 17.461,
-     "end": 17.848
+     "start": 17.166,
+     "end": 17.486
     },
     {
      "w": "eighteen",
-     "start": 17.848,
-     "end": 18.448
+     "start": 17.646,
+     "end": 17.966
     },
     {
      "w": "floors",
-     "start": 18.448,
-     "end": 18.873
+     "start": 18.126,
+     "end": 18.446
     },
     {
      "w": "down",
-     "start": 18.873,
-     "end": 19.323
+     "start": 18.606,
+     "end": 18.926
     }
    ]
   },
   {
    "id": "t_deep",
    "text": "That's the deep city.",
-   "start": 19.523,
-   "end": 20.831,
+   "start": 19.141,
+   "end": 20.574,
    "words": [
     {
      "w": "that's",
-     "start": 19.561,
-     "end": 19.861
+     "start": 19.141,
+     "end": 19.524
     },
     {
      "w": "the",
-     "start": 19.861,
-     "end": 19.998
+     "start": 19.604,
+     "end": 19.684
     },
     {
      "w": "deep",
-     "start": 19.998,
-     "end": 20.323
+     "start": 19.844,
+     "end": 20.084
     },
     {
      "w": "city",
-     "start": 20.323,
-     "end": 20.831
+     "start": 20.164,
+     "end": 20.484
     }
    ],
    "title": "deep city"
@@ -310,224 +311,224 @@
   {
    "id": "air",
    "text": "But thousands of people and their animals, deep underground, soon run out of air.",
-   "start": 21.031,
-   "end": 26.247,
+   "start": 20.774,
+   "end": 25.996,
    "words": [
     {
      "w": "but",
-     "start": 21.031,
-     "end": 21.157
+     "start": 20.774,
+     "end": 20.949
     },
     {
      "w": "thousands",
-     "start": 21.157,
-     "end": 21.657
+     "start": 21.029,
+     "end": 21.429
     },
     {
      "w": "of",
-     "start": 21.657,
-     "end": 21.769
+     "start": 21.509,
+     "end": 21.589
     },
     {
      "w": "people",
-     "start": 21.769,
-     "end": 22.169
+     "start": 21.669,
+     "end": 22.069
     },
     {
      "w": "and",
-     "start": 22.169,
-     "end": 22.282
+     "start": 22.149,
+     "end": 22.309
     },
     {
      "w": "their",
-     "start": 22.282,
-     "end": 22.494
+     "start": 22.389,
+     "end": 22.469
     },
     {
      "w": "animals",
-     "start": 22.494,
-     "end": 23.319
+     "start": 22.549,
+     "end": 23.109
     },
     {
      "w": "deep",
-     "start": 23.469,
-     "end": 23.794
+     "start": 23.429,
+     "end": 23.669
     },
     {
      "w": "underground",
-     "start": 23.794,
-     "end": 24.744
+     "start": 23.749,
+     "end": 24.389
     },
     {
      "w": "soon",
      "start": 24.869,
-     "end": 25.232
+     "end": 25.109
     },
     {
      "w": "run",
-     "start": 25.232,
-     "end": 25.519
+     "start": 25.189,
+     "end": 25.269
     },
     {
      "w": "out",
-     "start": 25.519,
-     "end": 25.707
+     "start": 25.349,
+     "end": 25.429
     },
     {
      "w": "of",
-     "start": 25.707,
-     "end": 25.844
+     "start": 25.469,
+     "end": 25.509
     },
     {
      "w": "air",
-     "start": 25.844,
-     "end": 26.247
+     "start": 25.589,
+     "end": 25.909
     }
    ]
   },
   {
    "id": "shaft",
    "text": "So you cut shafts straight down from the surface to the very bottom. Fresh air sinks in, and stale air rises out.",
-   "start": 26.447,
-   "end": 34.139,
+   "start": 26.196,
+   "end": 33.369,
    "words": [
     {
      "w": "so",
-     "start": 26.459,
-     "end": 26.559
+     "start": 26.196,
+     "end": 26.343
     },
     {
      "w": "you",
-     "start": 26.559,
-     "end": 26.684
+     "start": 26.423,
+     "end": 26.503
     },
     {
      "w": "cut",
-     "start": 26.684,
-     "end": 26.959
+     "start": 26.623,
+     "end": 26.743
     },
     {
      "w": "shafts",
-     "start": 26.959,
-     "end": 27.384
+     "start": 26.823,
+     "end": 27.303
     },
     {
      "w": "straight",
-     "start": 27.384,
-     "end": 27.709
+     "start": 27.503,
+     "end": 27.703
     },
     {
      "w": "down",
-     "start": 27.709,
-     "end": 28.034
+     "start": 27.823,
+     "end": 27.943
     },
     {
      "w": "from",
-     "start": 28.034,
-     "end": 28.171
+     "start": 28.023,
+     "end": 28.103
     },
     {
      "w": "the",
-     "start": 28.171,
-     "end": 28.309
+     "start": 28.183,
+     "end": 28.263
     },
     {
      "w": "surface",
-     "start": 28.309,
-     "end": 28.809
+     "start": 28.503,
+     "end": 28.743
     },
     {
      "w": "to",
-     "start": 28.809,
-     "end": 28.896
+     "start": 28.783,
+     "end": 28.823
     },
     {
      "w": "the",
-     "start": 28.896,
-     "end": 29.009
+     "start": 28.903,
+     "end": 29.063
     },
     {
      "w": "very",
-     "start": 29.009,
-     "end": 29.321
+     "start": 29.143,
+     "end": 29.383
     },
     {
      "w": "bottom",
-     "start": 29.321,
-     "end": 30.234
+     "start": 29.463,
+     "end": 29.783
     },
     {
      "w": "fresh",
-     "start": 30.421,
-     "end": 30.834
+     "start": 30.263,
+     "end": 30.503
     },
     {
      "w": "air",
-     "start": 30.834,
-     "end": 31.246
+     "start": 30.583,
+     "end": 30.823
     },
     {
      "w": "sinks",
-     "start": 31.246,
-     "end": 31.659
+     "start": 30.863,
+     "end": 31.143
     },
     {
      "w": "in",
-     "start": 31.659,
-     "end": 32.184
+     "start": 31.223,
+     "end": 31.623
     },
     {
      "w": "and",
-     "start": 32.309,
-     "end": 32.446
+     "start": 31.73,
+     "end": 31.783
     },
     {
      "w": "stale",
-     "start": 32.446,
-     "end": 32.996
+     "start": 31.863,
+     "end": 32.183
     },
     {
      "w": "air",
-     "start": 32.996,
-     "end": 33.284
+     "start": 32.263,
+     "end": 32.583
     },
     {
      "w": "rises",
-     "start": 33.284,
-     "end": 33.834
+     "start": 32.623,
+     "end": 32.983
     },
     {
      "w": "out",
-     "start": 33.834,
-     "end": 34.139
+     "start": 33.063,
+     "end": 33.303
     }
    ]
   },
   {
    "id": "t_shaft",
    "text": "That's the air shaft.",
-   "start": 34.339,
-   "end": 35.716,
+   "start": 33.569,
+   "end": 34.864,
    "words": [
     {
      "w": "that's",
-     "start": 34.378,
-     "end": 34.678
+     "start": 33.569,
+     "end": 33.867
     },
     {
      "w": "the",
-     "start": 34.678,
-     "end": 34.841
+     "start": 33.907,
+     "end": 33.947
     },
     {
      "w": "air",
-     "start": 34.841,
-     "end": 35.091
+     "start": 34.107,
+     "end": 34.267
     },
     {
      "w": "shaft",
-     "start": 35.091,
-     "end": 35.716
+     "start": 34.347,
+     "end": 34.747
     }
    ],
    "title": "air shaft"
@@ -535,199 +536,199 @@
   {
    "id": "follow",
    "text": "But the raiders follow you down the tunnels.",
-   "start": 35.916,
-   "end": 38.196,
+   "start": 35.064,
+   "end": 37.311,
    "words": [
     {
      "w": "but",
-     "start": 35.916,
-     "end": 35.991
+     "start": 35.064,
+     "end": 35.147
     },
     {
      "w": "the",
-     "start": 35.991,
-     "end": 36.116
+     "start": 35.187,
+     "end": 35.227
     },
     {
      "w": "raiders",
-     "start": 36.116,
-     "end": 36.603
+     "start": 35.307,
+     "end": 35.707
     },
     {
      "w": "follow",
-     "start": 36.603,
-     "end": 36.978
+     "start": 35.867,
+     "end": 36.107
     },
     {
      "w": "you",
-     "start": 36.978,
-     "end": 37.141
+     "start": 36.187,
+     "end": 36.347
     },
     {
      "w": "down",
-     "start": 37.141,
-     "end": 37.416
+     "start": 36.467,
+     "end": 36.587
     },
     {
      "w": "the",
-     "start": 37.416,
-     "end": 37.516
+     "start": 36.64,
+     "end": 36.694
     },
     {
      "w": "tunnels",
-     "start": 37.516,
-     "end": 38.196
+     "start": 36.747,
+     "end": 37.227
     }
    ]
   },
   {
    "id": "door",
    "text": "So you carve a huge round stone, like a giant coin, and roll it across the tunnel. It only moves from the inside.",
-   "start": 38.396,
-   "end": 46.427,
+   "start": 37.511,
+   "end": 45.149,
    "words": [
     {
      "w": "so",
-     "start": 38.424,
-     "end": 38.524
+     "start": 37.511,
+     "end": 37.658
     },
     {
      "w": "you",
-     "start": 38.524,
-     "end": 38.687
+     "start": 37.738,
+     "end": 37.818
     },
     {
      "w": "carve",
-     "start": 38.687,
-     "end": 39.099
+     "start": 37.898,
+     "end": 38.138
     },
     {
      "w": "a",
-     "start": 39.099,
-     "end": 39.224
+     "start": 38.218,
+     "end": 38.378
     },
     {
      "w": "huge",
-     "start": 39.224,
-     "end": 39.687
+     "start": 38.458,
+     "end": 38.778
     },
     {
      "w": "round",
-     "start": 39.687,
-     "end": 40.112
+     "start": 38.938,
+     "end": 39.258
     },
     {
      "w": "stone",
-     "start": 40.112,
-     "end": 40.849
+     "start": 39.338,
+     "end": 39.818
     },
     {
      "w": "like",
-     "start": 40.949,
-     "end": 41.137
+     "start": 39.978,
+     "end": 40.058
     },
     {
      "w": "a",
-     "start": 41.137,
-     "end": 41.237
+     "start": 40.138,
+     "end": 40.218
     },
     {
      "w": "giant",
-     "start": 41.237,
-     "end": 41.687
+     "start": 40.258,
+     "end": 40.618
     },
     {
      "w": "coin",
-     "start": 41.687,
-     "end": 42.249
+     "start": 40.698,
+     "end": 41.098
     },
     {
      "w": "and",
-     "start": 42.324,
-     "end": 42.487
+     "start": 41.458,
+     "end": 41.578
     },
     {
      "w": "roll",
-     "start": 42.487,
-     "end": 42.812
+     "start": 41.658,
+     "end": 41.818
     },
     {
      "w": "it",
-     "start": 42.812,
-     "end": 42.899
+     "start": 41.898,
+     "end": 41.978
     },
     {
      "w": "across",
-     "start": 42.899,
-     "end": 43.274
+     "start": 42.058,
+     "end": 42.378
     },
     {
      "w": "the",
-     "start": 43.274,
-     "end": 43.412
+     "start": 42.458,
+     "end": 42.538
     },
     {
      "w": "tunnel",
-     "start": 43.412,
-     "end": 44.199
+     "start": 42.578,
+     "end": 42.858
     },
     {
      "w": "it",
-     "start": 44.349,
-     "end": 44.499
+     "start": 43.338,
+     "end": 43.418
     },
     {
      "w": "only",
-     "start": 44.499,
-     "end": 44.849
+     "start": 43.498,
+     "end": 43.738
     },
     {
      "w": "moves",
-     "start": 44.849,
-     "end": 45.324
+     "start": 43.818,
+     "end": 44.138
     },
     {
      "w": "from",
-     "start": 45.324,
-     "end": 45.487
+     "start": 44.218,
+     "end": 44.298
     },
     {
      "w": "the",
-     "start": 45.487,
-     "end": 45.624
+     "start": 44.378,
+     "end": 44.458
     },
     {
      "w": "inside",
-     "start": 45.624,
-     "end": 46.427
+     "start": 44.538,
+     "end": 45.098
     }
    ]
   },
   {
    "id": "t_door",
    "text": "That's the stone door.",
-   "start": 46.627,
-   "end": 47.981,
+   "start": 45.349,
+   "end": 46.692,
    "words": [
     {
      "w": "that's",
-     "start": 46.661,
-     "end": 46.961
+     "start": 45.349,
+     "end": 45.674
     },
     {
      "w": "the",
-     "start": 46.961,
-     "end": 47.099
+     "start": 45.714,
+     "end": 45.754
     },
     {
      "w": "stone",
-     "start": 47.099,
-     "end": 47.536
+     "start": 45.834,
+     "end": 46.154
     },
     {
      "w": "door",
-     "start": 47.536,
-     "end": 47.981
+     "start": 46.234,
+     "end": 46.554
     }
    ],
    "title": "stone door"
@@ -735,189 +736,189 @@
   {
    "id": "water",
    "text": "But a siege can last for weeks, and you need water.",
-   "start": 48.181,
-   "end": 51.212,
+   "start": 46.892,
+   "end": 50.267,
    "words": [
     {
      "w": "but",
-     "start": 48.181,
-     "end": 48.266
+     "start": 46.892,
+     "end": 47.024
     },
     {
      "w": "a",
-     "start": 48.266,
-     "end": 48.379
+     "start": 47.064,
+     "end": 47.104
     },
     {
      "w": "siege",
-     "start": 48.379,
-     "end": 48.729
+     "start": 47.184,
+     "end": 47.584
     },
     {
      "w": "can",
-     "start": 48.729,
-     "end": 48.904
+     "start": 47.664,
+     "end": 47.744
     },
     {
      "w": "last",
-     "start": 48.904,
-     "end": 49.254
+     "start": 47.824,
+     "end": 48.064
     },
     {
      "w": "for",
-     "start": 49.254,
-     "end": 49.416
+     "start": 48.144,
+     "end": 48.224
     },
     {
      "w": "weeks",
-     "start": 49.416,
-     "end": 50.079
+     "start": 48.384,
+     "end": 48.864
     },
     {
      "w": "and",
-     "start": 50.179,
-     "end": 50.304
+     "start": 49.264,
+     "end": 49.344
     },
     {
      "w": "you",
-     "start": 50.304,
-     "end": 50.454
+     "start": 49.424,
+     "end": 49.504
     },
     {
      "w": "need",
-     "start": 50.454,
-     "end": 50.741
+     "start": 49.584,
+     "end": 49.664
     },
     {
      "w": "water",
-     "start": 50.741,
-     "end": 51.212
+     "start": 49.744,
+     "end": 50.144
     }
    ]
   },
   {
    "id": "well",
    "text": "So you dig your wells from the bottom of the city, where raiders on top can't reach them.",
-   "start": 51.412,
-   "end": 56.515,
+   "start": 50.467,
+   "end": 55.133,
    "words": [
     {
      "w": "so",
-     "start": 51.43,
-     "end": 51.555
+     "start": 50.467,
+     "end": 50.614
     },
     {
      "w": "you",
-     "start": 51.555,
-     "end": 51.73
+     "start": 50.694,
+     "end": 50.774
     },
     {
      "w": "dig",
-     "start": 51.73,
-     "end": 52.005
+     "start": 50.894,
+     "end": 51.014
     },
     {
      "w": "your",
-     "start": 52.005,
-     "end": 52.168
+     "start": 51.094,
+     "end": 51.174
     },
     {
      "w": "wells",
-     "start": 52.168,
-     "end": 52.605
+     "start": 51.254,
+     "end": 51.574
     },
     {
      "w": "from",
-     "start": 52.605,
-     "end": 52.743
+     "start": 51.654,
+     "end": 51.734
     },
     {
      "w": "the",
-     "start": 52.743,
-     "end": 52.868
+     "start": 51.854,
+     "end": 51.974
     },
     {
      "w": "bottom",
-     "start": 52.868,
-     "end": 53.243
+     "start": 52.134,
+     "end": 52.294
     },
     {
      "w": "of",
-     "start": 53.243,
-     "end": 53.318
+     "start": 52.334,
+     "end": 52.374
     },
     {
      "w": "the",
-     "start": 53.318,
-     "end": 53.455
+     "start": 52.454,
+     "end": 52.534
     },
     {
      "w": "city",
-     "start": 53.455,
-     "end": 54.155
+     "start": 52.614,
+     "end": 52.854
     },
     {
      "w": "where",
-     "start": 54.305,
-     "end": 54.555
+     "start": 53.174,
+     "end": 53.254
     },
     {
      "w": "raiders",
-     "start": 54.555,
-     "end": 55.08
+     "start": 53.334,
+     "end": 53.654
     },
     {
      "w": "on",
-     "start": 55.08,
-     "end": 55.293
+     "start": 53.734,
+     "end": 53.894
     },
     {
      "w": "top",
-     "start": 55.293,
-     "end": 55.668
+     "start": 54.094,
+     "end": 54.294
     },
     {
      "w": "can't",
-     "start": 55.668,
-     "end": 55.98
+     "start": 54.374,
+     "end": 54.614
     },
     {
      "w": "reach",
-     "start": 55.98,
-     "end": 56.28
+     "start": 54.734,
+     "end": 54.854
     },
     {
      "w": "them",
-     "start": 56.28,
-     "end": 56.515
+     "start": 54.934,
+     "end": 55.094
     }
    ]
   },
   {
    "id": "t_well",
    "text": "That's the hidden well.",
-   "start": 56.715,
-   "end": 57.983,
+   "start": 55.333,
+   "end": 56.669,
    "words": [
     {
      "w": "that's",
-     "start": 56.752,
-     "end": 57.052
+     "start": 55.333,
+     "end": 55.733
     },
     {
      "w": "the",
-     "start": 57.052,
-     "end": 57.215
+     "start": 55.773,
+     "end": 55.813
     },
     {
      "w": "hidden",
-     "start": 57.215,
-     "end": 57.577
+     "start": 55.893,
+     "end": 56.213
     },
     {
      "w": "well",
-     "start": 57.577,
-     "end": 57.983
+     "start": 56.293,
+     "end": 56.613
     }
    ],
    "title": "hidden well"
@@ -925,264 +926,264 @@
   {
    "id": "payoff",
    "text": "It had room for about twenty thousand people and their animals. Then it was forgotten, until nineteen sixty-three, when a man knocked down a wall in his house and found a tunnel behind it.",
-   "start": 58.183,
-   "end": 70.599,
+   "start": 56.869,
+   "end": 68.317,
    "words": [
     {
      "w": "it",
-     "start": 58.183,
-     "end": 58.253
+     "start": 56.869,
+     "end": 56.931
     },
     {
      "w": "had",
-     "start": 58.253,
-     "end": 58.465
+     "start": 57.011,
+     "end": 57.171
     },
     {
      "w": "room",
-     "start": 58.465,
-     "end": 58.89
+     "start": 57.251,
+     "end": 57.411
     },
     {
      "w": "for",
-     "start": 58.89,
-     "end": 59.04
+     "start": 57.491,
+     "end": 57.571
     },
     {
      "w": "about",
-     "start": 59.04,
-     "end": 59.415
+     "start": 57.651,
+     "end": 57.971
     },
     {
      "w": "twenty",
-     "start": 59.415,
-     "end": 59.828
+     "start": 58.051,
+     "end": 58.291
     },
     {
      "w": "thousand",
-     "start": 59.828,
-     "end": 60.353
+     "start": 58.531,
+     "end": 58.931
     },
     {
      "w": "people",
-     "start": 60.353,
-     "end": 60.853
+     "start": 59.091,
+     "end": 59.411
     },
     {
      "w": "and",
-     "start": 60.853,
-     "end": 60.99
+     "start": 59.491,
+     "end": 59.571
     },
     {
      "w": "their",
-     "start": 60.99,
-     "end": 61.253
+     "start": 59.651,
+     "end": 59.731
     },
     {
      "w": "animals",
-     "start": 61.253,
-     "end": 62.415
+     "start": 60.011,
+     "end": 60.291
     },
     {
      "w": "then",
-     "start": 62.565,
-     "end": 62.815
+     "start": 60.771,
+     "end": 61.091
     },
     {
      "w": "it",
-     "start": 62.815,
-     "end": 62.915
+     "start": 61.411,
+     "end": 61.491
     },
     {
      "w": "was",
-     "start": 62.915,
-     "end": 63.09
+     "start": 61.571,
+     "end": 61.651
     },
     {
      "w": "forgotten",
-     "start": 63.09,
-     "end": 63.89
+     "start": 61.771,
+     "end": 62.131
     },
     {
      "w": "until",
-     "start": 63.965,
-     "end": 64.34
+     "start": 62.771,
+     "end": 62.931
     },
     {
      "w": "nineteen",
-     "start": 64.34,
-     "end": 64.865
+     "start": 63.011,
+     "end": 63.331
     },
     {
      "w": "sixty-three",
-     "start": 64.865,
-     "end": 65.99
+     "start": 63.491,
+     "end": 64.131
     },
     {
      "w": "when",
-     "start": 66.115,
-     "end": 66.253
+     "start": 64.491,
+     "end": 64.531
     },
     {
      "w": "a",
-     "start": 66.253,
-     "end": 66.353
+     "start": 64.571,
+     "end": 64.611
     },
     {
      "w": "man",
-     "start": 66.353,
-     "end": 66.803
+     "start": 64.691,
+     "end": 64.931
     },
     {
      "w": "knocked",
-     "start": 66.803,
-     "end": 67.228
+     "start": 65.011,
+     "end": 65.251
     },
     {
      "w": "down",
-     "start": 67.228,
-     "end": 67.515
+     "start": 65.331,
+     "end": 65.491
     },
     {
      "w": "a",
-     "start": 67.515,
-     "end": 67.64
+     "start": 65.531,
+     "end": 65.571
     },
     {
      "w": "wall",
-     "start": 67.64,
-     "end": 68.028
+     "start": 65.651,
+     "end": 65.891
     },
     {
      "w": "in",
-     "start": 68.028,
-     "end": 68.103
+     "start": 65.931,
+     "end": 65.971
     },
     {
      "w": "his",
-     "start": 68.103,
-     "end": 68.278
+     "start": 66.051,
+     "end": 66.131
     },
     {
      "w": "house",
-     "start": 68.278,
-     "end": 69.028
+     "start": 66.211,
+     "end": 66.531
     },
     {
      "w": "and",
-     "start": 69.028,
-     "end": 69.178
+     "start": 66.691,
+     "end": 66.851
     },
     {
      "w": "found",
-     "start": 69.178,
-     "end": 69.503
+     "start": 66.971,
+     "end": 67.091
     },
     {
      "w": "a",
-     "start": 69.503,
-     "end": 69.603
+     "start": 67.171,
+     "end": 67.251
     },
     {
      "w": "tunnel",
-     "start": 69.603,
-     "end": 69.965
+     "start": 67.331,
+     "end": 67.651
     },
     {
      "w": "behind",
-     "start": 69.965,
-     "end": 70.465
+     "start": 67.731,
+     "end": 68.051
     },
     {
      "w": "it",
-     "start": 70.465,
-     "end": 70.599
+     "start": 68.131,
+     "end": 68.211
     }
    ]
   },
   {
    "id": "reframe",
    "text": "That cellar isn't a cellar. It's a whole city, upside down.",
-   "start": 70.799,
-   "end": 74.582,
+   "start": 68.517,
+   "end": 72.947,
    "words": [
     {
      "w": "that",
-     "start": 70.809,
-     "end": 71.072
+     "start": 68.517,
+     "end": 68.732
     },
     {
      "w": "cellar",
-     "start": 71.072,
-     "end": 71.434
+     "start": 68.812,
+     "end": 69.212
     },
     {
      "w": "isn't",
-     "start": 71.434,
-     "end": 71.672
+     "start": 69.292,
+     "end": 69.505
     },
     {
      "w": "a",
-     "start": 71.672,
-     "end": 71.784
+     "start": 69.532,
+     "end": 69.692
     },
     {
      "w": "cellar",
-     "start": 71.784,
-     "end": 72.459
+     "start": 69.812,
+     "end": 70.172
     },
     {
      "w": "it's",
-     "start": 72.584,
-     "end": 72.772
+     "start": 70.572,
+     "end": 70.692
     },
     {
      "w": "a",
-     "start": 72.772,
-     "end": 72.834
+     "start": 70.732,
+     "end": 70.812
     },
     {
      "w": "whole",
-     "start": 72.834,
-     "end": 73.147
+     "start": 70.932,
+     "end": 71.052
     },
     {
      "w": "city",
-     "start": 73.147,
-     "end": 73.534
+     "start": 71.292,
+     "end": 71.612
     },
     {
      "w": "upside",
-     "start": 73.584,
-     "end": 74.159
+     "start": 72.132,
+     "end": 72.412
     },
     {
      "w": "down",
-     "start": 74.159,
-     "end": 74.582
+     "start": 72.492,
+     "end": 72.892
     }
    ]
   },
   {
    "id": "loop",
    "text": "And that's how,",
-   "start": 74.782,
-   "end": 75.788,
+   "start": 73.147,
+   "end": 74.226,
    "words": [
     {
      "w": "and",
-     "start": 74.786,
-     "end": 74.986
+     "start": 73.147,
+     "end": 73.326
     },
     {
      "w": "that's",
-     "start": 74.986,
-     "end": 75.336
+     "start": 73.446,
+     "end": 73.646
     },
     {
      "w": "how",
-     "start": 75.336,
-     "end": 75.788
+     "start": 73.846,
+     "end": 74.046
     }
    ]
   }
