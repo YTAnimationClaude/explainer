@@ -1,6 +1,6 @@
 #!/bin/bash
 # Render part of an episode's picture frames in a Linux cloud container (no GPU) and push them to a branch.
-#   tools/cloud-render.sh <ep> <from> <to> [jobs=2] [samples=2]
+#   tools/cloud-render.sh <ep> <from> <to> [jobs=2] [samples=2]      (NOPUSH=1 to keep the frames local)
 # Frames [from, to) land in episodes/<ep>/build/bl/, then go to the orphan branch render/<ep>-<from> (pushed),
 # so the session that splits the work can fetch every part into its own build/bl/ and encode.
 # Blender 5.3.1 is installed to /opt/blender if missing; it draws on the lavapipe software GPU (Vulkan), the
@@ -50,6 +50,8 @@ for p in "${pids[@]}"; do wait "$p" || fail=1; done
 n=0; for ((i=A; i<B; i++)); do ok "$OUT/$(printf 'f_%05d.jpg' $i)" && n=$((n+1)); done
 echo "frames $A..$B: $n / $((B - A)) rendered (fail=$fail)"
 [ $n -eq $((B - A)) ] || exit 1
+
+[ -n "$NOPUSH" ] && exit 0   # NOPUSH=1: the frames are already where the encoder needs them
 
 # push the frames on their own branch (no history shared with main)
 BR="render/$EP-$A"
