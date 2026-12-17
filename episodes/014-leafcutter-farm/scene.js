@@ -42,7 +42,7 @@ export function build({ ui, T }) {
     label('l-chimney', 'chimney', [0.0, 6.8, CUT - 1.6], T('chimney', 'chimneys') - 0.1, T('chimney', 'warm') - 0.1, 'mid', -4);
     stamp('a-warm1', ICON.arrow('#ff8a3d', 1), [-1.1, 9.0, CUT - 1.6], T('chimney', 'warm') - 0.1, T('t_chimney') - 0.4, 0.6, -8);
     stamp('a-warm2', ICON.arrow('#ff8a3d', 1), [1.1, 9.4, CUT - 1.6], T('chimney', 'stale') - 0.1, T('t_chimney') - 0.4, 0.6, 8);
-    label('l-warm', 'warm, stale air out', [4.6, 7.4, CUT - 1.6], T('chimney', 'warm') - 0.1, T('chimney', 'fresh') - 0.15, 'small', -4);
+    label('l-warm', 'warm, stale air out', [3.9, 7.4, CUT - 1.6], T('chimney', 'warm') - 0.1, T('chimney', 'fresh') - 0.15, 'small', -4);
     stamp('a-cool1', ICON.arrow('#4fb3f0', 1), [-5.9, 5.3, CUT - 1.3], T('chimney', 'fresh') - 0.1, T('t_chimney') - 0.4, 0.55, 145);
     stamp('a-cool2', ICON.arrow('#4fb3f0', 1), [5.9, 5.3, CUT - 1.3], T('chimney', 'air', 1) - 0.1, T('t_chimney') - 0.4, 0.55, -145);
     label('l-cool', 'fresh air in', [-4.6, 7.4, CUT - 1.6], T('chimney', 'fresh') - 0.1, T('t_chimney') - 0.4, 'small', 4);
