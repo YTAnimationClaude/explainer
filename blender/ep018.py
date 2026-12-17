@@ -1051,6 +1051,7 @@ def build(T, duration):
             k *= 1 - ramp(t, t_huddle - 0.1 + 0.08 * i, 0.3, ease.in_)
             if t > t_bees2 - 0.3:
                 k = pop(t, t_bees2 - 0.2 + 0.15 * i, 0.35) * live
+            k *= 1 - ramp(t, LOOP - 0.2, 0.2, ease.in_)     # gone before the comb retracts (they're not parented to it)
             vis(o, k)
         ck = pop(t, t_huddle + 0.05, 0.4) * (1 - ramp(t, t_bees2 - 0.3, 0.3, ease.in_))
         ik = pop(t, t_ball - 0.2, 0.4) * (1 - ramp(t, t_bees2 - 0.3, 0.3, ease.in_))
