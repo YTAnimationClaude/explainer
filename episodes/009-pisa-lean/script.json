@@ -1,0 +1,84 @@
+{
+  "title": "Why the Leaning Tower Didn't Fall",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you stack eight rings of white marble, one on top of another, you already have a bell tower."
+    },
+    {
+      "id": "clay",
+      "text": "But your town sits on soft, wet clay, and your foundation is only three metres deep."
+    },
+    {
+      "id": "lean",
+      "text": "So after just three floors, one side starts to sink, and the whole tower tips."
+    },
+    {
+      "id": "war",
+      "text": "Then a war breaks out, the builders go home, and nobody touches the tower for almost a hundred years."
+    },
+    {
+      "id": "squeeze",
+      "text": "And scientists think that's what saved it. The heavy stone slowly squeezed the water out of the clay, until the ground was firm enough to hold it."
+    },
+    {
+      "id": "t_pause",
+      "text": "That's the lucky break.",
+      "title": "lucky break"
+    },
+    {
+      "id": "back",
+      "text": "But when the builders come back, the tower is still crooked."
+    },
+    {
+      "id": "banana",
+      "text": "So they cheat. They make the new floors a little taller on the low side, so the top points up again."
+    },
+    {
+      "id": "t_banana",
+      "text": "That's the banana tower.",
+      "title": "banana tower"
+    },
+    {
+      "id": "worse",
+      "text": "But the lean keeps growing, a little every year. By nineteen ninety the top hangs four metres out, and they close the tower before it falls."
+    },
+    {
+      "id": "dig",
+      "text": "So instead of pushing the tower, engineers dig. Under the high side, they drill out the clay, one bucket at a time."
+    },
+    {
+      "id": "settle",
+      "text": "And the high side slowly sinks down, until the whole tower stands up a little straighter."
+    },
+    {
+      "id": "t_dig",
+      "text": "That's the gentle dig.",
+      "title": "gentle dig"
+    },
+    {
+      "id": "payoff",
+      "text": "Forty-five centimetres straighter. But not all the way, because a straight tower in Pisa is just a tower."
+    },
+    {
+      "id": "reframe",
+      "text": "That tower isn't falling. It's been slowly saved for eight hundred years."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}
