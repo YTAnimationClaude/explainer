@@ -86,6 +86,30 @@ def live_k(t, LOOP):
     return 1 - ramp(t, LOOP, 0.3, ease.in_)
 
 
+def repivot(o, at_pt=None, top=False):
+    """Move an object's origin to its own base (or `at_pt`) without moving what you see, so scale()/vis() pops it
+    in place. Meshes built in world coordinates (MB, tube) and group() empties otherwise scale about (0, 0, 0) and
+    fly across the screen while they grow (flicker catcher, ep011)."""
+    from mathutils import Vector
+    if o.type == 'MESH':
+        vs = [v.co.copy() for v in o.data.vertices]
+    else:
+        vs = [c.location.copy() for c in o.children]
+    if at_pt is None:
+        xs, ys, zs = [v.x for v in vs], [v.y for v in vs], [v.z for v in vs]
+        at_pt = ((min(xs) + max(xs)) / 2, max(ys) if top else min(ys), (min(zs) + max(zs)) / 2)
+    p = Vector(at_pt)
+    if o.type == 'MESH':
+        for v in o.data.vertices:
+            v.co -= p
+        o.data.update()
+    else:
+        for c in o.children:
+            c.location -= p
+    o.location = p
+    return o
+
+
 def vis(o, k):
     if k > 0.002:
         scale(o, k)
@@ -578,6 +602,9 @@ def build(T, duration):
     BR = build_bridge()
     TK = build_tank()
     CY = build_city()
+    for o in (pump, TK['cut'], TK['house'], CY['cast']):
+        repivot(o)
+    repivot(CY['jet'], top=True)       # the jet shrinks back toward the lion's mouth
 
     wA = toon(C['water'], flat=True, name='waterA')
     wD = toon(C['water'], flat=True, name='waterD')
