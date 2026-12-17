@@ -24,16 +24,30 @@ unset VK_DRIVER_FILES
 OUT="episodes/$EP/build/bl"
 mkdir -p "$OUT" "episodes/$EP/build/log"
 STEP=$(( (B - A + JOBS - 1) / JOBS ))
+CH=30   # Blender is restarted every CH frames: on lavapipe it crashes (segfault in the driver) after ~50-70 frames
+ok() { [ -s "$1" ] && [ "$(tail -c 2 "$1" | od -An -tx1 | tr -d ' ')" = ffd9 ]; }   # a whole JPEG ends with FF D9
+have() { local f; for ((i=$1; i<$2; i++)); do f="$OUT/$(printf 'f_%05d.jpg' $i)"; ok "$f" || { rm -f "$f"; return 1; }; done; }
+run_range() {
+  local a=$1 b=$2 c d try
+  for ((c=a; c<b; c+=CH)); do
+    d=$((c + CH)); [ $d -gt $b ] && d=$b
+    for try in 1 2 3 4; do
+      have $c $d && break
+      "$BL" -b --gpu-backend vulkan -P blender/run.py -- "$EP" --from "$c" --to "$d" --samples "$SAMPLES" \
+        >> "episodes/$EP/build/log/cloud_$a.log" 2>&1 || true
+    done
+  done
+  have $a $b
+}
 pids=()
 for ((j=0; j<JOBS; j++)); do
   a=$(( A + j * STEP )); b=$(( a + STEP )); [ $b -gt $B ] && b=$B
-  "$BL" -b --gpu-backend vulkan -P blender/run.py -- "$EP" --from "$a" --to "$b" --samples "$SAMPLES" \
-    > "episodes/$EP/build/log/cloud_$a.log" 2>&1 &
+  run_range "$a" "$b" &
   pids+=($!)
 done
 fail=0
 for p in "${pids[@]}"; do wait "$p" || fail=1; done
-n=0; for ((i=A; i<B; i++)); do [ -f "$OUT/$(printf 'f_%05d.jpg' $i)" ] && n=$((n+1)); done
+n=0; for ((i=A; i<B; i++)); do ok "$OUT/$(printf 'f_%05d.jpg' $i)" && n=$((n+1)); done
 echo "frames $A..$B: $n / $((B - A)) rendered (fail=$fail)"
 [ $n -eq $((B - A)) ] || exit 1
 
