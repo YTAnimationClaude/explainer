@@ -593,11 +593,14 @@ def build_glass():
             for zc in bays:
                 win_decal(mb, plane_side(s * (A - 0.02), s), zc, 9.9, 3.5, 7.4, cols, r)
         out['nave'] = recenter(mb.obj('wNave'), (0, 9.9, 0))
-        mb = bd.MB()
+        # the nave and aisle windows on the cut face grow from their own sills (one object each: a shared
+        # origin made the upper one slide up the pier — flicker catcher)
+        mb, mb2 = bd.MB(), bd.MB()
         for s in (1, -1):
             win_decal(mb, plane_cut(s), A + TW / 2, 10.2, 0.6, 7.0, cols, r, m=0.06, rows=0.8)
-            win_decal(mb, plane_cut(s), AX1 + (AX2 - AX1) / 2, 1.2, 0.42, 5.4, cols, r, m=0.05, rows=0.8)
-        out['cut'] = recenter(mb.obj('wCut'), (0, 1.2, 0))
+            win_decal(mb2, plane_cut(s), AX1 + (AX2 - AX1) / 2, 1.2, 0.42, 5.4, cols, r, m=0.05, rows=0.8)
+        out['cut'] = recenter(mb.obj('wCut'), (0, 10.2, 0))
+        out['cutA'] = recenter(mb2.obj('wCutA'), (0, 1.2, 0))
         for o in out.values():
             no_shadow(o)
         return out
@@ -924,9 +927,10 @@ def build(T, duration):
         # ---------- windows and light
         small = rebuild(t, lambda t_: pop(t_, t_g + 0.5, 0.4) * (1 - ramp(t_, T('glass', 'most') + 0.4, 0.3)), 99, 100) * live
         for o in (W['small'], W[('smallN', 1)], W[('smallN', -1)]):
-            scale(o, small) if small > 0.002 else scale(o, 0)
-        order = ('backL', 'nave', 'aisle', 'cut')
+            show(o, small > 0.5)          # cut, not scaled: these meshes sit about the world origin and flew off
+        order = ('backL', 'nave', 'aisle', 'cut', 'cutA')
         for i, k_ in enumerate(order):
+            i = min(i, 3)                 # cutA keeps the timing the cut-face windows always had
             ck = rebuild(t, lambda t_: ramp(t_, T('glass', 'most') - 0.15 + 0.18 * i, 0.5, ease.outBack) * (1 - ramp(t_, T('windows', 'windows') + 0.6, 0.1)), 99, 100) * live
             o = W['clear'][k_]
             scale(o, 1, ck, 1) if ck > 0.002 else scale(o, 0)
