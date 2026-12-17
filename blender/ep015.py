@@ -450,10 +450,10 @@ def build_props():
     for (cx_, cy_, a0) in ((hx - 0.25, hy + 1.0, 100), (hx + 0.95, hy + 0.65, 35), (hx + 1.05, hy - 0.35, -15)):
         for k in (0, 1):
             rad = 0.18 + 0.17 * k
-            ar = [(cx_ + rad * math.cos(math.radians(a0 + d)), cy_ + rad * math.sin(math.radians(a0 + d)) - 0.0) for d in (-35, -12, 12, 35)]
+            ar = [(cx_ - hx + rad * math.cos(math.radians(a0 + d)), cy_ - hy + rad * math.sin(math.radians(a0 + d))) for d in (-35, -12, 12, 35)]
             mb.stroke(ar, 0.07, 0.0, INK, steps=12)
     P['rattle'] = mb.obj('rattle')
-    P['rattle'].location = (0, 0, CUT + 0.6)
+    P['rattle'].location = (hx, hy, CUT + 0.6)      # origin at the head, so the marks pop around it (not slide in)
     # the tripod: three yellow legs from the bird's middle to its three holds
     zt = 1.15
     seat = (1.04, 0.62)
