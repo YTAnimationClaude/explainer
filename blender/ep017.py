@@ -653,7 +653,7 @@ def build(T, duration):
 
         # ---------- the hump: fat, burnt, floppy; plumps back up for the packed lunch
         burn = ramp(t, T('fat', 'burn') - 0.1, T('fat', 'floppy') - T('fat', 'burn') + 0.1, ease.inOut)
-        plump = pop(t, T('reframe', 'packed') - 0.05, 0.6)
+        plump = pop(t, T('reframe', 'hump') - 0.1, 0.6)   # re-inflate as the X-ray comes back, so it faces the camera
         deflate = burn * (1 - plump)
         f0 = T('fat', 'floppy') - 0.15
         flop = ramp(t, f0, 0.45, ease.outBack) * (1 - plump)
