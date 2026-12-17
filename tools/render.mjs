@@ -22,7 +22,9 @@ const [W, H] = (opt('size', '1080x1920')).split('x').map(Number);
 const server = await serve(PORT);
 const browser = await puppeteer.launch({
   executablePath: CHROME, headless: true,
-  args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-webgl', '--hide-scrollbars', '--mute-audio', '--force-color-profile=srgb', `--window-size=${W},${H}`],
+  // in a Linux cloud container Chrome runs as root, which needs --no-sandbox
+  args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-webgl', '--hide-scrollbars', '--mute-audio', '--force-color-profile=srgb', `--window-size=${W},${H}`,
+    ...(process.platform === 'linux' && process.getuid?.() === 0 ? ['--no-sandbox'] : [])],
   defaultViewport: { width: W, height: H, deviceScaleFactor: 1 },
 });
 const page = await browser.newPage();
