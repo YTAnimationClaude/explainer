@@ -21,7 +21,7 @@ export function build({ ui, T }) {
 
     // ---------- soft clay, shallow foundation
     label('l-clay', 'soft, wet clay', [6.0, -6.0, CUT], T('clay', 'soft') - 0.1, T('lean') - 0.1, 'mid', -4);
-    label('l-found', 'foundation', [-7.2, -0.4, CUT], T('clay', 'foundation') - 0.1, T('lean') - 0.1, 'mid', -4);
+    label('l-found', 'foundation', [-2.5, -0.75, CUT], T('clay', 'foundation') - 0.1, T('lean') - 0.1, 'mid', -4);
     big('n-3m', 'only 3 m deep', { x: 0.5, y: 0.1 }, T('clay', 'three') - 0.1, T('lean') - 0.1, 0.9);
 
     // ---------- three floors, then it tips
@@ -48,7 +48,7 @@ export function build({ ui, T }) {
     stamp('c-top', ICON.check, [5.0, 30.5, ZC], T('banana', 'points') - 0.1, T('t_banana') - 0.1, 1.0);
 
     // ---------- the lean grows, the tower is closed
-    big('n-year2', String(year(1372, 1990, T('worse', 'lean'), T('worse', 'nineteen'))), { x: 0.5, y: 0.1 }, T('worse', 'lean') - 0.1, T('worse', 'four') - 0.1, 1.0);
+    big('n-year2', String(year(1372, 1990, T('worse', 'lean'), T('worse', 'nineteen'))), { x: 0.5, y: 0.1 }, T('worse', 'growing') - 0.05, T('worse', 'four') - 0.1, 1.0);
     label('l-every', 'a little every year', { x: 0.5, y: 0.17 }, T('worse', 'little') - 0.1, T('worse', 'four') - 0.1, 'mid');
     big('n-4m', 'top 4 m out', { x: 0.5, y: 0.1 }, T('worse', 'four') - 0.1, T('worse', 'close') - 0.1, 1.0);
     big('n-closed', 'closed!', { x: 0.5, y: 0.1 }, T('worse', 'close') - 0.1, T('dig') - 0.1, 1.0);
@@ -59,12 +59,12 @@ export function build({ ui, T }) {
     label('l-high', 'high side', [-4.0, 3.2, CUT], T('dig', 'high') - 0.1, T('dig', 'drill') - 0.1, 'mid', -4);
     label('l-drill', 'drill', [-7.4, -2.6, CUT], T('dig', 'drill') - 0.1, T('settle') - 0.1, 'mid', -4);
     label('l-bucket', 'one bucket at a time', [-14.6, 2.6, CUT - 0.6], T('dig', 'one') - 0.1, T('settle') - 0.1, 'mid', -4);
-    label('l-down', 'high side sinks ↓', [-4.0, 3.0, CUT], T('settle', 'high') - 0.1, T('settle', 'until') - 0.1, 'mid', -4);
+    label('l-down', 'high side sinks ↓', [-5.0, 8.0, CUT], T('settle', 'high') - 0.1, T('settle', 'until') - 0.1, 'mid', -4);
 
     // ---------- payoff
-    big('n-45', '45 cm straighter', { x: 0.5, y: 0.1 }, T('payoff') - 0.1, T('payoff', 'but') - 0.1, 0.9);
+    big('n-45', '45 cm straighter', { x: 0.5, y: 0.1 }, T('payoff', 'straighter') - 0.1, T('payoff', 'but') - 0.1, 0.9);
     label('l-notall', 'but not all the way', { x: 0.5, y: 0.1 }, T('payoff', 'not') - 0.1, T('payoff', 'because') - 0.1, 'mid');
-    label('l-just', 'just a tower…', { x: 0.5, y: 0.1 }, T('payoff', 'straight') - 0.1, T('reframe') - 0.2, 'mid');
+    label('l-just', 'just a tower…', { x: 0.5, y: 0.1 }, T('payoff', 'straight', 1) - 0.1, T('reframe') - 0.2, 'mid');
     big('n-800', '800 years', { x: 0.5, y: 0.1 }, T('reframe', 'eight') - 0.1, LOOP - 0.1, 1.0);
   }
 

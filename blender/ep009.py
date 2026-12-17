@@ -390,7 +390,7 @@ def build(T, duration):
         a = STUB * ramp(t, T('lean', 'sink') - 0.1, T('lean', 'tips') - T('lean', 'sink') + 0.6, ease.inOut)
         a += (WORST - STUB) * ramp(t, T('worse', 'lean') - 0.1, T('worse', 'metres') - T('worse', 'lean') + 0.4, ease.inOut)
         a -= (WORST - NOW) * ramp(t, T('settle', 'sinks') - 0.3, T('settle', 'straighter') - T('settle', 'sinks') + 0.6, ease.inOut)
-        gag = win(t, T('payoff', 'straight') - 0.15, T('payoff', 'just') + 0.1, 0.45, 0.5)
+        gag = win(t, T('payoff', 'straight', 1) - 0.15, T('payoff', 'just') + 0.1, 0.45, 0.5)
         return a * (1 - gag)
 
     def update(t):
@@ -556,7 +556,7 @@ def build(T, duration):
             k_ = pop_win(t, T('payoff') + 0.2 * j, LOOP + 0.1, 0.3) * live
             if k_ > 0.002:
                 place(m, 7.8 + 2.0 * j, 0.0, CUT - 1.0 - 0.5 * j, -0.5, 0.85 * k_)
-                straight = win(t, T('payoff', 'straight') - 0.1, T('payoff', 'just') + 0.2, 0.2, 0.2)
+                straight = win(t, T('payoff', 'straight', 1) - 0.1, T('payoff', 'just') + 0.2, 0.2, 0.2)
                 m.pose('idle' if straight > 0.5 else 'cheer', t + j * 0.3)
             else:
                 scale(m.root, 0)
