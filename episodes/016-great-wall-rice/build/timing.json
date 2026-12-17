@@ -1,0 +1,891 @@
+{
+ "title": "The Wall Made With Rice",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 54.02,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you want to stop an army, you already have a wall.",
+   "start": 0.05,
+   "end": 3.494,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.172
+    },
+    {
+     "w": "you",
+     "start": 0.212,
+     "end": 0.252
+    },
+    {
+     "w": "want",
+     "start": 0.332,
+     "end": 0.412
+    },
+    {
+     "w": "to",
+     "start": 0.492,
+     "end": 0.572
+    },
+    {
+     "w": "stop",
+     "start": 0.652,
+     "end": 0.892
+    },
+    {
+     "w": "an",
+     "start": 0.972,
+     "end": 1.052
+    },
+    {
+     "w": "army",
+     "start": 1.132,
+     "end": 1.532
+    },
+    {
+     "w": "you",
+     "start": 2.012,
+     "end": 2.172
+    },
+    {
+     "w": "already",
+     "start": 2.412,
+     "end": 2.652
+    },
+    {
+     "w": "have",
+     "start": 2.732,
+     "end": 2.972
+    },
+    {
+     "w": "a",
+     "start": 3.012,
+     "end": 3.052
+    },
+    {
+     "w": "wall",
+     "start": 3.132,
+     "end": 3.452
+    }
+   ]
+  },
+  {
+   "id": "crack",
+   "text": "But stone walls crack, and rain washes the mortar away.",
+   "start": 3.694,
+   "end": 7.615,
+   "words": [
+    {
+     "w": "but",
+     "start": 3.694,
+     "end": 3.871
+    },
+    {
+     "w": "stone",
+     "start": 4.071,
+     "end": 4.271
+    },
+    {
+     "w": "walls",
+     "start": 4.351,
+     "end": 4.671
+    },
+    {
+     "w": "crack",
+     "start": 4.831,
+     "end": 5.231
+    },
+    {
+     "w": "and",
+     "start": 5.631,
+     "end": 5.711
+    },
+    {
+     "w": "rain",
+     "start": 5.791,
+     "end": 6.191
+    },
+    {
+     "w": "washes",
+     "start": 6.271,
+     "end": 6.671
+    },
+    {
+     "w": "the",
+     "start": 6.711,
+     "end": 6.751
+    },
+    {
+     "w": "mortar",
+     "start": 6.831,
+     "end": 7.071
+    },
+    {
+     "w": "away",
+     "start": 7.151,
+     "end": 7.551
+    }
+   ]
+  },
+  {
+   "id": "rice",
+   "text": "So you cook sticky rice into a soup and mix it into the lime. It sets harder, and it keeps out water.",
+   "start": 7.815,
+   "end": 14.28,
+   "words": [
+    {
+     "w": "so",
+     "start": 7.815,
+     "end": 7.95
+    },
+    {
+     "w": "you",
+     "start": 8.03,
+     "end": 8.11
+    },
+    {
+     "w": "cook",
+     "start": 8.23,
+     "end": 8.35
+    },
+    {
+     "w": "sticky",
+     "start": 8.43,
+     "end": 8.75
+    },
+    {
+     "w": "rice",
+     "start": 8.83,
+     "end": 9.07
+    },
+    {
+     "w": "into",
+     "start": 9.15,
+     "end": 9.31
+    },
+    {
+     "w": "a",
+     "start": 9.39,
+     "end": 9.55
+    },
+    {
+     "w": "soup",
+     "start": 9.63,
+     "end": 10.03
+    },
+    {
+     "w": "and",
+     "start": 10.11,
+     "end": 10.27
+    },
+    {
+     "w": "mix",
+     "start": 10.35,
+     "end": 10.51
+    },
+    {
+     "w": "it",
+     "start": 10.59,
+     "end": 10.67
+    },
+    {
+     "w": "into",
+     "start": 10.75,
+     "end": 10.91
+    },
+    {
+     "w": "the",
+     "start": 10.99,
+     "end": 11.07
+    },
+    {
+     "w": "lime",
+     "start": 11.15,
+     "end": 11.47
+    },
+    {
+     "w": "it",
+     "start": 11.95,
+     "end": 12.03
+    },
+    {
+     "w": "sets",
+     "start": 12.11,
+     "end": 12.35
+    },
+    {
+     "w": "harder",
+     "start": 12.47,
+     "end": 12.91
+    },
+    {
+     "w": "and",
+     "start": 12.99,
+     "end": 13.23
+    },
+    {
+     "w": "it",
+     "start": 13.31,
+     "end": 13.39
+    },
+    {
+     "w": "keeps",
+     "start": 13.47,
+     "end": 13.63
+    },
+    {
+     "w": "out",
+     "start": 13.71,
+     "end": 13.87
+    },
+    {
+     "w": "water",
+     "start": 14.03,
+     "end": 14.19
+    }
+   ]
+  },
+  {
+   "id": "t_rice",
+   "text": "That's the rice glue.",
+   "start": 14.48,
+   "end": 15.701,
+   "words": [
+    {
+     "w": "that's",
+     "start": 14.48,
+     "end": 14.798
+    },
+    {
+     "w": "the",
+     "start": 14.838,
+     "end": 14.878
+    },
+    {
+     "w": "rice",
+     "start": 15.038,
+     "end": 15.278
+    },
+    {
+     "w": "glue",
+     "start": 15.358,
+     "end": 15.598
+    }
+   ],
+   "title": "rice glue"
+  },
+  {
+   "id": "see",
+   "text": "But one soldier on a wall can't see an army coming from far away.",
+   "start": 15.901,
+   "end": 19.825,
+   "words": [
+    {
+     "w": "but",
+     "start": 15.901,
+     "end": 16.011
+    },
+    {
+     "w": "one",
+     "start": 16.171,
+     "end": 16.331
+    },
+    {
+     "w": "soldier",
+     "start": 16.411,
+     "end": 16.811
+    },
+    {
+     "w": "on",
+     "start": 16.851,
+     "end": 16.891
+    },
+    {
+     "w": "a",
+     "start": 16.971,
+     "end": 17.051
+    },
+    {
+     "w": "wall",
+     "start": 17.131,
+     "end": 17.451
+    },
+    {
+     "w": "can't",
+     "start": 17.611,
+     "end": 17.851
+    },
+    {
+     "w": "see",
+     "start": 17.931,
+     "end": 18.011
+    },
+    {
+     "w": "an",
+     "start": 18.131,
+     "end": 18.251
+    },
+    {
+     "w": "army",
+     "start": 18.37,
+     "end": 18.651
+    },
+    {
+     "w": "coming",
+     "start": 18.771,
+     "end": 18.891
+    },
+    {
+     "w": "from",
+     "start": 18.971,
+     "end": 19.051
+    },
+    {
+     "w": "far",
+     "start": 19.131,
+     "end": 19.291
+    },
+    {
+     "w": "away",
+     "start": 19.37,
+     "end": 19.771
+    }
+   ]
+  },
+  {
+   "id": "towers",
+   "text": "So you build watchtowers on every hilltop, so every tower can see the next one.",
+   "start": 20.025,
+   "end": 24.763,
+   "words": [
+    {
+     "w": "so",
+     "start": 20.025,
+     "end": 20.165
+    },
+    {
+     "w": "you",
+     "start": 20.245,
+     "end": 20.325
+    },
+    {
+     "w": "build",
+     "start": 20.445,
+     "end": 20.565
+    },
+    {
+     "w": "watchtowers",
+     "start": 20.645,
+     "end": 21.365
+    },
+    {
+     "w": "on",
+     "start": 21.485,
+     "end": 21.605
+    },
+    {
+     "w": "every",
+     "start": 21.685,
+     "end": 22.005
+    },
+    {
+     "w": "hilltop",
+     "start": 22.085,
+     "end": 22.565
+    },
+    {
+     "w": "so",
+     "start": 22.925,
+     "end": 23.045
+    },
+    {
+     "w": "every",
+     "start": 23.125,
+     "end": 23.365
+    },
+    {
+     "w": "tower",
+     "start": 23.445,
+     "end": 23.765
+    },
+    {
+     "w": "can",
+     "start": 23.845,
+     "end": 23.925
+    },
+    {
+     "w": "see",
+     "start": 24.005,
+     "end": 24.085
+    },
+    {
+     "w": "the",
+     "start": 24.165,
+     "end": 24.205
+    },
+    {
+     "w": "next",
+     "start": 24.245,
+     "end": 24.485
+    },
+    {
+     "w": "one",
+     "start": 24.565,
+     "end": 24.725
+    }
+   ]
+  },
+  {
+   "id": "t_towers",
+   "text": "That's the lookout.",
+   "start": 24.963,
+   "end": 25.982,
+   "words": [
+    {
+     "w": "that's",
+     "start": 24.963,
+     "end": 25.285
+    },
+    {
+     "w": "the",
+     "start": 25.325,
+     "end": 25.365
+    },
+    {
+     "w": "lookout",
+     "start": 25.445,
+     "end": 25.925
+    }
+   ],
+   "title": "lookout"
+  },
+  {
+   "id": "far",
+   "text": "But the towers are kilometres apart, and there are no phones.",
+   "start": 26.182,
+   "end": 29.939,
+   "words": [
+    {
+     "w": "but",
+     "start": 26.182,
+     "end": 26.247
+    },
+    {
+     "w": "the",
+     "start": 26.287,
+     "end": 26.327
+    },
+    {
+     "w": "towers",
+     "start": 26.407,
+     "end": 26.807
+    },
+    {
+     "w": "are",
+     "start": 26.887,
+     "end": 26.967
+    },
+    {
+     "w": "kilometres",
+     "start": 27.127,
+     "end": 27.687
+    },
+    {
+     "w": "apart",
+     "start": 27.807,
+     "end": 28.247
+    },
+    {
+     "w": "and",
+     "start": 28.607,
+     "end": 28.727
+    },
+    {
+     "w": "there",
+     "start": 28.807,
+     "end": 28.887
+    },
+    {
+     "w": "are",
+     "start": 28.967,
+     "end": 29.047
+    },
+    {
+     "w": "no",
+     "start": 29.167,
+     "end": 29.287
+    },
+    {
+     "w": "phones",
+     "start": 29.567,
+     "end": 29.847
+    }
+   ]
+  },
+  {
+   "id": "smoke",
+   "text": "So when the enemy comes, you light a fire. Smoke by day, flames by night, and the message jumps from tower to tower, faster than a horse.",
+   "start": 30.139,
+   "end": 39.245,
+   "words": [
+    {
+     "w": "so",
+     "start": 30.139,
+     "end": 30.282
+    },
+    {
+     "w": "when",
+     "start": 30.362,
+     "end": 30.442
+    },
+    {
+     "w": "the",
+     "start": 30.482,
+     "end": 30.522
+    },
+    {
+     "w": "enemy",
+     "start": 30.602,
+     "end": 30.922
+    },
+    {
+     "w": "comes",
+     "start": 31.002,
+     "end": 31.402
+    },
+    {
+     "w": "you",
+     "start": 31.722,
+     "end": 31.802
+    },
+    {
+     "w": "light",
+     "start": 31.882,
+     "end": 32.042
+    },
+    {
+     "w": "a",
+     "start": 32.082,
+     "end": 32.122
+    },
+    {
+     "w": "fire",
+     "start": 32.362,
+     "end": 32.762
+    },
+    {
+     "w": "smoke",
+     "start": 33.242,
+     "end": 33.562
+    },
+    {
+     "w": "by",
+     "start": 33.642,
+     "end": 33.722
+    },
+    {
+     "w": "day",
+     "start": 33.882,
+     "end": 34.122
+    },
+    {
+     "w": "flames",
+     "start": 34.442,
+     "end": 34.922
+    },
+    {
+     "w": "by",
+     "start": 35.002,
+     "end": 35.082
+    },
+    {
+     "w": "night",
+     "start": 35.242,
+     "end": 35.482
+    },
+    {
+     "w": "and",
+     "start": 35.762,
+     "end": 35.802
+    },
+    {
+     "w": "the",
+     "start": 35.882,
+     "end": 35.962
+    },
+    {
+     "w": "message",
+     "start": 36.042,
+     "end": 36.362
+    },
+    {
+     "w": "jumps",
+     "start": 36.522,
+     "end": 36.762
+    },
+    {
+     "w": "from",
+     "start": 36.842,
+     "end": 36.922
+    },
+    {
+     "w": "tower",
+     "start": 37.002,
+     "end": 37.322
+    },
+    {
+     "w": "to",
+     "start": 37.402,
+     "end": 37.482
+    },
+    {
+     "w": "tower",
+     "start": 37.562,
+     "end": 37.882
+    },
+    {
+     "w": "faster",
+     "start": 38.082,
+     "end": 38.442
+    },
+    {
+     "w": "than",
+     "start": 38.522,
+     "end": 38.602
+    },
+    {
+     "w": "a",
+     "start": 38.642,
+     "end": 38.682
+    },
+    {
+     "w": "horse",
+     "start": 38.922,
+     "end": 39.162
+    }
+   ]
+  },
+  {
+   "id": "t_smoke",
+   "text": "That's the smoke signal.",
+   "start": 39.446,
+   "end": 40.657,
+   "words": [
+    {
+     "w": "that's",
+     "start": 39.446,
+     "end": 39.739
+    },
+    {
+     "w": "the",
+     "start": 39.779,
+     "end": 39.819
+    },
+    {
+     "w": "smoke",
+     "start": 39.899,
+     "end": 40.139
+    },
+    {
+     "w": "signal",
+     "start": 40.219,
+     "end": 40.539
+    }
+   ],
+   "title": "smoke signal"
+  },
+  {
+   "id": "payoff",
+   "text": "With all its branches, the Great Wall runs about twenty-one thousand kilometres. That's halfway around the world.",
+   "start": 40.857,
+   "end": 47.819,
+   "words": [
+    {
+     "w": "with",
+     "start": 40.857,
+     "end": 40.993
+    },
+    {
+     "w": "all",
+     "start": 41.023,
+     "end": 41.21
+    },
+    {
+     "w": "its",
+     "start": 41.263,
+     "end": 41.463
+    },
+    {
+     "w": "branches",
+     "start": 41.503,
+     "end": 42.143
+    },
+    {
+     "w": "the",
+     "start": 42.343,
+     "end": 42.383
+    },
+    {
+     "w": "great",
+     "start": 42.463,
+     "end": 42.703
+    },
+    {
+     "w": "wall",
+     "start": 42.783,
+     "end": 43.023
+    },
+    {
+     "w": "runs",
+     "start": 43.103,
+     "end": 43.263
+    },
+    {
+     "w": "about",
+     "start": 43.423,
+     "end": 43.583
+    },
+    {
+     "w": "twenty-one",
+     "start": 43.783,
+     "end": 44.143
+    },
+    {
+     "w": "thousand",
+     "start": 44.463,
+     "end": 44.863
+    },
+    {
+     "w": "kilometres",
+     "start": 44.943,
+     "end": 45.583
+    },
+    {
+     "w": "that's",
+     "start": 46.023,
+     "end": 46.223
+    },
+    {
+     "w": "halfway",
+     "start": 46.383,
+     "end": 46.703
+    },
+    {
+     "w": "around",
+     "start": 46.863,
+     "end": 47.023
+    },
+    {
+     "w": "the",
+     "start": 47.063,
+     "end": 47.103
+    },
+    {
+     "w": "world",
+     "start": 47.263,
+     "end": 47.743
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That wall isn't just a wall. It's a telephone line made of smoke.",
+   "start": 48.019,
+   "end": 52.544,
+   "words": [
+    {
+     "w": "that",
+     "start": 48.019,
+     "end": 48.231
+    },
+    {
+     "w": "wall",
+     "start": 48.391,
+     "end": 48.791
+    },
+    {
+     "w": "isn't",
+     "start": 48.871,
+     "end": 49.111
+    },
+    {
+     "w": "just",
+     "start": 49.191,
+     "end": 49.351
+    },
+    {
+     "w": "a",
+     "start": 49.391,
+     "end": 49.431
+    },
+    {
+     "w": "wall",
+     "start": 49.591,
+     "end": 49.991
+    },
+    {
+     "w": "it's",
+     "start": 50.391,
+     "end": 50.511
+    },
+    {
+     "w": "a",
+     "start": 50.551,
+     "end": 50.631
+    },
+    {
+     "w": "telephone",
+     "start": 50.711,
+     "end": 51.191
+    },
+    {
+     "w": "line",
+     "start": 51.271,
+     "end": 51.511
+    },
+    {
+     "w": "made",
+     "start": 51.591,
+     "end": 51.671
+    },
+    {
+     "w": "of",
+     "start": 51.751,
+     "end": 51.831
+    },
+    {
+     "w": "smoke",
+     "start": 51.991,
+     "end": 52.471
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 52.744,
+   "end": 53.82,
+   "words": [
+    {
+     "w": "and",
+     "start": 52.744,
+     "end": 52.922
+    },
+    {
+     "w": "that's",
+     "start": 53.042,
+     "end": 53.242
+    },
+    {
+     "w": "how",
+     "start": 53.442,
+     "end": 53.642
+    }
+   ]
+  }
+ ]
+}

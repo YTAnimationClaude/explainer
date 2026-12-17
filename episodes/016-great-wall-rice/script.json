@@ -1,0 +1,72 @@
+{
+  "title": "The Wall Made With Rice",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want to stop an army, you already have a wall."
+    },
+    {
+      "id": "crack",
+      "text": "But stone walls crack, and rain washes the mortar away."
+    },
+    {
+      "id": "rice",
+      "text": "So you cook sticky rice into a soup and mix it into the lime. It sets harder, and it keeps out water."
+    },
+    {
+      "id": "t_rice",
+      "text": "That's the rice glue.",
+      "title": "rice glue"
+    },
+    {
+      "id": "see",
+      "text": "But one soldier on a wall can't see an army coming from far away."
+    },
+    {
+      "id": "towers",
+      "text": "So you build watchtowers on every hilltop, so every tower can see the next one."
+    },
+    {
+      "id": "t_towers",
+      "text": "That's the lookout.",
+      "title": "lookout"
+    },
+    {
+      "id": "far",
+      "text": "But the towers are kilometres apart, and there are no phones."
+    },
+    {
+      "id": "smoke",
+      "text": "So when the enemy comes, you light a fire. Smoke by day, flames by night, and the message jumps from tower to tower, faster than a horse."
+    },
+    {
+      "id": "t_smoke",
+      "text": "That's the smoke signal.",
+      "title": "smoke signal"
+    },
+    {
+      "id": "payoff",
+      "text": "With all its branches, the Great Wall runs about twenty-one thousand kilometres. That's halfway around the world."
+    },
+    {
+      "id": "reframe",
+      "text": "That wall isn't just a wall. It's a telephone line made of smoke."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

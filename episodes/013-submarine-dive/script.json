@@ -1,0 +1,72 @@
+{
+  "title": "How a Submarine Sinks and Rises",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want to go under the sea, you already have a boat."
+    },
+    {
+      "id": "floats",
+      "text": "But a boat floats. That's its whole job."
+    },
+    {
+      "id": "tanks",
+      "text": "So you give it big empty tanks along its sides, open the valves, and let seawater rush in until it's heavy enough to sink."
+    },
+    {
+      "id": "t_tanks",
+      "text": "That's the ballast tank.",
+      "title": "ballast tank"
+    },
+    {
+      "id": "up",
+      "text": "But now you need to come back up."
+    },
+    {
+      "id": "air",
+      "text": "So you blast compressed air into the tanks, push the water out, and the submarine rises like a bubble."
+    },
+    {
+      "id": "t_air",
+      "text": "That's the air push.",
+      "title": "air push"
+    },
+    {
+      "id": "squeeze",
+      "text": "But deep water squeezes everything. Every ten metres down, the weight of a whole extra sky presses on you."
+    },
+    {
+      "id": "round",
+      "text": "So you make the hull round, like a tube, because a circle spreads the push evenly all the way around."
+    },
+    {
+      "id": "t_round",
+      "text": "That's the pressure hull.",
+      "title": "pressure hull"
+    },
+    {
+      "id": "payoff",
+      "text": "Some submarines stay underwater for months, and make their own oxygen out of seawater."
+    },
+    {
+      "id": "reframe",
+      "text": "That submarine isn't a boat. It's a fish with lungs of air."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

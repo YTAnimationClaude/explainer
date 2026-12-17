@@ -1,0 +1,876 @@
+{
+ "title": "How a Submarine Sinks and Rises",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 53.208,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you want to go under the sea, you already have a boat.",
+   "start": 0.05,
+   "end": 3.472,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.173
+    },
+    {
+     "w": "you",
+     "start": 0.214,
+     "end": 0.254
+    },
+    {
+     "w": "want",
+     "start": 0.334,
+     "end": 0.414
+    },
+    {
+     "w": "to",
+     "start": 0.493,
+     "end": 0.574
+    },
+    {
+     "w": "go",
+     "start": 0.654,
+     "end": 0.734
+    },
+    {
+     "w": "under",
+     "start": 0.894,
+     "end": 1.134
+    },
+    {
+     "w": "the",
+     "start": 1.214,
+     "end": 1.294
+    },
+    {
+     "w": "sea",
+     "start": 1.374,
+     "end": 1.774
+    },
+    {
+     "w": "you",
+     "start": 2.173,
+     "end": 2.253
+    },
+    {
+     "w": "already",
+     "start": 2.453,
+     "end": 2.653
+    },
+    {
+     "w": "have",
+     "start": 2.733,
+     "end": 2.893
+    },
+    {
+     "w": "a",
+     "start": 2.973,
+     "end": 3.013
+    },
+    {
+     "w": "boat",
+     "start": 3.053,
+     "end": 3.373
+    }
+   ]
+  },
+  {
+   "id": "floats",
+   "text": "But a boat floats. That's its whole job.",
+   "start": 3.672,
+   "end": 6.66,
+   "words": [
+    {
+     "w": "but",
+     "start": 3.672,
+     "end": 3.786
+    },
+    {
+     "w": "a",
+     "start": 3.826,
+     "end": 3.866
+    },
+    {
+     "w": "boat",
+     "start": 4.026,
+     "end": 4.346
+    },
+    {
+     "w": "floats",
+     "start": 4.506,
+     "end": 5.066
+    },
+    {
+     "w": "that's",
+     "start": 5.386,
+     "end": 5.626
+    },
+    {
+     "w": "its",
+     "start": 5.706,
+     "end": 5.786
+    },
+    {
+     "w": "whole",
+     "start": 5.866,
+     "end": 6.026
+    },
+    {
+     "w": "job",
+     "start": 6.186,
+     "end": 6.586
+    }
+   ]
+  },
+  {
+   "id": "tanks",
+   "text": "So you give it big empty tanks along its sides, open the valves, and let seawater rush in until it's heavy enough to sink.",
+   "start": 6.86,
+   "end": 14.447,
+   "words": [
+    {
+     "w": "so",
+     "start": 6.86,
+     "end": 7.088
+    },
+    {
+     "w": "you",
+     "start": 7.328,
+     "end": 7.408
+    },
+    {
+     "w": "give",
+     "start": 7.488,
+     "end": 7.568
+    },
+    {
+     "w": "it",
+     "start": 7.688,
+     "end": 7.808
+    },
+    {
+     "w": "big",
+     "start": 7.888,
+     "end": 8.128
+    },
+    {
+     "w": "empty",
+     "start": 8.208,
+     "end": 8.528
+    },
+    {
+     "w": "tanks",
+     "start": 8.608,
+     "end": 8.928
+    },
+    {
+     "w": "along",
+     "start": 9.048,
+     "end": 9.168
+    },
+    {
+     "w": "its",
+     "start": 9.248,
+     "end": 9.408
+    },
+    {
+     "w": "sides",
+     "start": 9.448,
+     "end": 9.888
+    },
+    {
+     "w": "open",
+     "start": 10.248,
+     "end": 10.368
+    },
+    {
+     "w": "the",
+     "start": 10.408,
+     "end": 10.448
+    },
+    {
+     "w": "valves",
+     "start": 10.528,
+     "end": 10.928
+    },
+    {
+     "w": "and",
+     "start": 11.128,
+     "end": 11.168
+    },
+    {
+     "w": "let",
+     "start": 11.248,
+     "end": 11.408
+    },
+    {
+     "w": "seawater",
+     "start": 11.488,
+     "end": 12.128
+    },
+    {
+     "w": "rush",
+     "start": 12.208,
+     "end": 12.448
+    },
+    {
+     "w": "in",
+     "start": 12.528,
+     "end": 12.768
+    },
+    {
+     "w": "until",
+     "start": 12.888,
+     "end": 13.008
+    },
+    {
+     "w": "it's",
+     "start": 13.048,
+     "end": 13.248
+    },
+    {
+     "w": "heavy",
+     "start": 13.368,
+     "end": 13.488
+    },
+    {
+     "w": "enough",
+     "start": 13.568,
+     "end": 13.808
+    },
+    {
+     "w": "to",
+     "start": 13.888,
+     "end": 13.968
+    },
+    {
+     "w": "sink",
+     "start": 14.048,
+     "end": 14.368
+    }
+   ]
+  },
+  {
+   "id": "t_tanks",
+   "text": "That's the ballast tank.",
+   "start": 14.646,
+   "end": 16.069,
+   "words": [
+    {
+     "w": "that's",
+     "start": 14.646,
+     "end": 14.922
+    },
+    {
+     "w": "the",
+     "start": 15.002,
+     "end": 15.082
+    },
+    {
+     "w": "ballast",
+     "start": 15.162,
+     "end": 15.562
+    },
+    {
+     "w": "tank",
+     "start": 15.642,
+     "end": 15.962
+    }
+   ],
+   "title": "ballast tank"
+  },
+  {
+   "id": "up",
+   "text": "But now you need to come back up.",
+   "start": 16.269,
+   "end": 18.378,
+   "words": [
+    {
+     "w": "but",
+     "start": 16.269,
+     "end": 16.352
+    },
+    {
+     "w": "now",
+     "start": 16.432,
+     "end": 16.752
+    },
+    {
+     "w": "you",
+     "start": 16.992,
+     "end": 17.072
+    },
+    {
+     "w": "need",
+     "start": 17.152,
+     "end": 17.312
+    },
+    {
+     "w": "to",
+     "start": 17.352,
+     "end": 17.392
+    },
+    {
+     "w": "come",
+     "start": 17.472,
+     "end": 17.632
+    },
+    {
+     "w": "back",
+     "start": 17.712,
+     "end": 17.952
+    },
+    {
+     "w": "up",
+     "start": 18.032,
+     "end": 18.272
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "text": "So you blast compressed air into the tanks, push the water out, and the submarine rises like a bubble.",
+   "start": 18.578,
+   "end": 24.8,
+   "words": [
+    {
+     "w": "so",
+     "start": 18.578,
+     "end": 18.721
+    },
+    {
+     "w": "you",
+     "start": 18.801,
+     "end": 18.881
+    },
+    {
+     "w": "blast",
+     "start": 19.081,
+     "end": 19.281
+    },
+    {
+     "w": "compressed",
+     "start": 19.561,
+     "end": 19.841
+    },
+    {
+     "w": "air",
+     "start": 19.921,
+     "end": 20.161
+    },
+    {
+     "w": "into",
+     "start": 20.281,
+     "end": 20.401
+    },
+    {
+     "w": "the",
+     "start": 20.481,
+     "end": 20.561
+    },
+    {
+     "w": "tanks",
+     "start": 20.641,
+     "end": 21.041
+    },
+    {
+     "w": "push",
+     "start": 21.401,
+     "end": 21.521
+    },
+    {
+     "w": "the",
+     "start": 21.601,
+     "end": 21.681
+    },
+    {
+     "w": "water",
+     "start": 21.801,
+     "end": 21.921
+    },
+    {
+     "w": "out",
+     "start": 22.081,
+     "end": 22.321
+    },
+    {
+     "w": "and",
+     "start": 22.601,
+     "end": 22.641
+    },
+    {
+     "w": "the",
+     "start": 22.721,
+     "end": 22.801
+    },
+    {
+     "w": "submarine",
+     "start": 22.881,
+     "end": 23.361
+    },
+    {
+     "w": "rises",
+     "start": 23.521,
+     "end": 24.001
+    },
+    {
+     "w": "like",
+     "start": 24.081,
+     "end": 24.161
+    },
+    {
+     "w": "a",
+     "start": 24.201,
+     "end": 24.241
+    },
+    {
+     "w": "bubble",
+     "start": 24.401,
+     "end": 24.721
+    }
+   ]
+  },
+  {
+   "id": "t_air",
+   "text": "That's the air push.",
+   "start": 25.0,
+   "end": 26.399,
+   "words": [
+    {
+     "w": "that's",
+     "start": 25.0,
+     "end": 25.314
+    },
+    {
+     "w": "the",
+     "start": 25.354,
+     "end": 25.394
+    },
+    {
+     "w": "air",
+     "start": 25.554,
+     "end": 25.794
+    },
+    {
+     "w": "push",
+     "start": 25.874,
+     "end": 26.274
+    }
+   ],
+   "title": "air push"
+  },
+  {
+   "id": "squeeze",
+   "text": "But deep water squeezes everything. Every ten metres down, the weight of a whole extra sky presses on you.",
+   "start": 26.599,
+   "end": 34.246,
+   "words": [
+    {
+     "w": "but",
+     "start": 26.599,
+     "end": 26.769
+    },
+    {
+     "w": "deep",
+     "start": 26.849,
+     "end": 27.089
+    },
+    {
+     "w": "water",
+     "start": 27.169,
+     "end": 27.409
+    },
+    {
+     "w": "squeezes",
+     "start": 27.569,
+     "end": 28.209
+    },
+    {
+     "w": "everything",
+     "start": 28.289,
+     "end": 28.929
+    },
+    {
+     "w": "every",
+     "start": 29.489,
+     "end": 29.809
+    },
+    {
+     "w": "ten",
+     "start": 29.929,
+     "end": 30.049
+    },
+    {
+     "w": "metres",
+     "start": 30.129,
+     "end": 30.449
+    },
+    {
+     "w": "down",
+     "start": 30.609,
+     "end": 30.769
+    },
+    {
+     "w": "the",
+     "start": 31.049,
+     "end": 31.089
+    },
+    {
+     "w": "weight",
+     "start": 31.249,
+     "end": 31.489
+    },
+    {
+     "w": "of",
+     "start": 31.529,
+     "end": 31.569
+    },
+    {
+     "w": "a",
+     "start": 31.649,
+     "end": 31.809
+    },
+    {
+     "w": "whole",
+     "start": 31.889,
+     "end": 32.209
+    },
+    {
+     "w": "extra",
+     "start": 32.409,
+     "end": 32.609
+    },
+    {
+     "w": "sky",
+     "start": 32.769,
+     "end": 33.329
+    },
+    {
+     "w": "presses",
+     "start": 33.409,
+     "end": 33.809
+    },
+    {
+     "w": "on",
+     "start": 33.889,
+     "end": 34.049
+    },
+    {
+     "w": "you",
+     "start": 34.129,
+     "end": 34.209
+    }
+   ]
+  },
+  {
+   "id": "round",
+   "text": "So you make the hull round, like a tube, because a circle spreads the push evenly all the way around.",
+   "start": 34.446,
+   "end": 40.83,
+   "words": [
+    {
+     "w": "so",
+     "start": 34.446,
+     "end": 34.594
+    },
+    {
+     "w": "you",
+     "start": 34.674,
+     "end": 34.754
+    },
+    {
+     "w": "make",
+     "start": 34.874,
+     "end": 34.994
+    },
+    {
+     "w": "the",
+     "start": 35.034,
+     "end": 35.074
+    },
+    {
+     "w": "hull",
+     "start": 35.154,
+     "end": 35.474
+    },
+    {
+     "w": "round",
+     "start": 35.554,
+     "end": 36.034
+    },
+    {
+     "w": "like",
+     "start": 36.274,
+     "end": 36.354
+    },
+    {
+     "w": "a",
+     "start": 36.394,
+     "end": 36.434
+    },
+    {
+     "w": "tube",
+     "start": 36.514,
+     "end": 36.914
+    },
+    {
+     "w": "because",
+     "start": 37.234,
+     "end": 37.394
+    },
+    {
+     "w": "a",
+     "start": 37.474,
+     "end": 37.554
+    },
+    {
+     "w": "circle",
+     "start": 37.634,
+     "end": 37.954
+    },
+    {
+     "w": "spreads",
+     "start": 38.114,
+     "end": 38.514
+    },
+    {
+     "w": "the",
+     "start": 38.594,
+     "end": 38.674
+    },
+    {
+     "w": "push",
+     "start": 38.874,
+     "end": 39.074
+    },
+    {
+     "w": "evenly",
+     "start": 39.234,
+     "end": 39.714
+    },
+    {
+     "w": "all",
+     "start": 39.834,
+     "end": 39.954
+    },
+    {
+     "w": "the",
+     "start": 40.034,
+     "end": 40.074
+    },
+    {
+     "w": "way",
+     "start": 40.114,
+     "end": 40.194
+    },
+    {
+     "w": "around",
+     "start": 40.274,
+     "end": 40.754
+    }
+   ]
+  },
+  {
+   "id": "t_round",
+   "text": "That's the pressure hull.",
+   "start": 41.03,
+   "end": 42.29,
+   "words": [
+    {
+     "w": "that's",
+     "start": 41.03,
+     "end": 41.351
+    },
+    {
+     "w": "the",
+     "start": 41.431,
+     "end": 41.511
+    },
+    {
+     "w": "pressure",
+     "start": 41.591,
+     "end": 41.911
+    },
+    {
+     "w": "hull",
+     "start": 41.991,
+     "end": 42.231
+    }
+   ],
+   "title": "pressure hull"
+  },
+  {
+   "id": "payoff",
+   "text": "Some submarines stay underwater for months, and make their own oxygen out of seawater.",
+   "start": 42.49,
+   "end": 47.546,
+   "words": [
+    {
+     "w": "some",
+     "start": 42.49,
+     "end": 42.784
+    },
+    {
+     "w": "submarines",
+     "start": 42.904,
+     "end": 43.344
+    },
+    {
+     "w": "stay",
+     "start": 43.464,
+     "end": 43.584
+    },
+    {
+     "w": "underwater",
+     "start": 43.744,
+     "end": 44.144
+    },
+    {
+     "w": "for",
+     "start": 44.224,
+     "end": 44.464
+    },
+    {
+     "w": "months",
+     "start": 44.544,
+     "end": 45.184
+    },
+    {
+     "w": "and",
+     "start": 45.237,
+     "end": 45.277
+    },
+    {
+     "w": "make",
+     "start": 45.344,
+     "end": 45.504
+    },
+    {
+     "w": "their",
+     "start": 45.624,
+     "end": 45.744
+    },
+    {
+     "w": "own",
+     "start": 45.864,
+     "end": 45.984
+    },
+    {
+     "w": "oxygen",
+     "start": 46.064,
+     "end": 46.544
+    },
+    {
+     "w": "out",
+     "start": 46.624,
+     "end": 46.704
+    },
+    {
+     "w": "of",
+     "start": 46.784,
+     "end": 46.864
+    },
+    {
+     "w": "seawater",
+     "start": 46.944,
+     "end": 47.424
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That submarine isn't a boat. It's a fish with lungs of air.",
+   "start": 47.746,
+   "end": 51.797,
+   "words": [
+    {
+     "w": "that",
+     "start": 47.746,
+     "end": 47.956
+    },
+    {
+     "w": "submarine",
+     "start": 48.036,
+     "end": 48.596
+    },
+    {
+     "w": "isn't",
+     "start": 48.676,
+     "end": 48.836
+    },
+    {
+     "w": "a",
+     "start": 48.916,
+     "end": 48.996
+    },
+    {
+     "w": "boat",
+     "start": 49.196,
+     "end": 49.396
+    },
+    {
+     "w": "it's",
+     "start": 49.756,
+     "end": 49.876
+    },
+    {
+     "w": "a",
+     "start": 49.956,
+     "end": 50.036
+    },
+    {
+     "w": "fish",
+     "start": 50.116,
+     "end": 50.436
+    },
+    {
+     "w": "with",
+     "start": 50.516,
+     "end": 50.676
+    },
+    {
+     "w": "lungs",
+     "start": 50.756,
+     "end": 51.076
+    },
+    {
+     "w": "of",
+     "start": 51.156,
+     "end": 51.236
+    },
+    {
+     "w": "air",
+     "start": 51.316,
+     "end": 51.716
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 51.997,
+   "end": 53.008,
+   "words": [
+    {
+     "w": "and",
+     "start": 51.997,
+     "end": 52.145
+    },
+    {
+     "w": "that's",
+     "start": 52.265,
+     "end": 52.425
+    },
+    {
+     "w": "how",
+     "start": 52.465,
+     "end": 52.865
+    }
+   ]
+  }
+ ]
+}

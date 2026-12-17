@@ -1,0 +1,946 @@
+{
+ "title": "The Woodpecker's Crash Helmet",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 55.986,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you're a bird and you want the bugs inside a tree, you already have a hammer. Your face.",
+   "start": 0.05,
+   "end": 6.02,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.175
+    },
+    {
+     "w": "you're",
+     "start": 0.215,
+     "end": 0.335
+    },
+    {
+     "w": "a",
+     "start": 0.375,
+     "end": 0.415
+    },
+    {
+     "w": "bird",
+     "start": 0.575,
+     "end": 0.975
+    },
+    {
+     "w": "and",
+     "start": 1.135,
+     "end": 1.215
+    },
+    {
+     "w": "you",
+     "start": 1.255,
+     "end": 1.295
+    },
+    {
+     "w": "want",
+     "start": 1.375,
+     "end": 1.455
+    },
+    {
+     "w": "the",
+     "start": 1.535,
+     "end": 1.615
+    },
+    {
+     "w": "bugs",
+     "start": 1.695,
+     "end": 1.935
+    },
+    {
+     "w": "inside",
+     "start": 2.095,
+     "end": 2.255
+    },
+    {
+     "w": "a",
+     "start": 2.295,
+     "end": 2.335
+    },
+    {
+     "w": "tree",
+     "start": 2.415,
+     "end": 2.815
+    },
+    {
+     "w": "you",
+     "start": 3.215,
+     "end": 3.295
+    },
+    {
+     "w": "already",
+     "start": 3.375,
+     "end": 3.775
+    },
+    {
+     "w": "have",
+     "start": 3.855,
+     "end": 3.935
+    },
+    {
+     "w": "a",
+     "start": 4.015,
+     "end": 4.055
+    },
+    {
+     "w": "hammer",
+     "start": 4.095,
+     "end": 4.415
+    },
+    {
+     "w": "your",
+     "start": 5.135,
+     "end": 5.295
+    },
+    {
+     "w": "face",
+     "start": 5.455,
+     "end": 5.935
+    }
+   ]
+  },
+  {
+   "id": "shake",
+   "text": "But hitting wood thousands of times a day would rattle your brain.",
+   "start": 6.22,
+   "end": 10.263,
+   "words": [
+    {
+     "w": "but",
+     "start": 6.22,
+     "end": 6.341
+    },
+    {
+     "w": "hitting",
+     "start": 6.421,
+     "end": 6.661
+    },
+    {
+     "w": "wood",
+     "start": 6.741,
+     "end": 7.061
+    },
+    {
+     "w": "thousands",
+     "start": 7.141,
+     "end": 7.621
+    },
+    {
+     "w": "of",
+     "start": 7.701,
+     "end": 7.781
+    },
+    {
+     "w": "times",
+     "start": 7.941,
+     "end": 8.101
+    },
+    {
+     "w": "a",
+     "start": 8.181,
+     "end": 8.261
+    },
+    {
+     "w": "day",
+     "start": 8.421,
+     "end": 8.581
+    },
+    {
+     "w": "would",
+     "start": 8.661,
+     "end": 8.981
+    },
+    {
+     "w": "rattle",
+     "start": 9.021,
+     "end": 9.381
+    },
+    {
+     "w": "your",
+     "start": 9.501,
+     "end": 9.621
+    },
+    {
+     "w": "brain",
+     "start": 9.901,
+     "end": 10.181
+    }
+   ]
+  },
+  {
+   "id": "skull",
+   "text": "So your skull is full of spongy bone, and your brain is small and packed tight, so it doesn't slosh around.",
+   "start": 10.463,
+   "end": 17.198,
+   "words": [
+    {
+     "w": "so",
+     "start": 10.463,
+     "end": 10.611
+    },
+    {
+     "w": "your",
+     "start": 10.691,
+     "end": 10.771
+    },
+    {
+     "w": "skull",
+     "start": 10.851,
+     "end": 11.251
+    },
+    {
+     "w": "is",
+     "start": 11.331,
+     "end": 11.491
+    },
+    {
+     "w": "full",
+     "start": 11.651,
+     "end": 11.811
+    },
+    {
+     "w": "of",
+     "start": 11.851,
+     "end": 11.891
+    },
+    {
+     "w": "spongy",
+     "start": 12.051,
+     "end": 12.531
+    },
+    {
+     "w": "bone",
+     "start": 12.611,
+     "end": 13.011
+    },
+    {
+     "w": "and",
+     "start": 13.291,
+     "end": 13.331
+    },
+    {
+     "w": "your",
+     "start": 13.411,
+     "end": 13.491
+    },
+    {
+     "w": "brain",
+     "start": 13.571,
+     "end": 13.891
+    },
+    {
+     "w": "is",
+     "start": 13.971,
+     "end": 14.051
+    },
+    {
+     "w": "small",
+     "start": 14.131,
+     "end": 14.611
+    },
+    {
+     "w": "and",
+     "start": 14.691,
+     "end": 14.771
+    },
+    {
+     "w": "packed",
+     "start": 14.851,
+     "end": 15.171
+    },
+    {
+     "w": "tight",
+     "start": 15.331,
+     "end": 15.491
+    },
+    {
+     "w": "so",
+     "start": 15.811,
+     "end": 15.891
+    },
+    {
+     "w": "it",
+     "start": 15.931,
+     "end": 15.971
+    },
+    {
+     "w": "doesn't",
+     "start": 16.051,
+     "end": 16.291
+    },
+    {
+     "w": "slosh",
+     "start": 16.331,
+     "end": 16.611
+    },
+    {
+     "w": "around",
+     "start": 16.691,
+     "end": 17.091
+    }
+   ]
+  },
+  {
+   "id": "t_skull",
+   "text": "That's the crash helmet.",
+   "start": 17.398,
+   "end": 18.7,
+   "words": [
+    {
+     "w": "that's",
+     "start": 17.398,
+     "end": 17.722
+    },
+    {
+     "w": "the",
+     "start": 17.762,
+     "end": 17.802
+    },
+    {
+     "w": "crash",
+     "start": 17.882,
+     "end": 18.122
+    },
+    {
+     "w": "helmet",
+     "start": 18.202,
+     "end": 18.602
+    }
+   ],
+   "title": "crash helmet"
+  },
+  {
+   "id": "deep",
+   "text": "But the bugs hide deep inside their tunnels.",
+   "start": 18.9,
+   "end": 21.593,
+   "words": [
+    {
+     "w": "but",
+     "start": 18.9,
+     "end": 18.997
+    },
+    {
+     "w": "the",
+     "start": 19.037,
+     "end": 19.077
+    },
+    {
+     "w": "bugs",
+     "start": 19.237,
+     "end": 19.557
+    },
+    {
+     "w": "hide",
+     "start": 19.637,
+     "end": 19.877
+    },
+    {
+     "w": "deep",
+     "start": 20.037,
+     "end": 20.357
+    },
+    {
+     "w": "inside",
+     "start": 20.557,
+     "end": 20.757
+    },
+    {
+     "w": "their",
+     "start": 20.837,
+     "end": 20.917
+    },
+    {
+     "w": "tunnels",
+     "start": 20.997,
+     "end": 21.477
+    }
+   ]
+  },
+  {
+   "id": "tongue",
+   "text": "So your tongue is so long it wraps all the way around the back of your skull, and its tip has tiny barbs, like a harpoon.",
+   "start": 21.793,
+   "end": 29.666,
+   "words": [
+    {
+     "w": "so",
+     "start": 21.793,
+     "end": 21.935
+    },
+    {
+     "w": "your",
+     "start": 22.055,
+     "end": 22.175
+    },
+    {
+     "w": "tongue",
+     "start": 22.215,
+     "end": 22.415
+    },
+    {
+     "w": "is",
+     "start": 22.495,
+     "end": 22.735
+    },
+    {
+     "w": "so",
+     "start": 22.815,
+     "end": 23.055
+    },
+    {
+     "w": "long",
+     "start": 23.215,
+     "end": 23.535
+    },
+    {
+     "w": "it",
+     "start": 23.695,
+     "end": 23.775
+    },
+    {
+     "w": "wraps",
+     "start": 23.815,
+     "end": 24.175
+    },
+    {
+     "w": "all",
+     "start": 24.255,
+     "end": 24.415
+    },
+    {
+     "w": "the",
+     "start": 24.495,
+     "end": 24.535
+    },
+    {
+     "w": "way",
+     "start": 24.575,
+     "end": 24.655
+    },
+    {
+     "w": "around",
+     "start": 24.735,
+     "end": 24.975
+    },
+    {
+     "w": "the",
+     "start": 25.055,
+     "end": 25.135
+    },
+    {
+     "w": "back",
+     "start": 25.215,
+     "end": 25.375
+    },
+    {
+     "w": "of",
+     "start": 25.455,
+     "end": 25.495
+    },
+    {
+     "w": "your",
+     "start": 25.535,
+     "end": 25.615
+    },
+    {
+     "w": "skull",
+     "start": 25.775,
+     "end": 26.175
+    },
+    {
+     "w": "and",
+     "start": 26.535,
+     "end": 26.575
+    },
+    {
+     "w": "its",
+     "start": 26.695,
+     "end": 26.815
+    },
+    {
+     "w": "tip",
+     "start": 26.895,
+     "end": 27.215
+    },
+    {
+     "w": "has",
+     "start": 27.295,
+     "end": 27.535
+    },
+    {
+     "w": "tiny",
+     "start": 27.735,
+     "end": 27.935
+    },
+    {
+     "w": "barbs",
+     "start": 28.095,
+     "end": 28.575
+    },
+    {
+     "w": "like",
+     "start": 28.815,
+     "end": 28.895
+    },
+    {
+     "w": "a",
+     "start": 28.935,
+     "end": 28.975
+    },
+    {
+     "w": "harpoon",
+     "start": 29.095,
+     "end": 29.615
+    }
+   ]
+  },
+  {
+   "id": "t_tongue",
+   "text": "That's the harpoon tongue.",
+   "start": 29.866,
+   "end": 31.325,
+   "words": [
+    {
+     "w": "that's",
+     "start": 29.866,
+     "end": 30.15
+    },
+    {
+     "w": "the",
+     "start": 30.19,
+     "end": 30.23
+    },
+    {
+     "w": "harpoon",
+     "start": 30.31,
+     "end": 30.79
+    },
+    {
+     "w": "tongue",
+     "start": 30.87,
+     "end": 31.27
+    }
+   ],
+   "title": "harpoon tongue"
+  },
+  {
+   "id": "grip",
+   "text": "But you have to hang on to the side of a tree while you hammer.",
+   "start": 31.525,
+   "end": 34.804,
+   "words": [
+    {
+     "w": "but",
+     "start": 31.525,
+     "end": 31.618
+    },
+    {
+     "w": "you",
+     "start": 31.658,
+     "end": 31.698
+    },
+    {
+     "w": "have",
+     "start": 31.778,
+     "end": 31.938
+    },
+    {
+     "w": "to",
+     "start": 32.018,
+     "end": 32.098
+    },
+    {
+     "w": "hang",
+     "start": 32.178,
+     "end": 32.418
+    },
+    {
+     "w": "on",
+     "start": 32.498,
+     "end": 32.658
+    },
+    {
+     "w": "to",
+     "start": 32.698,
+     "end": 32.738
+    },
+    {
+     "w": "the",
+     "start": 32.818,
+     "end": 32.978
+    },
+    {
+     "w": "side",
+     "start": 33.098,
+     "end": 33.218
+    },
+    {
+     "w": "of",
+     "start": 33.258,
+     "end": 33.298
+    },
+    {
+     "w": "a",
+     "start": 33.378,
+     "end": 33.458
+    },
+    {
+     "w": "tree",
+     "start": 33.658,
+     "end": 33.858
+    },
+    {
+     "w": "while",
+     "start": 33.938,
+     "end": 34.098
+    },
+    {
+     "w": "you",
+     "start": 34.178,
+     "end": 34.258
+    },
+    {
+     "w": "hammer",
+     "start": 34.338,
+     "end": 34.738
+    }
+   ]
+  },
+  {
+   "id": "toes",
+   "text": "So two toes point forward, two point back, and your stiff tail presses on the bark like the leg of a stool.",
+   "start": 35.004,
+   "end": 41.672,
+   "words": [
+    {
+     "w": "so",
+     "start": 35.004,
+     "end": 35.06
+    },
+    {
+     "w": "two",
+     "start": 35.12,
+     "end": 35.18
+    },
+    {
+     "w": "toes",
+     "start": 35.42,
+     "end": 35.58
+    },
+    {
+     "w": "point",
+     "start": 35.66,
+     "end": 36.044
+    },
+    {
+     "w": "forward",
+     "start": 36.076,
+     "end": 36.449
+    },
+    {
+     "w": "two",
+     "start": 36.563,
+     "end": 37.02
+    },
+    {
+     "w": "point",
+     "start": 37.26,
+     "end": 37.5
+    },
+    {
+     "w": "back",
+     "start": 37.58,
+     "end": 37.9
+    },
+    {
+     "w": "and",
+     "start": 38.26,
+     "end": 38.3
+    },
+    {
+     "w": "your",
+     "start": 38.38,
+     "end": 38.54
+    },
+    {
+     "w": "stiff",
+     "start": 38.62,
+     "end": 38.86
+    },
+    {
+     "w": "tail",
+     "start": 38.94,
+     "end": 39.26
+    },
+    {
+     "w": "presses",
+     "start": 39.42,
+     "end": 39.82
+    },
+    {
+     "w": "on",
+     "start": 39.86,
+     "end": 39.9
+    },
+    {
+     "w": "the",
+     "start": 39.94,
+     "end": 39.98
+    },
+    {
+     "w": "bark",
+     "start": 40.06,
+     "end": 40.38
+    },
+    {
+     "w": "like",
+     "start": 40.46,
+     "end": 40.54
+    },
+    {
+     "w": "the",
+     "start": 40.62,
+     "end": 40.7
+    },
+    {
+     "w": "leg",
+     "start": 40.78,
+     "end": 40.94
+    },
+    {
+     "w": "of",
+     "start": 40.98,
+     "end": 41.02
+    },
+    {
+     "w": "a",
+     "start": 41.1,
+     "end": 41.18
+    },
+    {
+     "w": "stool",
+     "start": 41.26,
+     "end": 41.66
+    }
+   ]
+  },
+  {
+   "id": "t_toes",
+   "text": "That's the tripod.",
+   "start": 41.872,
+   "end": 43.034,
+   "words": [
+    {
+     "w": "that's",
+     "start": 41.872,
+     "end": 42.199
+    },
+    {
+     "w": "the",
+     "start": 42.239,
+     "end": 42.279
+    },
+    {
+     "w": "tripod",
+     "start": 42.359,
+     "end": 42.919
+    }
+   ],
+   "title": "tripod"
+  },
+  {
+   "id": "payoff",
+   "text": "A woodpecker can peck about twenty times a second. Scientists still argue about exactly how its brain survives.",
+   "start": 43.234,
+   "end": 50.339,
+   "words": [
+    {
+     "w": "a",
+     "start": 43.234,
+     "end": 43.286
+    },
+    {
+     "w": "woodpecker",
+     "start": 43.366,
+     "end": 43.926
+    },
+    {
+     "w": "can",
+     "start": 44.006,
+     "end": 44.166
+    },
+    {
+     "w": "peck",
+     "start": 44.206,
+     "end": 44.326
+    },
+    {
+     "w": "about",
+     "start": 44.406,
+     "end": 44.726
+    },
+    {
+     "w": "twenty",
+     "start": 44.926,
+     "end": 45.126
+    },
+    {
+     "w": "times",
+     "start": 45.206,
+     "end": 45.526
+    },
+    {
+     "w": "a",
+     "start": 45.606,
+     "end": 45.766
+    },
+    {
+     "w": "second",
+     "start": 45.846,
+     "end": 46.246
+    },
+    {
+     "w": "scientists",
+     "start": 47.006,
+     "end": 47.286
+    },
+    {
+     "w": "still",
+     "start": 47.366,
+     "end": 47.686
+    },
+    {
+     "w": "argue",
+     "start": 47.766,
+     "end": 48.006
+    },
+    {
+     "w": "about",
+     "start": 48.086,
+     "end": 48.246
+    },
+    {
+     "w": "exactly",
+     "start": 48.406,
+     "end": 48.886
+    },
+    {
+     "w": "how",
+     "start": 48.966,
+     "end": 49.046
+    },
+    {
+     "w": "its",
+     "start": 49.166,
+     "end": 49.286
+    },
+    {
+     "w": "brain",
+     "start": 49.446,
+     "end": 49.606
+    },
+    {
+     "w": "survives",
+     "start": 49.686,
+     "end": 50.246
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That beak isn't a beak. It's a jackhammer with a seatbelt.",
+   "start": 50.539,
+   "end": 54.519,
+   "words": [
+    {
+     "w": "that",
+     "start": 50.539,
+     "end": 50.767
+    },
+    {
+     "w": "beak",
+     "start": 50.927,
+     "end": 51.247
+    },
+    {
+     "w": "isn't",
+     "start": 51.327,
+     "end": 51.567
+    },
+    {
+     "w": "a",
+     "start": 51.607,
+     "end": 51.647
+    },
+    {
+     "w": "beak",
+     "start": 51.807,
+     "end": 52.127
+    },
+    {
+     "w": "it's",
+     "start": 52.527,
+     "end": 52.647
+    },
+    {
+     "w": "a",
+     "start": 52.687,
+     "end": 52.807
+    },
+    {
+     "w": "jackhammer",
+     "start": 52.927,
+     "end": 53.487
+    },
+    {
+     "w": "with",
+     "start": 53.567,
+     "end": 53.647
+    },
+    {
+     "w": "a",
+     "start": 53.727,
+     "end": 53.807
+    },
+    {
+     "w": "seatbelt",
+     "start": 53.967,
+     "end": 54.447
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 54.719,
+   "end": 55.785,
+   "words": [
+    {
+     "w": "and",
+     "start": 54.719,
+     "end": 54.895
+    },
+    {
+     "w": "that's",
+     "start": 55.015,
+     "end": 55.215
+    },
+    {
+     "w": "how",
+     "start": 55.415,
+     "end": 55.615
+    }
+   ]
+  }
+ ]
+}

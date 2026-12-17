@@ -1,0 +1,72 @@
+{
+  "title": "The Camel's Hump Isn't Water",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you live in the desert, you already have plenty of sand, and no water."
+    },
+    {
+      "id": "energy",
+      "text": "But you need energy for long walks with nothing to eat."
+    },
+    {
+      "id": "fat",
+      "text": "So you store fat in a hump on your back. Not water. Fat. When food runs out, you burn it, and the hump gets floppy."
+    },
+    {
+      "id": "t_fat",
+      "text": "That's the packed lunch.",
+      "title": "packed lunch"
+    },
+    {
+      "id": "breath",
+      "text": "But every time you breathe out, you lose a little water."
+    },
+    {
+      "id": "nose",
+      "text": "So your nose is a maze. It cools your breath and catches the water before it can escape."
+    },
+    {
+      "id": "t_nose",
+      "text": "That's the water trap.",
+      "title": "water trap"
+    },
+    {
+      "id": "sand",
+      "text": "But the wind blows sand in your face all day."
+    },
+    {
+      "id": "lids",
+      "text": "So you grow two rows of long eyelashes, a see-through third eyelid, and nostrils you can close."
+    },
+    {
+      "id": "t_lids",
+      "text": "That's the sand shield.",
+      "title": "sand shield"
+    },
+    {
+      "id": "payoff",
+      "text": "And when a thirsty camel finally finds water, it can drink about a hundred litres in ten minutes."
+    },
+    {
+      "id": "reframe",
+      "text": "That hump isn't a water tank. It's a packed lunch."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

@@ -1,0 +1,981 @@
+{
+ "title": "The Well With 3,500 Steps",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 58.408,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you live in the desert in India, you already have a hole in the ground with water at the bottom.",
+   "start": 0.05,
+   "end": 5.024,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.174
+    },
+    {
+     "w": "you",
+     "start": 0.254,
+     "end": 0.334
+    },
+    {
+     "w": "live",
+     "start": 0.414,
+     "end": 0.494
+    },
+    {
+     "w": "in",
+     "start": 0.534,
+     "end": 0.574
+    },
+    {
+     "w": "the",
+     "start": 0.654,
+     "end": 0.734
+    },
+    {
+     "w": "desert",
+     "start": 0.854,
+     "end": 1.134
+    },
+    {
+     "w": "in",
+     "start": 1.214,
+     "end": 1.294
+    },
+    {
+     "w": "india",
+     "start": 1.374,
+     "end": 1.854
+    },
+    {
+     "w": "you",
+     "start": 2.174,
+     "end": 2.334
+    },
+    {
+     "w": "already",
+     "start": 2.574,
+     "end": 2.814
+    },
+    {
+     "w": "have",
+     "start": 2.894,
+     "end": 2.974
+    },
+    {
+     "w": "a",
+     "start": 3.014,
+     "end": 3.054
+    },
+    {
+     "w": "hole",
+     "start": 3.134,
+     "end": 3.294
+    },
+    {
+     "w": "in",
+     "start": 3.374,
+     "end": 3.454
+    },
+    {
+     "w": "the",
+     "start": 3.494,
+     "end": 3.534
+    },
+    {
+     "w": "ground",
+     "start": 3.694,
+     "end": 3.854
+    },
+    {
+     "w": "with",
+     "start": 3.934,
+     "end": 4.094
+    },
+    {
+     "w": "water",
+     "start": 4.254,
+     "end": 4.414
+    },
+    {
+     "w": "at",
+     "start": 4.454,
+     "end": 4.494
+    },
+    {
+     "w": "the",
+     "start": 4.574,
+     "end": 4.654
+    },
+    {
+     "w": "bottom",
+     "start": 4.814,
+     "end": 4.974
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "text": "But in the dry season the water sinks deeper and deeper, and your rope gets too short.",
+   "start": 5.224,
+   "end": 10.64,
+   "words": [
+    {
+     "w": "but",
+     "start": 5.224,
+     "end": 5.302
+    },
+    {
+     "w": "in",
+     "start": 5.342,
+     "end": 5.382
+    },
+    {
+     "w": "the",
+     "start": 5.422,
+     "end": 5.462
+    },
+    {
+     "w": "dry",
+     "start": 5.542,
+     "end": 5.782
+    },
+    {
+     "w": "season",
+     "start": 5.942,
+     "end": 6.342
+    },
+    {
+     "w": "the",
+     "start": 6.502,
+     "end": 6.582
+    },
+    {
+     "w": "water",
+     "start": 6.662,
+     "end": 6.902
+    },
+    {
+     "w": "sinks",
+     "start": 6.982,
+     "end": 7.302
+    },
+    {
+     "w": "deeper",
+     "start": 7.382,
+     "end": 7.862
+    },
+    {
+     "w": "and",
+     "start": 7.942,
+     "end": 8.102
+    },
+    {
+     "w": "deeper",
+     "start": 8.182,
+     "end": 8.662
+    },
+    {
+     "w": "and",
+     "start": 9.062,
+     "end": 9.142
+    },
+    {
+     "w": "your",
+     "start": 9.222,
+     "end": 9.302
+    },
+    {
+     "w": "rope",
+     "start": 9.382,
+     "end": 9.622
+    },
+    {
+     "w": "gets",
+     "start": 9.702,
+     "end": 9.862
+    },
+    {
+     "w": "too",
+     "start": 9.942,
+     "end": 10.102
+    },
+    {
+     "w": "short",
+     "start": 10.182,
+     "end": 10.582
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "text": "So you dig the hole wider, and line its walls with stairs, all the way down, so you can walk to the water wherever it is.",
+   "start": 10.84,
+   "end": 17.899,
+   "words": [
+    {
+     "w": "so",
+     "start": 10.84,
+     "end": 10.985
+    },
+    {
+     "w": "you",
+     "start": 11.065,
+     "end": 11.145
+    },
+    {
+     "w": "dig",
+     "start": 11.225,
+     "end": 11.385
+    },
+    {
+     "w": "the",
+     "start": 11.425,
+     "end": 11.465
+    },
+    {
+     "w": "hole",
+     "start": 11.545,
+     "end": 11.785
+    },
+    {
+     "w": "wider",
+     "start": 11.865,
+     "end": 12.345
+    },
+    {
+     "w": "and",
+     "start": 12.585,
+     "end": 12.665
+    },
+    {
+     "w": "line",
+     "start": 12.745,
+     "end": 12.905
+    },
+    {
+     "w": "its",
+     "start": 12.985,
+     "end": 13.065
+    },
+    {
+     "w": "walls",
+     "start": 13.145,
+     "end": 13.385
+    },
+    {
+     "w": "with",
+     "start": 13.465,
+     "end": 13.625
+    },
+    {
+     "w": "stairs",
+     "start": 13.705,
+     "end": 14.185
+    },
+    {
+     "w": "all",
+     "start": 14.545,
+     "end": 14.665
+    },
+    {
+     "w": "the",
+     "start": 14.745,
+     "end": 14.785
+    },
+    {
+     "w": "way",
+     "start": 14.825,
+     "end": 14.905
+    },
+    {
+     "w": "down",
+     "start": 14.985,
+     "end": 15.305
+    },
+    {
+     "w": "so",
+     "start": 15.625,
+     "end": 15.705
+    },
+    {
+     "w": "you",
+     "start": 15.745,
+     "end": 15.785
+    },
+    {
+     "w": "can",
+     "start": 15.865,
+     "end": 16.025
+    },
+    {
+     "w": "walk",
+     "start": 16.145,
+     "end": 16.265
+    },
+    {
+     "w": "to",
+     "start": 16.305,
+     "end": 16.345
+    },
+    {
+     "w": "the",
+     "start": 16.425,
+     "end": 16.505
+    },
+    {
+     "w": "water",
+     "start": 16.585,
+     "end": 16.905
+    },
+    {
+     "w": "wherever",
+     "start": 17.065,
+     "end": 17.385
+    },
+    {
+     "w": "it",
+     "start": 17.465,
+     "end": 17.545
+    },
+    {
+     "w": "is",
+     "start": 17.665,
+     "end": 17.785
+    }
+   ]
+  },
+  {
+   "id": "t_steps",
+   "text": "That's the staircase well.",
+   "start": 18.099,
+   "end": 19.546,
+   "words": [
+    {
+     "w": "that's",
+     "start": 18.099,
+     "end": 18.392
+    },
+    {
+     "w": "the",
+     "start": 18.432,
+     "end": 18.472
+    },
+    {
+     "w": "staircase",
+     "start": 18.552,
+     "end": 19.112
+    },
+    {
+     "w": "well",
+     "start": 19.192,
+     "end": 19.512
+    }
+   ],
+   "title": "staircase well"
+  },
+  {
+   "id": "crowd",
+   "text": "But the whole village needs water at the same time.",
+   "start": 19.746,
+   "end": 22.655,
+   "words": [
+    {
+     "w": "but",
+     "start": 19.746,
+     "end": 19.836
+    },
+    {
+     "w": "the",
+     "start": 19.916,
+     "end": 19.996
+    },
+    {
+     "w": "whole",
+     "start": 20.076,
+     "end": 20.316
+    },
+    {
+     "w": "village",
+     "start": 20.476,
+     "end": 20.876
+    },
+    {
+     "w": "needs",
+     "start": 20.996,
+     "end": 21.116
+    },
+    {
+     "w": "water",
+     "start": 21.196,
+     "end": 21.436
+    },
+    {
+     "w": "at",
+     "start": 21.516,
+     "end": 21.596
+    },
+    {
+     "w": "the",
+     "start": 21.676,
+     "end": 21.756
+    },
+    {
+     "w": "same",
+     "start": 21.876,
+     "end": 21.996
+    },
+    {
+     "w": "time",
+     "start": 22.076,
+     "end": 22.556
+    }
+   ]
+  },
+  {
+   "id": "zigzag",
+   "text": "So you build thousands of steps in a zigzag pattern on three sides, so hundreds of people can go up and down at once.",
+   "start": 22.855,
+   "end": 30.069,
+   "words": [
+    {
+     "w": "so",
+     "start": 22.855,
+     "end": 23.003
+    },
+    {
+     "w": "you",
+     "start": 23.083,
+     "end": 23.163
+    },
+    {
+     "w": "build",
+     "start": 23.323,
+     "end": 23.483
+    },
+    {
+     "w": "thousands",
+     "start": 23.563,
+     "end": 24.043
+    },
+    {
+     "w": "of",
+     "start": 24.083,
+     "end": 24.123
+    },
+    {
+     "w": "steps",
+     "start": 24.283,
+     "end": 24.683
+    },
+    {
+     "w": "in",
+     "start": 24.723,
+     "end": 24.763
+    },
+    {
+     "w": "a",
+     "start": 24.843,
+     "end": 24.923
+    },
+    {
+     "w": "zigzag",
+     "start": 25.003,
+     "end": 25.483
+    },
+    {
+     "w": "pattern",
+     "start": 25.563,
+     "end": 25.883
+    },
+    {
+     "w": "on",
+     "start": 25.963,
+     "end": 26.203
+    },
+    {
+     "w": "three",
+     "start": 26.323,
+     "end": 26.443
+    },
+    {
+     "w": "sides",
+     "start": 26.603,
+     "end": 27.003
+    },
+    {
+     "w": "so",
+     "start": 27.363,
+     "end": 27.483
+    },
+    {
+     "w": "hundreds",
+     "start": 27.523,
+     "end": 27.883
+    },
+    {
+     "w": "of",
+     "start": 27.963,
+     "end": 28.043
+    },
+    {
+     "w": "people",
+     "start": 28.203,
+     "end": 28.363
+    },
+    {
+     "w": "can",
+     "start": 28.443,
+     "end": 28.523
+    },
+    {
+     "w": "go",
+     "start": 28.603,
+     "end": 28.763
+    },
+    {
+     "w": "up",
+     "start": 28.883,
+     "end": 29.003
+    },
+    {
+     "w": "and",
+     "start": 29.083,
+     "end": 29.163
+    },
+    {
+     "w": "down",
+     "start": 29.283,
+     "end": 29.403
+    },
+    {
+     "w": "at",
+     "start": 29.483,
+     "end": 29.563
+    },
+    {
+     "w": "once",
+     "start": 29.643,
+     "end": 29.963
+    }
+   ]
+  },
+  {
+   "id": "t_zigzag",
+   "text": "That's the zigzag.",
+   "start": 30.269,
+   "end": 31.51,
+   "words": [
+    {
+     "w": "that's",
+     "start": 30.269,
+     "end": 30.587
+    },
+    {
+     "w": "the",
+     "start": 30.667,
+     "end": 30.747
+    },
+    {
+     "w": "zigzag",
+     "start": 30.827,
+     "end": 31.387
+    }
+   ],
+   "title": "zigzag"
+  },
+  {
+   "id": "heat",
+   "text": "But up top it's forty-five degrees in the sun.",
+   "start": 31.71,
+   "end": 34.933,
+   "words": [
+    {
+     "w": "but",
+     "start": 31.71,
+     "end": 31.778
+    },
+    {
+     "w": "up",
+     "start": 31.858,
+     "end": 31.938
+    },
+    {
+     "w": "top",
+     "start": 32.018,
+     "end": 32.338
+    },
+    {
+     "w": "it's",
+     "start": 32.498,
+     "end": 32.818
+    },
+    {
+     "w": "forty-five",
+     "start": 32.898,
+     "end": 33.458
+    },
+    {
+     "w": "degrees",
+     "start": 33.618,
+     "end": 34.098
+    },
+    {
+     "w": "in",
+     "start": 34.138,
+     "end": 34.178
+    },
+    {
+     "w": "the",
+     "start": 34.258,
+     "end": 34.338
+    },
+    {
+     "w": "sun",
+     "start": 34.498,
+     "end": 34.818
+    }
+   ]
+  },
+  {
+   "id": "cool",
+   "text": "So you go deep. Down at the bottom, the stone is shaded and the water cools the air, and it's several degrees cooler.",
+   "start": 35.133,
+   "end": 42.812,
+   "words": [
+    {
+     "w": "so",
+     "start": 35.133,
+     "end": 35.343
+    },
+    {
+     "w": "you",
+     "start": 35.583,
+     "end": 35.743
+    },
+    {
+     "w": "go",
+     "start": 35.823,
+     "end": 35.903
+    },
+    {
+     "w": "deep",
+     "start": 36.063,
+     "end": 36.383
+    },
+    {
+     "w": "down",
+     "start": 36.943,
+     "end": 37.103
+    },
+    {
+     "w": "at",
+     "start": 37.143,
+     "end": 37.183
+    },
+    {
+     "w": "the",
+     "start": 37.263,
+     "end": 37.343
+    },
+    {
+     "w": "bottom",
+     "start": 37.543,
+     "end": 37.743
+    },
+    {
+     "w": "the",
+     "start": 37.943,
+     "end": 37.983
+    },
+    {
+     "w": "stone",
+     "start": 38.063,
+     "end": 38.383
+    },
+    {
+     "w": "is",
+     "start": 38.463,
+     "end": 38.543
+    },
+    {
+     "w": "shaded",
+     "start": 38.623,
+     "end": 39.023
+    },
+    {
+     "w": "and",
+     "start": 39.183,
+     "end": 39.263
+    },
+    {
+     "w": "the",
+     "start": 39.303,
+     "end": 39.343
+    },
+    {
+     "w": "water",
+     "start": 39.423,
+     "end": 39.743
+    },
+    {
+     "w": "cools",
+     "start": 39.903,
+     "end": 40.223
+    },
+    {
+     "w": "the",
+     "start": 40.303,
+     "end": 40.383
+    },
+    {
+     "w": "air",
+     "start": 40.463,
+     "end": 40.703
+    },
+    {
+     "w": "and",
+     "start": 41.063,
+     "end": 41.103
+    },
+    {
+     "w": "it's",
+     "start": 41.183,
+     "end": 41.343
+    },
+    {
+     "w": "several",
+     "start": 41.423,
+     "end": 41.743
+    },
+    {
+     "w": "degrees",
+     "start": 41.983,
+     "end": 42.223
+    },
+    {
+     "w": "cooler",
+     "start": 42.303,
+     "end": 42.703
+    }
+   ]
+  },
+  {
+   "id": "t_cool",
+   "text": "That's the cool room.",
+   "start": 43.012,
+   "end": 44.285,
+   "words": [
+    {
+     "w": "that's",
+     "start": 43.012,
+     "end": 43.317
+    },
+    {
+     "w": "the",
+     "start": 43.357,
+     "end": 43.397
+    },
+    {
+     "w": "cool",
+     "start": 43.557,
+     "end": 43.797
+    },
+    {
+     "w": "room",
+     "start": 43.877,
+     "end": 44.197
+    }
+   ],
+   "title": "cool room"
+  },
+  {
+   "id": "payoff",
+   "text": "One stepwell, Chand Baori, has about thirty-five hundred steps, thirteen floors deep, and it's more than a thousand years old.",
+   "start": 44.485,
+   "end": 52.936,
+   "words": [
+    {
+     "w": "one",
+     "start": 44.485,
+     "end": 44.712
+    },
+    {
+     "w": "stepwell",
+     "start": 44.792,
+     "end": 45.352
+    },
+    {
+     "w": "chand",
+     "start": 45.672,
+     "end": 45.912
+    },
+    {
+     "w": "baori",
+     "start": 45.992,
+     "end": 46.312
+    },
+    {
+     "w": "has",
+     "start": 46.712,
+     "end": 46.792
+    },
+    {
+     "w": "about",
+     "start": 46.952,
+     "end": 47.112
+    },
+    {
+     "w": "thirty-five",
+     "start": 47.192,
+     "end": 47.832
+    },
+    {
+     "w": "hundred",
+     "start": 47.992,
+     "end": 48.312
+    },
+    {
+     "w": "steps",
+     "start": 48.472,
+     "end": 48.872
+    },
+    {
+     "w": "thirteen",
+     "start": 49.272,
+     "end": 49.752
+    },
+    {
+     "w": "floors",
+     "start": 49.912,
+     "end": 50.232
+    },
+    {
+     "w": "deep",
+     "start": 50.312,
+     "end": 50.552
+    },
+    {
+     "w": "and",
+     "start": 50.832,
+     "end": 50.872
+    },
+    {
+     "w": "it's",
+     "start": 50.912,
+     "end": 51.112
+    },
+    {
+     "w": "more",
+     "start": 51.192,
+     "end": 51.272
+    },
+    {
+     "w": "than",
+     "start": 51.352,
+     "end": 51.432
+    },
+    {
+     "w": "a",
+     "start": 51.552,
+     "end": 51.672
+    },
+    {
+     "w": "thousand",
+     "start": 51.752,
+     "end": 52.152
+    },
+    {
+     "w": "years",
+     "start": 52.232,
+     "end": 52.472
+    },
+    {
+     "w": "old",
+     "start": 52.552,
+     "end": 52.872
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That hole isn't a well. It's an upside-down palace.",
+   "start": 53.136,
+   "end": 56.968,
+   "words": [
+    {
+     "w": "that",
+     "start": 53.136,
+     "end": 53.343
+    },
+    {
+     "w": "hole",
+     "start": 53.503,
+     "end": 53.823
+    },
+    {
+     "w": "isn't",
+     "start": 53.903,
+     "end": 54.143
+    },
+    {
+     "w": "a",
+     "start": 54.183,
+     "end": 54.223
+    },
+    {
+     "w": "well",
+     "start": 54.303,
+     "end": 54.703
+    },
+    {
+     "w": "it's",
+     "start": 55.103,
+     "end": 55.263
+    },
+    {
+     "w": "an",
+     "start": 55.343,
+     "end": 55.423
+    },
+    {
+     "w": "upside-down",
+     "start": 55.543,
+     "end": 56.143
+    },
+    {
+     "w": "palace",
+     "start": 56.223,
+     "end": 56.863
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 57.168,
+   "end": 58.208,
+   "words": [
+    {
+     "w": "and",
+     "start": 57.168,
+     "end": 57.345
+    },
+    {
+     "w": "that's",
+     "start": 57.465,
+     "end": 57.625
+    },
+    {
+     "w": "how",
+     "start": 57.665,
+     "end": 58.065
+    }
+   ]
+  }
+ ]
+}

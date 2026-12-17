@@ -1,0 +1,72 @@
+{
+  "title": "The Woodpecker's Crash Helmet",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you're a bird and you want the bugs inside a tree, you already have a hammer. Your face."
+    },
+    {
+      "id": "shake",
+      "text": "But hitting wood thousands of times a day would rattle your brain."
+    },
+    {
+      "id": "skull",
+      "text": "So your skull is full of spongy bone, and your brain is small and packed tight, so it doesn't slosh around."
+    },
+    {
+      "id": "t_skull",
+      "text": "That's the crash helmet.",
+      "title": "crash helmet"
+    },
+    {
+      "id": "deep",
+      "text": "But the bugs hide deep inside their tunnels."
+    },
+    {
+      "id": "tongue",
+      "text": "So your tongue is so long it wraps all the way around the back of your skull, and its tip has tiny barbs, like a harpoon."
+    },
+    {
+      "id": "t_tongue",
+      "text": "That's the harpoon tongue.",
+      "title": "harpoon tongue"
+    },
+    {
+      "id": "grip",
+      "text": "But you have to hang on to the side of a tree while you hammer."
+    },
+    {
+      "id": "toes",
+      "text": "So two toes point forward, two point back, and your stiff tail presses on the bark like the leg of a stool."
+    },
+    {
+      "id": "t_toes",
+      "text": "That's the tripod.",
+      "title": "tripod"
+    },
+    {
+      "id": "payoff",
+      "text": "A woodpecker can peck about twenty times a second. Scientists still argue about exactly how its brain survives."
+    },
+    {
+      "id": "reframe",
+      "text": "That beak isn't a beak. It's a jackhammer with a seatbelt."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

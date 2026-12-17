@@ -1,0 +1,72 @@
+{
+  "title": "The Ants Who Farm",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you're an ant and you want food, you already have leaves everywhere."
+    },
+    {
+      "id": "digest",
+      "text": "But ants can't digest leaves. Not even a little."
+    },
+    {
+      "id": "fungus",
+      "text": "So you cut the leaves, carry them home, chew them into mush, and grow a fungus on it. The fungus eats the leaves, and you eat the fungus."
+    },
+    {
+      "id": "t_fungus",
+      "text": "That's the fungus farm.",
+      "title": "fungus farm"
+    },
+    {
+      "id": "air",
+      "text": "But a farm with millions of ants runs out of fresh air."
+    },
+    {
+      "id": "chimney",
+      "text": "So you build chimneys. Warm stale air rises out of the top, and fresh air flows in at the sides."
+    },
+    {
+      "id": "t_chimney",
+      "text": "That's the chimney.",
+      "title": "chimney"
+    },
+    {
+      "id": "trash",
+      "text": "But old fungus and rubbish carry disease."
+    },
+    {
+      "id": "dump",
+      "text": "So special ants carry the trash far away to a separate dump room, and they never come back to the garden."
+    },
+    {
+      "id": "t_dump",
+      "text": "That's the trash room.",
+      "title": "trash room"
+    },
+    {
+      "id": "payoff",
+      "text": "One nest can hold millions of ants, and they can dig out about forty tonnes of soil."
+    },
+    {
+      "id": "reframe",
+      "text": "That anthill isn't a hole. It's a farm with a sewer."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

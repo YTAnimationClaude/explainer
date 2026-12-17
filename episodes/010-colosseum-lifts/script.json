@@ -1,0 +1,76 @@
+{
+  "title": "The Colosseum's Secret Elevators",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want to show a fight to a whole city, you already have an arena."
+    },
+    {
+      "id": "boring",
+      "text": "But a lion that just walks in through a gate is boring."
+    },
+    {
+      "id": "under",
+      "text": "So you dig a whole world under the floor: tunnels, cages, and rooms full of animals, hidden in the dark."
+    },
+    {
+      "id": "lift",
+      "text": "Then you build wooden elevators. Men push giant wheels, ropes pull the cage up, and a trapdoor opens in the sand."
+    },
+    {
+      "id": "t_lift",
+      "text": "That's the surprise lift.",
+      "title": "surprise lift"
+    },
+    {
+      "id": "sun",
+      "text": "But fifty thousand people sitting in the Roman sun start to bake."
+    },
+    {
+      "id": "roof",
+      "text": "So sailors climb to the top and pull a giant cloth roof across the sky, on ropes and wooden poles."
+    },
+    {
+      "id": "t_roof",
+      "text": "That's the sky sail.",
+      "title": "sky sail"
+    },
+    {
+      "id": "exit",
+      "text": "But fifty thousand people can't all squeeze out through one door."
+    },
+    {
+      "id": "doors",
+      "text": "So you build eighty arches all the way around, and every ticket has a number that tells you which one is yours."
+    },
+    {
+      "id": "t_doors",
+      "text": "That's the numbered door.",
+      "title": "numbered door"
+    },
+    {
+      "id": "payoff",
+      "text": "People say the whole crowd could get out in about fifteen minutes. Faster than many stadiums today."
+    },
+    {
+      "id": "reframe",
+      "text": "That Colosseum isn't a stadium. It's a giant stage machine."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

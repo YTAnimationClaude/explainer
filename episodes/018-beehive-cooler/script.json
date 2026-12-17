@@ -1,0 +1,72 @@
+{
+  "title": "The Beehive Air Conditioner",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you're a bee and you find a hollow tree, you already have a home."
+    },
+    {
+      "id": "wax",
+      "text": "But wax is precious. Bees have to eat a lot of honey to make just a little."
+    },
+    {
+      "id": "hex",
+      "text": "So you build hexagons. They fit together with no gaps, and hold the most honey for the least wax."
+    },
+    {
+      "id": "t_hex",
+      "text": "That's the honeycomb.",
+      "title": "honeycomb"
+    },
+    {
+      "id": "hot",
+      "text": "But on a hot summer day, the babies would cook."
+    },
+    {
+      "id": "fan",
+      "text": "So bees bring in water, spread tiny drops on the comb, and line up at the door to fan their wings, and the drying water cools the hive."
+    },
+    {
+      "id": "t_fan",
+      "text": "That's the air conditioner.",
+      "title": "air conditioner"
+    },
+    {
+      "id": "cold",
+      "text": "But in winter, the cold could freeze them all."
+    },
+    {
+      "id": "huddle",
+      "text": "So they huddle into a ball around the queen and shiver their wing muscles to make heat, taking turns on the cold outside."
+    },
+    {
+      "id": "t_huddle",
+      "text": "That's the heater ball.",
+      "title": "heater ball"
+    },
+    {
+      "id": "payoff",
+      "text": "Summer or winter, bees keep their nursery at about thirty-five degrees. Just like you."
+    },
+    {
+      "id": "reframe",
+      "text": "That beehive isn't a nest. It's a sweet factory with air conditioning."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

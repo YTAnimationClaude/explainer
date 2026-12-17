@@ -1,0 +1,876 @@
+{
+ "title": "The Ants Who Farm",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 52.063,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you're an ant and you want food, you already have leaves everywhere.",
+   "start": 0.05,
+   "end": 4.323,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.175
+    },
+    {
+     "w": "you're",
+     "start": 0.215,
+     "end": 0.335
+    },
+    {
+     "w": "an",
+     "start": 0.415,
+     "end": 0.495
+    },
+    {
+     "w": "ant",
+     "start": 0.575,
+     "end": 0.975
+    },
+    {
+     "w": "and",
+     "start": 1.055,
+     "end": 1.215
+    },
+    {
+     "w": "you",
+     "start": 1.255,
+     "end": 1.295
+    },
+    {
+     "w": "want",
+     "start": 1.375,
+     "end": 1.535
+    },
+    {
+     "w": "food",
+     "start": 1.615,
+     "end": 2.015
+    },
+    {
+     "w": "you",
+     "start": 2.415,
+     "end": 2.495
+    },
+    {
+     "w": "already",
+     "start": 2.695,
+     "end": 2.895
+    },
+    {
+     "w": "have",
+     "start": 3.015,
+     "end": 3.135
+    },
+    {
+     "w": "leaves",
+     "start": 3.215,
+     "end": 3.535
+    },
+    {
+     "w": "everywhere",
+     "start": 3.615,
+     "end": 4.255
+    }
+   ]
+  },
+  {
+   "id": "digest",
+   "text": "But ants can't digest leaves. Not even a little.",
+   "start": 4.523,
+   "end": 7.612,
+   "words": [
+    {
+     "w": "but",
+     "start": 4.523,
+     "end": 4.613
+    },
+    {
+     "w": "ants",
+     "start": 4.773,
+     "end": 5.093
+    },
+    {
+     "w": "can't",
+     "start": 5.173,
+     "end": 5.333
+    },
+    {
+     "w": "digest",
+     "start": 5.413,
+     "end": 5.893
+    },
+    {
+     "w": "leaves",
+     "start": 5.973,
+     "end": 6.373
+    },
+    {
+     "w": "not",
+     "start": 6.693,
+     "end": 6.853
+    },
+    {
+     "w": "even",
+     "start": 6.933,
+     "end": 7.013
+    },
+    {
+     "w": "a",
+     "start": 7.093,
+     "end": 7.173
+    },
+    {
+     "w": "little",
+     "start": 7.253,
+     "end": 7.573
+    }
+   ]
+  },
+  {
+   "id": "fungus",
+   "text": "So you cut the leaves, carry them home, chew them into mush, and grow a fungus on it. The fungus eats the leaves, and you eat the fungus.",
+   "start": 7.812,
+   "end": 16.746,
+   "words": [
+    {
+     "w": "so",
+     "start": 7.812,
+     "end": 8.0
+    },
+    {
+     "w": "you",
+     "start": 8.16,
+     "end": 8.32
+    },
+    {
+     "w": "cut",
+     "start": 8.4,
+     "end": 8.48
+    },
+    {
+     "w": "the",
+     "start": 8.52,
+     "end": 8.56
+    },
+    {
+     "w": "leaves",
+     "start": 8.64,
+     "end": 9.12
+    },
+    {
+     "w": "carry",
+     "start": 9.48,
+     "end": 9.6
+    },
+    {
+     "w": "them",
+     "start": 9.68,
+     "end": 9.76
+    },
+    {
+     "w": "home",
+     "start": 9.84,
+     "end": 10.08
+    },
+    {
+     "w": "chew",
+     "start": 10.56,
+     "end": 10.72
+    },
+    {
+     "w": "them",
+     "start": 10.8,
+     "end": 10.88
+    },
+    {
+     "w": "into",
+     "start": 11.0,
+     "end": 11.12
+    },
+    {
+     "w": "mush",
+     "start": 11.28,
+     "end": 11.6
+    },
+    {
+     "w": "and",
+     "start": 11.8,
+     "end": 11.84
+    },
+    {
+     "w": "grow",
+     "start": 12.0,
+     "end": 12.16
+    },
+    {
+     "w": "a",
+     "start": 12.2,
+     "end": 12.24
+    },
+    {
+     "w": "fungus",
+     "start": 12.4,
+     "end": 12.8
+    },
+    {
+     "w": "on",
+     "start": 12.88,
+     "end": 12.96
+    },
+    {
+     "w": "it",
+     "start": 13.04,
+     "end": 13.2
+    },
+    {
+     "w": "the",
+     "start": 13.68,
+     "end": 13.76
+    },
+    {
+     "w": "fungus",
+     "start": 13.84,
+     "end": 14.24
+    },
+    {
+     "w": "eats",
+     "start": 14.32,
+     "end": 14.56
+    },
+    {
+     "w": "the",
+     "start": 14.64,
+     "end": 14.68
+    },
+    {
+     "w": "leaves",
+     "start": 14.72,
+     "end": 15.12
+    },
+    {
+     "w": "and",
+     "start": 15.36,
+     "end": 15.44
+    },
+    {
+     "w": "you",
+     "start": 15.6,
+     "end": 15.76
+    },
+    {
+     "w": "eat",
+     "start": 15.92,
+     "end": 16.0
+    },
+    {
+     "w": "the",
+     "start": 16.08,
+     "end": 16.12
+    },
+    {
+     "w": "fungus",
+     "start": 16.16,
+     "end": 16.64
+    }
+   ]
+  },
+  {
+   "id": "t_fungus",
+   "text": "That's the fungus farm.",
+   "start": 16.946,
+   "end": 18.191,
+   "words": [
+    {
+     "w": "that's",
+     "start": 16.946,
+     "end": 17.226
+    },
+    {
+     "w": "the",
+     "start": 17.266,
+     "end": 17.346
+    },
+    {
+     "w": "fungus",
+     "start": 17.426,
+     "end": 17.746
+    },
+    {
+     "w": "farm",
+     "start": 17.826,
+     "end": 18.146
+    }
+   ],
+   "title": "fungus farm"
+  },
+  {
+   "id": "air",
+   "text": "But a farm with millions of ants runs out of fresh air.",
+   "start": 18.391,
+   "end": 21.834,
+   "words": [
+    {
+     "w": "but",
+     "start": 18.391,
+     "end": 18.486
+    },
+    {
+     "w": "a",
+     "start": 18.526,
+     "end": 18.566
+    },
+    {
+     "w": "farm",
+     "start": 18.646,
+     "end": 18.966
+    },
+    {
+     "w": "with",
+     "start": 19.046,
+     "end": 19.126
+    },
+    {
+     "w": "millions",
+     "start": 19.286,
+     "end": 19.686
+    },
+    {
+     "w": "of",
+     "start": 19.726,
+     "end": 19.766
+    },
+    {
+     "w": "ants",
+     "start": 19.926,
+     "end": 20.406
+    },
+    {
+     "w": "runs",
+     "start": 20.566,
+     "end": 20.806
+    },
+    {
+     "w": "out",
+     "start": 20.846,
+     "end": 20.886
+    },
+    {
+     "w": "of",
+     "start": 20.966,
+     "end": 21.046
+    },
+    {
+     "w": "fresh",
+     "start": 21.126,
+     "end": 21.366
+    },
+    {
+     "w": "air",
+     "start": 21.446,
+     "end": 21.686
+    }
+   ]
+  },
+  {
+   "id": "chimney",
+   "text": "So you build chimneys. Warm stale air rises out of the top, and fresh air flows in at the sides.",
+   "start": 22.034,
+   "end": 28.783,
+   "words": [
+    {
+     "w": "so",
+     "start": 22.034,
+     "end": 22.26
+    },
+    {
+     "w": "you",
+     "start": 22.5,
+     "end": 22.58
+    },
+    {
+     "w": "build",
+     "start": 22.7,
+     "end": 22.82
+    },
+    {
+     "w": "chimneys",
+     "start": 22.9,
+     "end": 23.46
+    },
+    {
+     "w": "warm",
+     "start": 23.94,
+     "end": 24.26
+    },
+    {
+     "w": "stale",
+     "start": 24.34,
+     "end": 24.74
+    },
+    {
+     "w": "air",
+     "start": 24.82,
+     "end": 25.14
+    },
+    {
+     "w": "rises",
+     "start": 25.22,
+     "end": 25.62
+    },
+    {
+     "w": "out",
+     "start": 25.7,
+     "end": 25.78
+    },
+    {
+     "w": "of",
+     "start": 25.82,
+     "end": 25.86
+    },
+    {
+     "w": "the",
+     "start": 25.9,
+     "end": 25.94
+    },
+    {
+     "w": "top",
+     "start": 26.02,
+     "end": 26.34
+    },
+    {
+     "w": "and",
+     "start": 26.58,
+     "end": 26.66
+    },
+    {
+     "w": "fresh",
+     "start": 26.74,
+     "end": 27.06
+    },
+    {
+     "w": "air",
+     "start": 27.14,
+     "end": 27.3
+    },
+    {
+     "w": "flows",
+     "start": 27.46,
+     "end": 27.78
+    },
+    {
+     "w": "in",
+     "start": 27.86,
+     "end": 27.94
+    },
+    {
+     "w": "at",
+     "start": 27.98,
+     "end": 28.02
+    },
+    {
+     "w": "the",
+     "start": 28.1,
+     "end": 28.14
+    },
+    {
+     "w": "sides",
+     "start": 28.18,
+     "end": 28.66
+    }
+   ]
+  },
+  {
+   "id": "t_chimney",
+   "text": "That's the chimney.",
+   "start": 28.983,
+   "end": 30.0,
+   "words": [
+    {
+     "w": "that's",
+     "start": 28.983,
+     "end": 29.306
+    },
+    {
+     "w": "the",
+     "start": 29.347,
+     "end": 29.387
+    },
+    {
+     "w": "chimney",
+     "start": 29.547,
+     "end": 29.947
+    }
+   ],
+   "title": "chimney"
+  },
+  {
+   "id": "trash",
+   "text": "But old fungus and rubbish carry disease.",
+   "start": 30.2,
+   "end": 33.199,
+   "words": [
+    {
+     "w": "but",
+     "start": 30.2,
+     "end": 30.297
+    },
+    {
+     "w": "old",
+     "start": 30.377,
+     "end": 30.537
+    },
+    {
+     "w": "fungus",
+     "start": 30.697,
+     "end": 31.177
+    },
+    {
+     "w": "and",
+     "start": 31.257,
+     "end": 31.337
+    },
+    {
+     "w": "rubbish",
+     "start": 31.497,
+     "end": 31.977
+    },
+    {
+     "w": "carry",
+     "start": 32.137,
+     "end": 32.377
+    },
+    {
+     "w": "disease",
+     "start": 32.457,
+     "end": 33.097
+    }
+   ]
+  },
+  {
+   "id": "dump",
+   "text": "So special ants carry the trash far away to a separate dump room, and they never come back to the garden.",
+   "start": 33.399,
+   "end": 39.57,
+   "words": [
+    {
+     "w": "so",
+     "start": 33.399,
+     "end": 33.544
+    },
+    {
+     "w": "special",
+     "start": 33.624,
+     "end": 34.024
+    },
+    {
+     "w": "ants",
+     "start": 34.104,
+     "end": 34.424
+    },
+    {
+     "w": "carry",
+     "start": 34.504,
+     "end": 34.744
+    },
+    {
+     "w": "the",
+     "start": 34.824,
+     "end": 34.904
+    },
+    {
+     "w": "trash",
+     "start": 34.984,
+     "end": 35.304
+    },
+    {
+     "w": "far",
+     "start": 35.464,
+     "end": 35.704
+    },
+    {
+     "w": "away",
+     "start": 35.784,
+     "end": 36.104
+    },
+    {
+     "w": "to",
+     "start": 36.184,
+     "end": 36.264
+    },
+    {
+     "w": "a",
+     "start": 36.344,
+     "end": 36.424
+    },
+    {
+     "w": "separate",
+     "start": 36.504,
+     "end": 36.824
+    },
+    {
+     "w": "dump",
+     "start": 36.904,
+     "end": 37.144
+    },
+    {
+     "w": "room",
+     "start": 37.264,
+     "end": 37.384
+    },
+    {
+     "w": "and",
+     "start": 37.784,
+     "end": 37.864
+    },
+    {
+     "w": "they",
+     "start": 37.984,
+     "end": 38.104
+    },
+    {
+     "w": "never",
+     "start": 38.184,
+     "end": 38.424
+    },
+    {
+     "w": "come",
+     "start": 38.504,
+     "end": 38.664
+    },
+    {
+     "w": "back",
+     "start": 38.744,
+     "end": 38.904
+    },
+    {
+     "w": "to",
+     "start": 38.944,
+     "end": 38.984
+    },
+    {
+     "w": "the",
+     "start": 39.024,
+     "end": 39.064
+    },
+    {
+     "w": "garden",
+     "start": 39.144,
+     "end": 39.464
+    }
+   ]
+  },
+  {
+   "id": "t_dump",
+   "text": "That's the trash room.",
+   "start": 39.77,
+   "end": 40.987,
+   "words": [
+    {
+     "w": "that's",
+     "start": 39.77,
+     "end": 40.084
+    },
+    {
+     "w": "the",
+     "start": 40.124,
+     "end": 40.164
+    },
+    {
+     "w": "trash",
+     "start": 40.244,
+     "end": 40.564
+    },
+    {
+     "w": "room",
+     "start": 40.644,
+     "end": 40.884
+    }
+   ],
+   "title": "trash room"
+  },
+  {
+   "id": "payoff",
+   "text": "One nest can hold millions of ants, and they can dig out about forty tonnes of soil.",
+   "start": 41.187,
+   "end": 46.743,
+   "words": [
+    {
+     "w": "one",
+     "start": 41.187,
+     "end": 41.427
+    },
+    {
+     "w": "nest",
+     "start": 41.507,
+     "end": 41.827
+    },
+    {
+     "w": "can",
+     "start": 41.907,
+     "end": 41.987
+    },
+    {
+     "w": "hold",
+     "start": 42.067,
+     "end": 42.227
+    },
+    {
+     "w": "millions",
+     "start": 42.467,
+     "end": 42.947
+    },
+    {
+     "w": "of",
+     "start": 43.027,
+     "end": 43.107
+    },
+    {
+     "w": "ants",
+     "start": 43.187,
+     "end": 43.587
+    },
+    {
+     "w": "and",
+     "start": 43.867,
+     "end": 43.907
+    },
+    {
+     "w": "they",
+     "start": 43.987,
+     "end": 44.067
+    },
+    {
+     "w": "can",
+     "start": 44.147,
+     "end": 44.227
+    },
+    {
+     "w": "dig",
+     "start": 44.307,
+     "end": 44.387
+    },
+    {
+     "w": "out",
+     "start": 44.467,
+     "end": 44.627
+    },
+    {
+     "w": "about",
+     "start": 44.827,
+     "end": 45.027
+    },
+    {
+     "w": "forty",
+     "start": 45.107,
+     "end": 45.587
+    },
+    {
+     "w": "tonnes",
+     "start": 45.707,
+     "end": 46.067
+    },
+    {
+     "w": "of",
+     "start": 46.107,
+     "end": 46.147
+    },
+    {
+     "w": "soil",
+     "start": 46.307,
+     "end": 46.707
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That anthill isn't a hole. It's a farm with a sewer.",
+   "start": 46.943,
+   "end": 50.635,
+   "words": [
+    {
+     "w": "that",
+     "start": 46.943,
+     "end": 47.153
+    },
+    {
+     "w": "anthill",
+     "start": 47.233,
+     "end": 47.713
+    },
+    {
+     "w": "isn't",
+     "start": 47.793,
+     "end": 47.993
+    },
+    {
+     "w": "a",
+     "start": 48.033,
+     "end": 48.113
+    },
+    {
+     "w": "hole",
+     "start": 48.193,
+     "end": 48.593
+    },
+    {
+     "w": "it's",
+     "start": 48.993,
+     "end": 49.113
+    },
+    {
+     "w": "a",
+     "start": 49.153,
+     "end": 49.233
+    },
+    {
+     "w": "farm",
+     "start": 49.313,
+     "end": 49.713
+    },
+    {
+     "w": "with",
+     "start": 49.873,
+     "end": 49.953
+    },
+    {
+     "w": "a",
+     "start": 50.033,
+     "end": 50.113
+    },
+    {
+     "w": "sewer",
+     "start": 50.193,
+     "end": 50.593
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 50.835,
+   "end": 51.863,
+   "words": [
+    {
+     "w": "and",
+     "start": 50.835,
+     "end": 50.993
+    },
+    {
+     "w": "that's",
+     "start": 51.113,
+     "end": 51.313
+    },
+    {
+     "w": "how",
+     "start": 51.513,
+     "end": 51.713
+    }
+   ]
+  }
+ ]
+}

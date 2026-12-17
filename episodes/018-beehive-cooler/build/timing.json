@@ -1,0 +1,921 @@
+{
+ "title": "The Beehive Air Conditioner",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 53.663,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you're a bee and you find a hollow tree, you already have a home.",
+   "start": 0.05,
+   "end": 4.068,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.158
+    },
+    {
+     "w": "you're",
+     "start": 0.238,
+     "end": 0.318
+    },
+    {
+     "w": "a",
+     "start": 0.398,
+     "end": 0.478
+    },
+    {
+     "w": "bee",
+     "start": 0.558,
+     "end": 0.958
+    },
+    {
+     "w": "and",
+     "start": 1.038,
+     "end": 1.198
+    },
+    {
+     "w": "you",
+     "start": 1.238,
+     "end": 1.278
+    },
+    {
+     "w": "find",
+     "start": 1.358,
+     "end": 1.518
+    },
+    {
+     "w": "a",
+     "start": 1.598,
+     "end": 1.638
+    },
+    {
+     "w": "hollow",
+     "start": 1.678,
+     "end": 1.918
+    },
+    {
+     "w": "tree",
+     "start": 1.998,
+     "end": 2.398
+    },
+    {
+     "w": "you",
+     "start": 2.798,
+     "end": 2.958
+    },
+    {
+     "w": "already",
+     "start": 3.198,
+     "end": 3.438
+    },
+    {
+     "w": "have",
+     "start": 3.518,
+     "end": 3.598
+    },
+    {
+     "w": "a",
+     "start": 3.625,
+     "end": 3.665
+    },
+    {
+     "w": "home",
+     "start": 3.678,
+     "end": 3.998
+    }
+   ]
+  },
+  {
+   "id": "wax",
+   "text": "But wax is precious. Bees have to eat a lot of honey to make just a little.",
+   "start": 4.268,
+   "end": 9.264,
+   "words": [
+    {
+     "w": "but",
+     "start": 4.268,
+     "end": 4.361
+    },
+    {
+     "w": "wax",
+     "start": 4.521,
+     "end": 4.921
+    },
+    {
+     "w": "is",
+     "start": 5.001,
+     "end": 5.161
+    },
+    {
+     "w": "precious",
+     "start": 5.241,
+     "end": 5.881
+    },
+    {
+     "w": "bees",
+     "start": 6.361,
+     "end": 6.601
+    },
+    {
+     "w": "have",
+     "start": 6.681,
+     "end": 6.761
+    },
+    {
+     "w": "to",
+     "start": 6.841,
+     "end": 6.921
+    },
+    {
+     "w": "eat",
+     "start": 7.001,
+     "end": 7.081
+    },
+    {
+     "w": "a",
+     "start": 7.161,
+     "end": 7.241
+    },
+    {
+     "w": "lot",
+     "start": 7.401,
+     "end": 7.561
+    },
+    {
+     "w": "of",
+     "start": 7.641,
+     "end": 7.721
+    },
+    {
+     "w": "honey",
+     "start": 7.801,
+     "end": 8.041
+    },
+    {
+     "w": "to",
+     "start": 8.121,
+     "end": 8.201
+    },
+    {
+     "w": "make",
+     "start": 8.321,
+     "end": 8.441
+    },
+    {
+     "w": "just",
+     "start": 8.521,
+     "end": 8.681
+    },
+    {
+     "w": "a",
+     "start": 8.761,
+     "end": 8.841
+    },
+    {
+     "w": "little",
+     "start": 8.921,
+     "end": 9.161
+    }
+   ]
+  },
+  {
+   "id": "hex",
+   "text": "So you build hexagons. They fit together with no gaps, and hold the most honey for the least wax.",
+   "start": 9.464,
+   "end": 15.632,
+   "words": [
+    {
+     "w": "so",
+     "start": 9.464,
+     "end": 9.664
+    },
+    {
+     "w": "you",
+     "start": 9.904,
+     "end": 9.984
+    },
+    {
+     "w": "build",
+     "start": 10.104,
+     "end": 10.224
+    },
+    {
+     "w": "hexagons",
+     "start": 10.304,
+     "end": 11.024
+    },
+    {
+     "w": "they",
+     "start": 11.424,
+     "end": 11.504
+    },
+    {
+     "w": "fit",
+     "start": 11.584,
+     "end": 11.664
+    },
+    {
+     "w": "together",
+     "start": 11.744,
+     "end": 12.064
+    },
+    {
+     "w": "with",
+     "start": 12.144,
+     "end": 12.304
+    },
+    {
+     "w": "no",
+     "start": 12.384,
+     "end": 12.544
+    },
+    {
+     "w": "gaps",
+     "start": 12.704,
+     "end": 13.104
+    },
+    {
+     "w": "and",
+     "start": 13.224,
+     "end": 13.264
+    },
+    {
+     "w": "hold",
+     "start": 13.344,
+     "end": 13.504
+    },
+    {
+     "w": "the",
+     "start": 13.544,
+     "end": 13.584
+    },
+    {
+     "w": "most",
+     "start": 13.744,
+     "end": 13.984
+    },
+    {
+     "w": "honey",
+     "start": 14.064,
+     "end": 14.304
+    },
+    {
+     "w": "for",
+     "start": 14.464,
+     "end": 14.544
+    },
+    {
+     "w": "the",
+     "start": 14.624,
+     "end": 14.704
+    },
+    {
+     "w": "least",
+     "start": 14.784,
+     "end": 15.024
+    },
+    {
+     "w": "wax",
+     "start": 15.104,
+     "end": 15.504
+    }
+   ]
+  },
+  {
+   "id": "t_hex",
+   "text": "That's the honeycomb.",
+   "start": 15.832,
+   "end": 17.031,
+   "words": [
+    {
+     "w": "that's",
+     "start": 15.832,
+     "end": 16.183
+    },
+    {
+     "w": "the",
+     "start": 16.223,
+     "end": 16.263
+    },
+    {
+     "w": "honeycomb",
+     "start": 16.343,
+     "end": 16.903
+    }
+   ],
+   "title": "honeycomb"
+  },
+  {
+   "id": "hot",
+   "text": "But on a hot summer day, the babies would cook.",
+   "start": 17.231,
+   "end": 20.325,
+   "words": [
+    {
+     "w": "but",
+     "start": 17.231,
+     "end": 17.358
+    },
+    {
+     "w": "on",
+     "start": 17.398,
+     "end": 17.438
+    },
+    {
+     "w": "a",
+     "start": 17.518,
+     "end": 17.598
+    },
+    {
+     "w": "hot",
+     "start": 17.678,
+     "end": 17.838
+    },
+    {
+     "w": "summer",
+     "start": 17.918,
+     "end": 18.158
+    },
+    {
+     "w": "day",
+     "start": 18.238,
+     "end": 18.558
+    },
+    {
+     "w": "the",
+     "start": 18.958,
+     "end": 19.038
+    },
+    {
+     "w": "babies",
+     "start": 19.118,
+     "end": 19.518
+    },
+    {
+     "w": "would",
+     "start": 19.638,
+     "end": 19.758
+    },
+    {
+     "w": "cook",
+     "start": 19.838,
+     "end": 20.158
+    }
+   ]
+  },
+  {
+   "id": "fan",
+   "text": "So bees bring in water, spread tiny drops on the comb, and line up at the door to fan their wings, and the drying water cools the hive.",
+   "start": 20.525,
+   "end": 29.0,
+   "words": [
+    {
+     "w": "so",
+     "start": 20.525,
+     "end": 20.676
+    },
+    {
+     "w": "bees",
+     "start": 20.756,
+     "end": 21.076
+    },
+    {
+     "w": "bring",
+     "start": 21.156,
+     "end": 21.396
+    },
+    {
+     "w": "in",
+     "start": 21.476,
+     "end": 21.556
+    },
+    {
+     "w": "water",
+     "start": 21.636,
+     "end": 21.956
+    },
+    {
+     "w": "spread",
+     "start": 22.276,
+     "end": 22.596
+    },
+    {
+     "w": "tiny",
+     "start": 22.676,
+     "end": 22.996
+    },
+    {
+     "w": "drops",
+     "start": 23.076,
+     "end": 23.396
+    },
+    {
+     "w": "on",
+     "start": 23.436,
+     "end": 23.476
+    },
+    {
+     "w": "the",
+     "start": 23.556,
+     "end": 23.636
+    },
+    {
+     "w": "comb",
+     "start": 23.836,
+     "end": 24.036
+    },
+    {
+     "w": "and",
+     "start": 24.276,
+     "end": 24.356
+    },
+    {
+     "w": "line",
+     "start": 24.436,
+     "end": 24.676
+    },
+    {
+     "w": "up",
+     "start": 24.716,
+     "end": 24.756
+    },
+    {
+     "w": "at",
+     "start": 24.836,
+     "end": 24.916
+    },
+    {
+     "w": "the",
+     "start": 24.956,
+     "end": 24.996
+    },
+    {
+     "w": "door",
+     "start": 25.076,
+     "end": 25.316
+    },
+    {
+     "w": "to",
+     "start": 25.436,
+     "end": 25.556
+    },
+    {
+     "w": "fan",
+     "start": 25.676,
+     "end": 25.796
+    },
+    {
+     "w": "their",
+     "start": 25.876,
+     "end": 25.956
+    },
+    {
+     "w": "wings",
+     "start": 26.116,
+     "end": 26.516
+    },
+    {
+     "w": "and",
+     "start": 26.796,
+     "end": 26.836
+    },
+    {
+     "w": "the",
+     "start": 26.916,
+     "end": 26.996
+    },
+    {
+     "w": "drying",
+     "start": 27.036,
+     "end": 27.396
+    },
+    {
+     "w": "water",
+     "start": 27.476,
+     "end": 27.876
+    },
+    {
+     "w": "cools",
+     "start": 27.956,
+     "end": 28.356
+    },
+    {
+     "w": "the",
+     "start": 28.396,
+     "end": 28.436
+    },
+    {
+     "w": "hive",
+     "start": 28.516,
+     "end": 28.916
+    }
+   ]
+  },
+  {
+   "id": "t_fan",
+   "text": "That's the air conditioner.",
+   "start": 29.2,
+   "end": 30.552,
+   "words": [
+    {
+     "w": "that's",
+     "start": 29.2,
+     "end": 29.509
+    },
+    {
+     "w": "the",
+     "start": 29.549,
+     "end": 29.589
+    },
+    {
+     "w": "air",
+     "start": 29.669,
+     "end": 29.829
+    },
+    {
+     "w": "conditioner",
+     "start": 29.909,
+     "end": 30.469
+    }
+   ],
+   "title": "air conditioner"
+  },
+  {
+   "id": "cold",
+   "text": "But in winter, the cold could freeze them all.",
+   "start": 30.752,
+   "end": 33.759,
+   "words": [
+    {
+     "w": "but",
+     "start": 30.752,
+     "end": 30.844
+    },
+    {
+     "w": "in",
+     "start": 30.924,
+     "end": 31.004
+    },
+    {
+     "w": "winter",
+     "start": 31.084,
+     "end": 31.484
+    },
+    {
+     "w": "the",
+     "start": 31.804,
+     "end": 31.964
+    },
+    {
+     "w": "cold",
+     "start": 32.164,
+     "end": 32.364
+    },
+    {
+     "w": "could",
+     "start": 32.444,
+     "end": 32.684
+    },
+    {
+     "w": "freeze",
+     "start": 32.764,
+     "end": 33.004
+    },
+    {
+     "w": "them",
+     "start": 33.084,
+     "end": 33.244
+    },
+    {
+     "w": "all",
+     "start": 33.324,
+     "end": 33.644
+    }
+   ]
+  },
+  {
+   "id": "huddle",
+   "text": "So they huddle into a ball around the queen and shiver their wing muscles to make heat, taking turns on the cold outside.",
+   "start": 33.959,
+   "end": 40.831,
+   "words": [
+    {
+     "w": "so",
+     "start": 33.959,
+     "end": 34.104
+    },
+    {
+     "w": "they",
+     "start": 34.184,
+     "end": 34.264
+    },
+    {
+     "w": "huddle",
+     "start": 34.344,
+     "end": 34.584
+    },
+    {
+     "w": "into",
+     "start": 34.704,
+     "end": 34.824
+    },
+    {
+     "w": "a",
+     "start": 34.864,
+     "end": 34.904
+    },
+    {
+     "w": "ball",
+     "start": 34.984,
+     "end": 35.304
+    },
+    {
+     "w": "around",
+     "start": 35.464,
+     "end": 35.624
+    },
+    {
+     "w": "the",
+     "start": 35.664,
+     "end": 35.704
+    },
+    {
+     "w": "queen",
+     "start": 35.784,
+     "end": 36.184
+    },
+    {
+     "w": "and",
+     "start": 36.264,
+     "end": 36.424
+    },
+    {
+     "w": "shiver",
+     "start": 36.584,
+     "end": 36.904
+    },
+    {
+     "w": "their",
+     "start": 36.984,
+     "end": 37.064
+    },
+    {
+     "w": "wing",
+     "start": 37.144,
+     "end": 37.304
+    },
+    {
+     "w": "muscles",
+     "start": 37.384,
+     "end": 37.704
+    },
+    {
+     "w": "to",
+     "start": 37.784,
+     "end": 37.864
+    },
+    {
+     "w": "make",
+     "start": 37.984,
+     "end": 38.104
+    },
+    {
+     "w": "heat",
+     "start": 38.184,
+     "end": 38.424
+    },
+    {
+     "w": "taking",
+     "start": 38.904,
+     "end": 39.144
+    },
+    {
+     "w": "turns",
+     "start": 39.224,
+     "end": 39.624
+    },
+    {
+     "w": "on",
+     "start": 39.664,
+     "end": 39.704
+    },
+    {
+     "w": "the",
+     "start": 39.744,
+     "end": 39.784
+    },
+    {
+     "w": "cold",
+     "start": 39.864,
+     "end": 40.104
+    },
+    {
+     "w": "outside",
+     "start": 40.184,
+     "end": 40.744
+    }
+   ]
+  },
+  {
+   "id": "t_huddle",
+   "text": "That's the heater ball.",
+   "start": 41.032,
+   "end": 42.271,
+   "words": [
+    {
+     "w": "that's",
+     "start": 41.032,
+     "end": 41.349
+    },
+    {
+     "w": "the",
+     "start": 41.389,
+     "end": 41.429
+    },
+    {
+     "w": "heater",
+     "start": 41.509,
+     "end": 41.829
+    },
+    {
+     "w": "ball",
+     "start": 41.909,
+     "end": 42.229
+    }
+   ],
+   "title": "heater ball"
+  },
+  {
+   "id": "payoff",
+   "text": "Summer or winter, bees keep their nursery at about thirty-five degrees. Just like you.",
+   "start": 42.471,
+   "end": 47.94,
+   "words": [
+    {
+     "w": "summer",
+     "start": 42.471,
+     "end": 42.85
+    },
+    {
+     "w": "or",
+     "start": 42.93,
+     "end": 43.09
+    },
+    {
+     "w": "winter",
+     "start": 43.17,
+     "end": 43.57
+    },
+    {
+     "w": "bees",
+     "start": 43.97,
+     "end": 44.21
+    },
+    {
+     "w": "keep",
+     "start": 44.29,
+     "end": 44.45
+    },
+    {
+     "w": "their",
+     "start": 44.53,
+     "end": 44.61
+    },
+    {
+     "w": "nursery",
+     "start": 44.69,
+     "end": 45.17
+    },
+    {
+     "w": "at",
+     "start": 45.21,
+     "end": 45.25
+    },
+    {
+     "w": "about",
+     "start": 45.33,
+     "end": 45.57
+    },
+    {
+     "w": "thirty-five",
+     "start": 45.73,
+     "end": 46.21
+    },
+    {
+     "w": "degrees",
+     "start": 46.29,
+     "end": 46.85
+    },
+    {
+     "w": "just",
+     "start": 47.25,
+     "end": 47.41
+    },
+    {
+     "w": "like",
+     "start": 47.49,
+     "end": 47.57
+    },
+    {
+     "w": "you",
+     "start": 47.65,
+     "end": 47.89
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That beehive isn't a nest. It's a sweet factory with air conditioning.",
+   "start": 48.14,
+   "end": 52.217,
+   "words": [
+    {
+     "w": "that",
+     "start": 48.14,
+     "end": 48.309
+    },
+    {
+     "w": "beehive",
+     "start": 48.389,
+     "end": 48.869
+    },
+    {
+     "w": "isn't",
+     "start": 48.949,
+     "end": 49.109
+    },
+    {
+     "w": "a",
+     "start": 49.149,
+     "end": 49.189
+    },
+    {
+     "w": "nest",
+     "start": 49.269,
+     "end": 49.669
+    },
+    {
+     "w": "it's",
+     "start": 49.989,
+     "end": 50.149
+    },
+    {
+     "w": "a",
+     "start": 50.229,
+     "end": 50.309
+    },
+    {
+     "w": "sweet",
+     "start": 50.469,
+     "end": 50.629
+    },
+    {
+     "w": "factory",
+     "start": 50.709,
+     "end": 51.109
+    },
+    {
+     "w": "with",
+     "start": 51.229,
+     "end": 51.349
+    },
+    {
+     "w": "air",
+     "start": 51.429,
+     "end": 51.509
+    },
+    {
+     "w": "conditioning",
+     "start": 51.589,
+     "end": 52.149
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 52.417,
+   "end": 53.463,
+   "words": [
+    {
+     "w": "and",
+     "start": 52.417,
+     "end": 52.595
+    },
+    {
+     "w": "that's",
+     "start": 52.715,
+     "end": 52.875
+    },
+    {
+     "w": "how",
+     "start": 52.915,
+     "end": 53.315
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "The Church With Stone Crutches",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want a church that reaches for heaven, you already have a stack of stone."
+    },
+    {
+      "id": "dark",
+      "text": "But thick stone walls only have room for tiny windows, and inside it's dark."
+    },
+    {
+      "id": "arch",
+      "text": "So you make the roof out of pointed arches, which push their weight down along a few thin stone ribs instead of the whole wall."
+    },
+    {
+      "id": "t_arch",
+      "text": "That's the pointed arch.",
+      "title": "pointed arch"
+    },
+    {
+      "id": "push",
+      "text": "But a heavy stone roof still pushes outward, and the thin walls want to fall over."
+    },
+    {
+      "id": "fly",
+      "text": "So you build stone arms outside that lean in and push back, like crutches holding the walls up."
+    },
+    {
+      "id": "t_fly",
+      "text": "That's the flying buttress.",
+      "title": "flying buttress"
+    },
+    {
+      "id": "glass",
+      "text": "Now the walls barely carry anything, so most of them can be glass."
+    },
+    {
+      "id": "windows",
+      "text": "So you fill them with giant stained glass windows, and the light pours in, in every colour."
+    },
+    {
+      "id": "t_windows",
+      "text": "That's the wall of light.",
+      "title": "wall of light"
+    },
+    {
+      "id": "payoff",
+      "text": "Some of these cathedrals took two hundred years to build. The people who started them never saw them finished."
+    },
+    {
+      "id": "reframe",
+      "text": "That church isn't a building. It's a stone skeleton made of light."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

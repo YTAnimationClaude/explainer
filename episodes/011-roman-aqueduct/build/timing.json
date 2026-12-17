@@ -1,0 +1,881 @@
+{
+ "title": "A River on Stilts",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 52.936,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you want fresh water in your city, you already have a spring up in the hills.",
+   "start": 0.05,
+   "end": 4.399,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.173
+    },
+    {
+     "w": "you",
+     "start": 0.213,
+     "end": 0.253
+    },
+    {
+     "w": "want",
+     "start": 0.333,
+     "end": 0.493
+    },
+    {
+     "w": "fresh",
+     "start": 0.573,
+     "end": 0.813
+    },
+    {
+     "w": "water",
+     "start": 0.893,
+     "end": 1.133
+    },
+    {
+     "w": "in",
+     "start": 1.213,
+     "end": 1.293
+    },
+    {
+     "w": "your",
+     "start": 1.373,
+     "end": 1.533
+    },
+    {
+     "w": "city",
+     "start": 1.613,
+     "end": 1.933
+    },
+    {
+     "w": "you",
+     "start": 2.253,
+     "end": 2.413
+    },
+    {
+     "w": "already",
+     "start": 2.653,
+     "end": 2.893
+    },
+    {
+     "w": "have",
+     "start": 2.973,
+     "end": 3.133
+    },
+    {
+     "w": "a",
+     "start": 3.173,
+     "end": 3.213
+    },
+    {
+     "w": "spring",
+     "start": 3.293,
+     "end": 3.533
+    },
+    {
+     "w": "up",
+     "start": 3.613,
+     "end": 3.693
+    },
+    {
+     "w": "in",
+     "start": 3.733,
+     "end": 3.773
+    },
+    {
+     "w": "the",
+     "start": 3.813,
+     "end": 3.853
+    },
+    {
+     "w": "hills",
+     "start": 3.933,
+     "end": 4.333
+    }
+   ]
+  },
+  {
+   "id": "pumps",
+   "text": "But there are no pumps, and water only flows downhill.",
+   "start": 4.599,
+   "end": 8.267,
+   "words": [
+    {
+     "w": "but",
+     "start": 4.599,
+     "end": 4.689
+    },
+    {
+     "w": "there",
+     "start": 4.769,
+     "end": 4.849
+    },
+    {
+     "w": "are",
+     "start": 4.929,
+     "end": 5.01
+    },
+    {
+     "w": "no",
+     "start": 5.13,
+     "end": 5.249
+    },
+    {
+     "w": "pumps",
+     "start": 5.329,
+     "end": 5.809
+    },
+    {
+     "w": "and",
+     "start": 6.13,
+     "end": 6.209
+    },
+    {
+     "w": "water",
+     "start": 6.289,
+     "end": 6.689
+    },
+    {
+     "w": "only",
+     "start": 6.769,
+     "end": 7.009
+    },
+    {
+     "w": "flows",
+     "start": 7.089,
+     "end": 7.409
+    },
+    {
+     "w": "downhill",
+     "start": 7.569,
+     "end": 8.21
+    }
+   ]
+  },
+  {
+   "id": "slope",
+   "text": "So you build a stone channel that slopes down just a little, a few centimetres every hundred metres, for kilometres and kilometres.",
+   "start": 8.467,
+   "end": 17.062,
+   "words": [
+    {
+     "w": "so",
+     "start": 8.467,
+     "end": 8.615
+    },
+    {
+     "w": "you",
+     "start": 8.695,
+     "end": 8.775
+    },
+    {
+     "w": "build",
+     "start": 8.895,
+     "end": 9.015
+    },
+    {
+     "w": "a",
+     "start": 9.095,
+     "end": 9.175
+    },
+    {
+     "w": "stone",
+     "start": 9.375,
+     "end": 9.575
+    },
+    {
+     "w": "channel",
+     "start": 9.655,
+     "end": 10.055
+    },
+    {
+     "w": "that",
+     "start": 10.175,
+     "end": 10.295
+    },
+    {
+     "w": "slopes",
+     "start": 10.375,
+     "end": 10.695
+    },
+    {
+     "w": "down",
+     "start": 10.775,
+     "end": 11.095
+    },
+    {
+     "w": "just",
+     "start": 11.175,
+     "end": 11.415
+    },
+    {
+     "w": "a",
+     "start": 11.455,
+     "end": 11.495
+    },
+    {
+     "w": "little",
+     "start": 11.575,
+     "end": 11.815
+    },
+    {
+     "w": "a",
+     "start": 12.215,
+     "end": 12.295
+    },
+    {
+     "w": "few",
+     "start": 12.375,
+     "end": 12.455
+    },
+    {
+     "w": "centimetres",
+     "start": 12.535,
+     "end": 13.095
+    },
+    {
+     "w": "every",
+     "start": 13.175,
+     "end": 13.415
+    },
+    {
+     "w": "hundred",
+     "start": 13.575,
+     "end": 13.895
+    },
+    {
+     "w": "metres",
+     "start": 13.975,
+     "end": 14.375
+    },
+    {
+     "w": "for",
+     "start": 14.735,
+     "end": 14.855
+    },
+    {
+     "w": "kilometres",
+     "start": 14.975,
+     "end": 15.735
+    },
+    {
+     "w": "and",
+     "start": 15.895,
+     "end": 15.975
+    },
+    {
+     "w": "kilometres",
+     "start": 16.135,
+     "end": 16.935
+    }
+   ]
+  },
+  {
+   "id": "t_slope",
+   "text": "That's the gentle slope.",
+   "start": 17.262,
+   "end": 18.784,
+   "words": [
+    {
+     "w": "that's",
+     "start": 17.262,
+     "end": 17.586
+    },
+    {
+     "w": "the",
+     "start": 17.666,
+     "end": 17.746
+    },
+    {
+     "w": "gentle",
+     "start": 17.826,
+     "end": 18.146
+    },
+    {
+     "w": "slope",
+     "start": 18.306,
+     "end": 18.706
+    }
+   ],
+   "title": "gentle slope"
+  },
+  {
+   "id": "valley",
+   "text": "But then a deep valley gets in the way.",
+   "start": 18.984,
+   "end": 21.601,
+   "words": [
+    {
+     "w": "but",
+     "start": 18.984,
+     "end": 19.149
+    },
+    {
+     "w": "then",
+     "start": 19.309,
+     "end": 19.469
+    },
+    {
+     "w": "a",
+     "start": 19.709,
+     "end": 19.869
+    },
+    {
+     "w": "deep",
+     "start": 19.949,
+     "end": 20.189
+    },
+    {
+     "w": "valley",
+     "start": 20.349,
+     "end": 20.749
+    },
+    {
+     "w": "gets",
+     "start": 20.869,
+     "end": 20.989
+    },
+    {
+     "w": "in",
+     "start": 21.029,
+     "end": 21.069
+    },
+    {
+     "w": "the",
+     "start": 21.109,
+     "end": 21.149
+    },
+    {
+     "w": "way",
+     "start": 21.229,
+     "end": 21.549
+    }
+   ]
+  },
+  {
+   "id": "arches",
+   "text": "So you stack arches on top of arches, and carry the channel right across the sky.",
+   "start": 21.801,
+   "end": 26.947,
+   "words": [
+    {
+     "w": "so",
+     "start": 21.801,
+     "end": 21.941
+    },
+    {
+     "w": "you",
+     "start": 22.021,
+     "end": 22.101
+    },
+    {
+     "w": "stack",
+     "start": 22.301,
+     "end": 22.501
+    },
+    {
+     "w": "arches",
+     "start": 22.581,
+     "end": 23.141
+    },
+    {
+     "w": "on",
+     "start": 23.221,
+     "end": 23.301
+    },
+    {
+     "w": "top",
+     "start": 23.381,
+     "end": 23.621
+    },
+    {
+     "w": "of",
+     "start": 23.701,
+     "end": 23.781
+    },
+    {
+     "w": "arches",
+     "start": 23.861,
+     "end": 24.341
+    },
+    {
+     "w": "and",
+     "start": 24.581,
+     "end": 24.661
+    },
+    {
+     "w": "carry",
+     "start": 24.741,
+     "end": 24.981
+    },
+    {
+     "w": "the",
+     "start": 25.061,
+     "end": 25.141
+    },
+    {
+     "w": "channel",
+     "start": 25.221,
+     "end": 25.541
+    },
+    {
+     "w": "right",
+     "start": 25.781,
+     "end": 25.941
+    },
+    {
+     "w": "across",
+     "start": 26.021,
+     "end": 26.341
+    },
+    {
+     "w": "the",
+     "start": 26.381,
+     "end": 26.421
+    },
+    {
+     "w": "sky",
+     "start": 26.501,
+     "end": 26.901
+    }
+   ]
+  },
+  {
+   "id": "t_arches",
+   "text": "That's the water bridge.",
+   "start": 27.147,
+   "end": 28.438,
+   "words": [
+    {
+     "w": "that's",
+     "start": 27.147,
+     "end": 27.468
+    },
+    {
+     "w": "the",
+     "start": 27.508,
+     "end": 27.548
+    },
+    {
+     "w": "water",
+     "start": 27.628,
+     "end": 27.868
+    },
+    {
+     "w": "bridge",
+     "start": 27.948,
+     "end": 28.348
+    }
+   ],
+   "title": "water bridge"
+  },
+  {
+   "id": "mud",
+   "text": "But the water brings mud and sand with it, and the channel starts to clog.",
+   "start": 28.638,
+   "end": 33.095,
+   "words": [
+    {
+     "w": "but",
+     "start": 28.638,
+     "end": 28.722
+    },
+    {
+     "w": "the",
+     "start": 28.762,
+     "end": 28.802
+    },
+    {
+     "w": "water",
+     "start": 28.882,
+     "end": 29.202
+    },
+    {
+     "w": "brings",
+     "start": 29.362,
+     "end": 29.602
+    },
+    {
+     "w": "mud",
+     "start": 29.762,
+     "end": 30.082
+    },
+    {
+     "w": "and",
+     "start": 30.162,
+     "end": 30.242
+    },
+    {
+     "w": "sand",
+     "start": 30.402,
+     "end": 30.722
+    },
+    {
+     "w": "with",
+     "start": 30.802,
+     "end": 30.882
+    },
+    {
+     "w": "it",
+     "start": 30.962,
+     "end": 31.122
+    },
+    {
+     "w": "and",
+     "start": 31.402,
+     "end": 31.442
+    },
+    {
+     "w": "the",
+     "start": 31.522,
+     "end": 31.602
+    },
+    {
+     "w": "channel",
+     "start": 31.682,
+     "end": 32.002
+    },
+    {
+     "w": "starts",
+     "start": 32.082,
+     "end": 32.322
+    },
+    {
+     "w": "to",
+     "start": 32.402,
+     "end": 32.482
+    },
+    {
+     "w": "clog",
+     "start": 32.562,
+     "end": 32.962
+    }
+   ]
+  },
+  {
+   "id": "tank",
+   "text": "So you add tanks where the water slows down, the dirt sinks to the bottom, and clean water flows on.",
+   "start": 33.295,
+   "end": 39.375,
+   "words": [
+    {
+     "w": "so",
+     "start": 33.295,
+     "end": 33.468
+    },
+    {
+     "w": "you",
+     "start": 33.548,
+     "end": 33.628
+    },
+    {
+     "w": "add",
+     "start": 33.748,
+     "end": 33.868
+    },
+    {
+     "w": "tanks",
+     "start": 33.948,
+     "end": 34.348
+    },
+    {
+     "w": "where",
+     "start": 34.428,
+     "end": 34.508
+    },
+    {
+     "w": "the",
+     "start": 34.588,
+     "end": 34.668
+    },
+    {
+     "w": "water",
+     "start": 34.748,
+     "end": 34.988
+    },
+    {
+     "w": "slows",
+     "start": 35.068,
+     "end": 35.468
+    },
+    {
+     "w": "down",
+     "start": 35.668,
+     "end": 35.868
+    },
+    {
+     "w": "the",
+     "start": 36.188,
+     "end": 36.268
+    },
+    {
+     "w": "dirt",
+     "start": 36.308,
+     "end": 36.588
+    },
+    {
+     "w": "sinks",
+     "start": 36.668,
+     "end": 36.908
+    },
+    {
+     "w": "to",
+     "start": 36.988,
+     "end": 37.068
+    },
+    {
+     "w": "the",
+     "start": 37.108,
+     "end": 37.148
+    },
+    {
+     "w": "bottom",
+     "start": 37.228,
+     "end": 37.548
+    },
+    {
+     "w": "and",
+     "start": 37.868,
+     "end": 37.948
+    },
+    {
+     "w": "clean",
+     "start": 38.028,
+     "end": 38.348
+    },
+    {
+     "w": "water",
+     "start": 38.428,
+     "end": 38.668
+    },
+    {
+     "w": "flows",
+     "start": 38.748,
+     "end": 38.988
+    },
+    {
+     "w": "on",
+     "start": 39.068,
+     "end": 39.308
+    }
+   ]
+  },
+  {
+   "id": "t_tank",
+   "text": "That's the settling tank.",
+   "start": 39.575,
+   "end": 41.116,
+   "words": [
+    {
+     "w": "that's",
+     "start": 39.575,
+     "end": 39.933
+    },
+    {
+     "w": "the",
+     "start": 40.013,
+     "end": 40.093
+    },
+    {
+     "w": "settling",
+     "start": 40.173,
+     "end": 40.573
+    },
+    {
+     "w": "tank",
+     "start": 40.653,
+     "end": 40.973
+    }
+   ],
+   "title": "settling tank"
+  },
+  {
+   "id": "payoff",
+   "text": "Ancient Rome's aqueducts brought in about a million cubic metres of water a day. Some of them still work.",
+   "start": 41.316,
+   "end": 47.709,
+   "words": [
+    {
+     "w": "ancient",
+     "start": 41.316,
+     "end": 41.634
+    },
+    {
+     "w": "rome's",
+     "start": 41.714,
+     "end": 42.034
+    },
+    {
+     "w": "aqueducts",
+     "start": 42.114,
+     "end": 42.754
+    },
+    {
+     "w": "brought",
+     "start": 42.834,
+     "end": 42.994
+    },
+    {
+     "w": "in",
+     "start": 43.074,
+     "end": 43.154
+    },
+    {
+     "w": "about",
+     "start": 43.274,
+     "end": 43.394
+    },
+    {
+     "w": "a",
+     "start": 43.514,
+     "end": 43.634
+    },
+    {
+     "w": "million",
+     "start": 43.714,
+     "end": 44.034
+    },
+    {
+     "w": "cubic",
+     "start": 44.194,
+     "end": 44.514
+    },
+    {
+     "w": "metres",
+     "start": 44.594,
+     "end": 44.834
+    },
+    {
+     "w": "of",
+     "start": 44.914,
+     "end": 44.994
+    },
+    {
+     "w": "water",
+     "start": 45.074,
+     "end": 45.314
+    },
+    {
+     "w": "a",
+     "start": 45.474,
+     "end": 45.554
+    },
+    {
+     "w": "day",
+     "start": 45.714,
+     "end": 46.034
+    },
+    {
+     "w": "some",
+     "start": 46.514,
+     "end": 46.674
+    },
+    {
+     "w": "of",
+     "start": 46.714,
+     "end": 46.754
+    },
+    {
+     "w": "them",
+     "start": 46.834,
+     "end": 46.994
+    },
+    {
+     "w": "still",
+     "start": 47.114,
+     "end": 47.234
+    },
+    {
+     "w": "work",
+     "start": 47.314,
+     "end": 47.634
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That bridge isn't for people. It's a river on stilts.",
+   "start": 47.909,
+   "end": 51.441,
+   "words": [
+    {
+     "w": "that",
+     "start": 47.909,
+     "end": 48.134
+    },
+    {
+     "w": "bridge",
+     "start": 48.214,
+     "end": 48.534
+    },
+    {
+     "w": "isn't",
+     "start": 48.614,
+     "end": 48.814
+    },
+    {
+     "w": "for",
+     "start": 48.854,
+     "end": 49.014
+    },
+    {
+     "w": "people",
+     "start": 49.094,
+     "end": 49.494
+    },
+    {
+     "w": "it's",
+     "start": 49.894,
+     "end": 50.014
+    },
+    {
+     "w": "a",
+     "start": 50.054,
+     "end": 50.134
+    },
+    {
+     "w": "river",
+     "start": 50.214,
+     "end": 50.454
+    },
+    {
+     "w": "on",
+     "start": 50.534,
+     "end": 50.614
+    },
+    {
+     "w": "stilts",
+     "start": 50.774,
+     "end": 51.334
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 51.641,
+   "end": 52.736,
+   "words": [
+    {
+     "w": "and",
+     "start": 51.641,
+     "end": 51.833
+    },
+    {
+     "w": "that's",
+     "start": 51.953,
+     "end": 52.153
+    },
+    {
+     "w": "how",
+     "start": 52.353,
+     "end": 52.553
+    }
+   ]
+  }
+ ]
+}

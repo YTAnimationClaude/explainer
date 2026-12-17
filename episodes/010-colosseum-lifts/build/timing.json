@@ -1,0 +1,1004 @@
+{
+ "title": "The Colosseum's Secret Elevators",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 62.246,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you want to show a fight to a whole city, you already have an arena.",
+   "start": 0.05,
+   "end": 4.315,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.173
+    },
+    {
+     "w": "you",
+     "start": 0.213,
+     "end": 0.253
+    },
+    {
+     "w": "want",
+     "start": 0.333,
+     "end": 0.413
+    },
+    {
+     "w": "to",
+     "start": 0.493,
+     "end": 0.573
+    },
+    {
+     "w": "show",
+     "start": 0.653,
+     "end": 0.733
+    },
+    {
+     "w": "a",
+     "start": 0.853,
+     "end": 0.973
+    },
+    {
+     "w": "fight",
+     "start": 1.133,
+     "end": 1.293
+    },
+    {
+     "w": "to",
+     "start": 1.373,
+     "end": 1.453
+    },
+    {
+     "w": "a",
+     "start": 1.533,
+     "end": 1.613
+    },
+    {
+     "w": "whole",
+     "start": 1.693,
+     "end": 1.933
+    },
+    {
+     "w": "city",
+     "start": 2.093,
+     "end": 2.413
+    },
+    {
+     "w": "you",
+     "start": 2.813,
+     "end": 2.973
+    },
+    {
+     "w": "already",
+     "start": 3.053,
+     "end": 3.533
+    },
+    {
+     "w": "have",
+     "start": 3.613,
+     "end": 3.693
+    },
+    {
+     "w": "an",
+     "start": 3.733,
+     "end": 3.773
+    },
+    {
+     "w": "arena",
+     "start": 4.013,
+     "end": 4.253
+    }
+   ]
+  },
+  {
+   "id": "boring",
+   "text": "But a lion that just walks in through a gate is boring.",
+   "start": 4.515,
+   "end": 8.004,
+   "words": [
+    {
+     "w": "but",
+     "start": 4.515,
+     "end": 4.632
+    },
+    {
+     "w": "a",
+     "start": 4.672,
+     "end": 4.712
+    },
+    {
+     "w": "lion",
+     "start": 4.792,
+     "end": 5.112
+    },
+    {
+     "w": "that",
+     "start": 5.192,
+     "end": 5.272
+    },
+    {
+     "w": "just",
+     "start": 5.352,
+     "end": 5.512
+    },
+    {
+     "w": "walks",
+     "start": 5.672,
+     "end": 5.992
+    },
+    {
+     "w": "in",
+     "start": 6.072,
+     "end": 6.152
+    },
+    {
+     "w": "through",
+     "start": 6.232,
+     "end": 6.392
+    },
+    {
+     "w": "a",
+     "start": 6.432,
+     "end": 6.472
+    },
+    {
+     "w": "gate",
+     "start": 6.632,
+     "end": 6.952
+    },
+    {
+     "w": "is",
+     "start": 7.072,
+     "end": 7.192
+    },
+    {
+     "w": "boring",
+     "start": 7.352,
+     "end": 7.912
+    }
+   ]
+  },
+  {
+   "id": "under",
+   "text": "So you dig a whole world under the floor: tunnels, cages, and rooms full of animals, hidden in the dark.",
+   "start": 8.204,
+   "end": 15.63,
+   "words": [
+    {
+     "w": "so",
+     "start": 8.204,
+     "end": 8.347
+    },
+    {
+     "w": "you",
+     "start": 8.427,
+     "end": 8.507
+    },
+    {
+     "w": "dig",
+     "start": 8.587,
+     "end": 8.667
+    },
+    {
+     "w": "a",
+     "start": 8.787,
+     "end": 8.907
+    },
+    {
+     "w": "whole",
+     "start": 9.107,
+     "end": 9.307
+    },
+    {
+     "w": "world",
+     "start": 9.387,
+     "end": 9.787
+    },
+    {
+     "w": "under",
+     "start": 9.907,
+     "end": 10.027
+    },
+    {
+     "w": "the",
+     "start": 10.107,
+     "end": 10.187
+    },
+    {
+     "w": "floor",
+     "start": 10.387,
+     "end": 10.587
+    },
+    {
+     "w": "tunnels",
+     "start": 11.027,
+     "end": 11.547
+    },
+    {
+     "w": "cages",
+     "start": 11.747,
+     "end": 12.267
+    },
+    {
+     "w": "and",
+     "start": 12.547,
+     "end": 12.587
+    },
+    {
+     "w": "rooms",
+     "start": 12.747,
+     "end": 13.147
+    },
+    {
+     "w": "full",
+     "start": 13.387,
+     "end": 13.547
+    },
+    {
+     "w": "of",
+     "start": 13.627,
+     "end": 13.707
+    },
+    {
+     "w": "animals",
+     "start": 13.987,
+     "end": 14.267
+    },
+    {
+     "w": "hidden",
+     "start": 14.667,
+     "end": 14.907
+    },
+    {
+     "w": "in",
+     "start": 14.987,
+     "end": 15.067
+    },
+    {
+     "w": "the",
+     "start": 15.12,
+     "end": 15.174
+    },
+    {
+     "w": "dark",
+     "start": 15.227,
+     "end": 15.547
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "text": "Then you build wooden elevators. Men push giant wheels, ropes pull the cage up, and a trapdoor opens in the sand.",
+   "start": 15.83,
+   "end": 23.971,
+   "words": [
+    {
+     "w": "then",
+     "start": 15.83,
+     "end": 16.134
+    },
+    {
+     "w": "you",
+     "start": 16.374,
+     "end": 16.454
+    },
+    {
+     "w": "build",
+     "start": 16.534,
+     "end": 16.774
+    },
+    {
+     "w": "wooden",
+     "start": 16.934,
+     "end": 17.174
+    },
+    {
+     "w": "elevators",
+     "start": 17.334,
+     "end": 17.974
+    },
+    {
+     "w": "men",
+     "start": 18.454,
+     "end": 18.774
+    },
+    {
+     "w": "push",
+     "start": 18.894,
+     "end": 19.014
+    },
+    {
+     "w": "giant",
+     "start": 19.174,
+     "end": 19.494
+    },
+    {
+     "w": "wheels",
+     "start": 19.654,
+     "end": 20.054
+    },
+    {
+     "w": "ropes",
+     "start": 20.374,
+     "end": 20.694
+    },
+    {
+     "w": "pull",
+     "start": 20.774,
+     "end": 20.934
+    },
+    {
+     "w": "the",
+     "start": 20.974,
+     "end": 21.014
+    },
+    {
+     "w": "cage",
+     "start": 21.094,
+     "end": 21.334
+    },
+    {
+     "w": "up",
+     "start": 21.414,
+     "end": 21.654
+    },
+    {
+     "w": "and",
+     "start": 21.934,
+     "end": 21.974
+    },
+    {
+     "w": "a",
+     "start": 22.054,
+     "end": 22.134
+    },
+    {
+     "w": "trapdoor",
+     "start": 22.214,
+     "end": 22.854
+    },
+    {
+     "w": "opens",
+     "start": 23.054,
+     "end": 23.254
+    },
+    {
+     "w": "in",
+     "start": 23.294,
+     "end": 23.334
+    },
+    {
+     "w": "the",
+     "start": 23.374,
+     "end": 23.414
+    },
+    {
+     "w": "sand",
+     "start": 23.494,
+     "end": 23.894
+    }
+   ]
+  },
+  {
+   "id": "t_lift",
+   "text": "That's the surprise lift.",
+   "start": 24.171,
+   "end": 25.652,
+   "words": [
+    {
+     "w": "that's",
+     "start": 24.171,
+     "end": 24.479
+    },
+    {
+     "w": "the",
+     "start": 24.519,
+     "end": 24.559
+    },
+    {
+     "w": "surprise",
+     "start": 24.639,
+     "end": 25.119
+    },
+    {
+     "w": "lift",
+     "start": 25.199,
+     "end": 25.599
+    }
+   ],
+   "title": "surprise lift"
+  },
+  {
+   "id": "sun",
+   "text": "But fifty thousand people sitting in the Roman sun start to bake.",
+   "start": 25.852,
+   "end": 30.546,
+   "words": [
+    {
+     "w": "but",
+     "start": 25.852,
+     "end": 25.944
+    },
+    {
+     "w": "fifty",
+     "start": 26.104,
+     "end": 26.424
+    },
+    {
+     "w": "thousand",
+     "start": 26.664,
+     "end": 27.064
+    },
+    {
+     "w": "people",
+     "start": 27.224,
+     "end": 27.624
+    },
+    {
+     "w": "sitting",
+     "start": 27.784,
+     "end": 28.024
+    },
+    {
+     "w": "in",
+     "start": 28.064,
+     "end": 28.104
+    },
+    {
+     "w": "the",
+     "start": 28.184,
+     "end": 28.264
+    },
+    {
+     "w": "roman",
+     "start": 28.344,
+     "end": 28.664
+    },
+    {
+     "w": "sun",
+     "start": 28.824,
+     "end": 29.144
+    },
+    {
+     "w": "start",
+     "start": 29.384,
+     "end": 29.624
+    },
+    {
+     "w": "to",
+     "start": 29.704,
+     "end": 29.784
+    },
+    {
+     "w": "bake",
+     "start": 30.024,
+     "end": 30.424
+    }
+   ]
+  },
+  {
+   "id": "roof",
+   "text": "So sailors climb to the top and pull a giant cloth roof across the sky, on ropes and wooden poles.",
+   "start": 30.746,
+   "end": 37.544,
+   "words": [
+    {
+     "w": "so",
+     "start": 30.746,
+     "end": 30.896
+    },
+    {
+     "w": "sailors",
+     "start": 30.976,
+     "end": 31.376
+    },
+    {
+     "w": "climb",
+     "start": 31.456,
+     "end": 31.776
+    },
+    {
+     "w": "to",
+     "start": 31.816,
+     "end": 31.856
+    },
+    {
+     "w": "the",
+     "start": 31.936,
+     "end": 32.016
+    },
+    {
+     "w": "top",
+     "start": 32.096,
+     "end": 32.416
+    },
+    {
+     "w": "and",
+     "start": 32.496,
+     "end": 32.656
+    },
+    {
+     "w": "pull",
+     "start": 32.736,
+     "end": 32.816
+    },
+    {
+     "w": "a",
+     "start": 32.896,
+     "end": 32.976
+    },
+    {
+     "w": "giant",
+     "start": 33.136,
+     "end": 33.536
+    },
+    {
+     "w": "cloth",
+     "start": 33.616,
+     "end": 34.016
+    },
+    {
+     "w": "roof",
+     "start": 34.176,
+     "end": 34.496
+    },
+    {
+     "w": "across",
+     "start": 34.576,
+     "end": 34.896
+    },
+    {
+     "w": "the",
+     "start": 34.936,
+     "end": 34.976
+    },
+    {
+     "w": "sky",
+     "start": 35.056,
+     "end": 35.456
+    },
+    {
+     "w": "on",
+     "start": 35.776,
+     "end": 35.936
+    },
+    {
+     "w": "ropes",
+     "start": 36.016,
+     "end": 36.416
+    },
+    {
+     "w": "and",
+     "start": 36.496,
+     "end": 36.576
+    },
+    {
+     "w": "wooden",
+     "start": 36.656,
+     "end": 36.896
+    },
+    {
+     "w": "poles",
+     "start": 36.976,
+     "end": 37.456
+    }
+   ]
+  },
+  {
+   "id": "t_roof",
+   "text": "That's the sky sail.",
+   "start": 37.744,
+   "end": 39.032,
+   "words": [
+    {
+     "w": "that's",
+     "start": 37.744,
+     "end": 38.09
+    },
+    {
+     "w": "the",
+     "start": 38.13,
+     "end": 38.17
+    },
+    {
+     "w": "sky",
+     "start": 38.25,
+     "end": 38.57
+    },
+    {
+     "w": "sail",
+     "start": 38.65,
+     "end": 38.97
+    }
+   ],
+   "title": "sky sail"
+  },
+  {
+   "id": "exit",
+   "text": "But fifty thousand people can't all squeeze out through one door.",
+   "start": 39.232,
+   "end": 42.925,
+   "words": [
+    {
+     "w": "but",
+     "start": 39.232,
+     "end": 39.326
+    },
+    {
+     "w": "fifty",
+     "start": 39.486,
+     "end": 39.726
+    },
+    {
+     "w": "thousand",
+     "start": 39.886,
+     "end": 40.126
+    },
+    {
+     "w": "people",
+     "start": 40.286,
+     "end": 40.606
+    },
+    {
+     "w": "can't",
+     "start": 40.686,
+     "end": 41.006
+    },
+    {
+     "w": "all",
+     "start": 41.086,
+     "end": 41.246
+    },
+    {
+     "w": "squeeze",
+     "start": 41.326,
+     "end": 41.646
+    },
+    {
+     "w": "out",
+     "start": 41.726,
+     "end": 41.886
+    },
+    {
+     "w": "through",
+     "start": 42.006,
+     "end": 42.126
+    },
+    {
+     "w": "one",
+     "start": 42.246,
+     "end": 42.366
+    },
+    {
+     "w": "door",
+     "start": 42.446,
+     "end": 42.846
+    }
+   ]
+  },
+  {
+   "id": "doors",
+   "text": "So you build eighty arches all the way around, and every ticket has a number that tells you which one is yours.",
+   "start": 43.125,
+   "end": 49.181,
+   "words": [
+    {
+     "w": "so",
+     "start": 43.125,
+     "end": 43.265
+    },
+    {
+     "w": "you",
+     "start": 43.345,
+     "end": 43.425
+    },
+    {
+     "w": "build",
+     "start": 43.585,
+     "end": 43.745
+    },
+    {
+     "w": "eighty",
+     "start": 43.825,
+     "end": 44.065
+    },
+    {
+     "w": "arches",
+     "start": 44.145,
+     "end": 44.705
+    },
+    {
+     "w": "all",
+     "start": 44.825,
+     "end": 44.945
+    },
+    {
+     "w": "the",
+     "start": 44.985,
+     "end": 45.025
+    },
+    {
+     "w": "way",
+     "start": 45.105,
+     "end": 45.185
+    },
+    {
+     "w": "around",
+     "start": 45.425,
+     "end": 45.665
+    },
+    {
+     "w": "and",
+     "start": 45.945,
+     "end": 46.065
+    },
+    {
+     "w": "every",
+     "start": 46.145,
+     "end": 46.385
+    },
+    {
+     "w": "ticket",
+     "start": 46.465,
+     "end": 46.785
+    },
+    {
+     "w": "has",
+     "start": 46.865,
+     "end": 46.945
+    },
+    {
+     "w": "a",
+     "start": 47.025,
+     "end": 47.105
+    },
+    {
+     "w": "number",
+     "start": 47.265,
+     "end": 47.425
+    },
+    {
+     "w": "that",
+     "start": 47.505,
+     "end": 47.665
+    },
+    {
+     "w": "tells",
+     "start": 47.745,
+     "end": 47.905
+    },
+    {
+     "w": "you",
+     "start": 47.985,
+     "end": 48.065
+    },
+    {
+     "w": "which",
+     "start": 48.185,
+     "end": 48.305
+    },
+    {
+     "w": "one",
+     "start": 48.385,
+     "end": 48.465
+    },
+    {
+     "w": "is",
+     "start": 48.545,
+     "end": 48.625
+    },
+    {
+     "w": "yours",
+     "start": 48.705,
+     "end": 49.105
+    }
+   ]
+  },
+  {
+   "id": "t_doors",
+   "text": "That's the numbered door.",
+   "start": 49.381,
+   "end": 50.81,
+   "words": [
+    {
+     "w": "that's",
+     "start": 49.381,
+     "end": 49.671
+    },
+    {
+     "w": "the",
+     "start": 49.751,
+     "end": 49.831
+    },
+    {
+     "w": "numbered",
+     "start": 49.911,
+     "end": 50.311
+    },
+    {
+     "w": "door",
+     "start": 50.391,
+     "end": 50.711
+    }
+   ],
+   "title": "numbered door"
+  },
+  {
+   "id": "payoff",
+   "text": "People say the whole crowd could get out in about fifteen minutes. Faster than many stadiums today.",
+   "start": 51.01,
+   "end": 56.381,
+   "words": [
+    {
+     "w": "people",
+     "start": 51.01,
+     "end": 51.221
+    },
+    {
+     "w": "say",
+     "start": 51.301,
+     "end": 51.461
+    },
+    {
+     "w": "the",
+     "start": 51.541,
+     "end": 51.621
+    },
+    {
+     "w": "whole",
+     "start": 51.701,
+     "end": 51.861
+    },
+    {
+     "w": "crowd",
+     "start": 52.021,
+     "end": 52.341
+    },
+    {
+     "w": "could",
+     "start": 52.421,
+     "end": 52.501
+    },
+    {
+     "w": "get",
+     "start": 52.581,
+     "end": 52.661
+    },
+    {
+     "w": "out",
+     "start": 52.741,
+     "end": 52.821
+    },
+    {
+     "w": "in",
+     "start": 52.861,
+     "end": 52.901
+    },
+    {
+     "w": "about",
+     "start": 52.981,
+     "end": 53.221
+    },
+    {
+     "w": "fifteen",
+     "start": 53.381,
+     "end": 53.701
+    },
+    {
+     "w": "minutes",
+     "start": 53.861,
+     "end": 54.261
+    },
+    {
+     "w": "faster",
+     "start": 54.661,
+     "end": 54.981
+    },
+    {
+     "w": "than",
+     "start": 55.061,
+     "end": 55.141
+    },
+    {
+     "w": "many",
+     "start": 55.221,
+     "end": 55.381
+    },
+    {
+     "w": "stadiums",
+     "start": 55.461,
+     "end": 55.901
+    },
+    {
+     "w": "today",
+     "start": 55.941,
+     "end": 56.261
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That Colosseum isn't a stadium. It's a giant stage machine.",
+   "start": 56.581,
+   "end": 60.839,
+   "words": [
+    {
+     "w": "that",
+     "start": 56.581,
+     "end": 56.77
+    },
+    {
+     "w": "colosseum",
+     "start": 56.85,
+     "end": 57.49
+    },
+    {
+     "w": "isn't",
+     "start": 57.65,
+     "end": 57.81
+    },
+    {
+     "w": "a",
+     "start": 57.89,
+     "end": 57.97
+    },
+    {
+     "w": "stadium",
+     "start": 58.05,
+     "end": 58.61
+    },
+    {
+     "w": "it's",
+     "start": 59.01,
+     "end": 59.13
+    },
+    {
+     "w": "a",
+     "start": 59.17,
+     "end": 59.29
+    },
+    {
+     "w": "giant",
+     "start": 59.41,
+     "end": 59.73
+    },
+    {
+     "w": "stage",
+     "start": 59.89,
+     "end": 60.29
+    },
+    {
+     "w": "machine",
+     "start": 60.37,
+     "end": 60.839
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 61.039,
+   "end": 62.046,
+   "words": [
+    {
+     "w": "and",
+     "start": 61.039,
+     "end": 61.217
+    },
+    {
+     "w": "that's",
+     "start": 61.337,
+     "end": 61.537
+    },
+    {
+     "w": "how",
+     "start": 61.737,
+     "end": 61.937
+    }
+   ]
+  }
+ ]
+}

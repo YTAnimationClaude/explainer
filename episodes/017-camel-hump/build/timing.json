@@ -1,0 +1,866 @@
+{
+ "title": "The Camel's Hump Isn't Water",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 52.289,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you live in the desert, you already have plenty of sand, and no water.",
+   "start": 0.05,
+   "end": 5.015,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.192
+    },
+    {
+     "w": "you",
+     "start": 0.232,
+     "end": 0.272
+    },
+    {
+     "w": "live",
+     "start": 0.352,
+     "end": 0.432
+    },
+    {
+     "w": "in",
+     "start": 0.512,
+     "end": 0.552
+    },
+    {
+     "w": "the",
+     "start": 0.592,
+     "end": 0.672
+    },
+    {
+     "w": "desert",
+     "start": 0.752,
+     "end": 1.232
+    },
+    {
+     "w": "you",
+     "start": 1.552,
+     "end": 1.632
+    },
+    {
+     "w": "already",
+     "start": 1.832,
+     "end": 2.032
+    },
+    {
+     "w": "have",
+     "start": 2.152,
+     "end": 2.272
+    },
+    {
+     "w": "plenty",
+     "start": 2.352,
+     "end": 2.752
+    },
+    {
+     "w": "of",
+     "start": 2.792,
+     "end": 2.832
+    },
+    {
+     "w": "sand",
+     "start": 2.912,
+     "end": 3.312
+    },
+    {
+     "w": "and",
+     "start": 3.712,
+     "end": 4.032
+    },
+    {
+     "w": "no",
+     "start": 4.272,
+     "end": 4.432
+    },
+    {
+     "w": "water",
+     "start": 4.512,
+     "end": 4.912
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "text": "But you need energy for long walks with nothing to eat.",
+   "start": 5.215,
+   "end": 8.527,
+   "words": [
+    {
+     "w": "but",
+     "start": 5.215,
+     "end": 5.307
+    },
+    {
+     "w": "you",
+     "start": 5.387,
+     "end": 5.467
+    },
+    {
+     "w": "need",
+     "start": 5.627,
+     "end": 5.787
+    },
+    {
+     "w": "energy",
+     "start": 6.027,
+     "end": 6.267
+    },
+    {
+     "w": "for",
+     "start": 6.347,
+     "end": 6.427
+    },
+    {
+     "w": "long",
+     "start": 6.507,
+     "end": 6.747
+    },
+    {
+     "w": "walks",
+     "start": 6.827,
+     "end": 7.227
+    },
+    {
+     "w": "with",
+     "start": 7.347,
+     "end": 7.467
+    },
+    {
+     "w": "nothing",
+     "start": 7.547,
+     "end": 7.867
+    },
+    {
+     "w": "to",
+     "start": 7.947,
+     "end": 8.027
+    },
+    {
+     "w": "eat",
+     "start": 8.107,
+     "end": 8.427
+    }
+   ]
+  },
+  {
+   "id": "fat",
+   "text": "So you store fat in a hump on your back. Not water. Fat. When food runs out, you burn it, and the hump gets floppy.",
+   "start": 8.727,
+   "end": 17.14,
+   "words": [
+    {
+     "w": "so",
+     "start": 8.727,
+     "end": 8.861
+    },
+    {
+     "w": "you",
+     "start": 8.921,
+     "end": 9.054
+    },
+    {
+     "w": "store",
+     "start": 9.081,
+     "end": 9.369
+    },
+    {
+     "w": "fat",
+     "start": 9.401,
+     "end": 9.881
+    },
+    {
+     "w": "in",
+     "start": 9.961,
+     "end": 10.041
+    },
+    {
+     "w": "a",
+     "start": 10.121,
+     "end": 10.201
+    },
+    {
+     "w": "hump",
+     "start": 10.281,
+     "end": 10.601
+    },
+    {
+     "w": "on",
+     "start": 10.681,
+     "end": 10.761
+    },
+    {
+     "w": "your",
+     "start": 10.881,
+     "end": 11.001
+    },
+    {
+     "w": "back",
+     "start": 11.201,
+     "end": 11.401
+    },
+    {
+     "w": "not",
+     "start": 11.801,
+     "end": 11.961
+    },
+    {
+     "w": "water",
+     "start": 12.041,
+     "end": 12.361
+    },
+    {
+     "w": "fat",
+     "start": 12.841,
+     "end": 13.241
+    },
+    {
+     "w": "when",
+     "start": 13.721,
+     "end": 13.881
+    },
+    {
+     "w": "food",
+     "start": 13.961,
+     "end": 14.121
+    },
+    {
+     "w": "runs",
+     "start": 14.201,
+     "end": 14.441
+    },
+    {
+     "w": "out",
+     "start": 14.521,
+     "end": 14.681
+    },
+    {
+     "w": "you",
+     "start": 14.921,
+     "end": 15.081
+    },
+    {
+     "w": "burn",
+     "start": 15.201,
+     "end": 15.321
+    },
+    {
+     "w": "it",
+     "start": 15.401,
+     "end": 15.481
+    },
+    {
+     "w": "and",
+     "start": 15.761,
+     "end": 15.801
+    },
+    {
+     "w": "the",
+     "start": 15.881,
+     "end": 15.921
+    },
+    {
+     "w": "hump",
+     "start": 15.961,
+     "end": 16.281
+    },
+    {
+     "w": "gets",
+     "start": 16.361,
+     "end": 16.601
+    },
+    {
+     "w": "floppy",
+     "start": 16.681,
+     "end": 17.081
+    }
+   ]
+  },
+  {
+   "id": "t_fat",
+   "text": "That's the packed lunch.",
+   "start": 17.34,
+   "end": 18.668,
+   "words": [
+    {
+     "w": "that's",
+     "start": 17.34,
+     "end": 17.68
+    },
+    {
+     "w": "the",
+     "start": 17.72,
+     "end": 17.76
+    },
+    {
+     "w": "packed",
+     "start": 17.84,
+     "end": 18.08
+    },
+    {
+     "w": "lunch",
+     "start": 18.16,
+     "end": 18.56
+    }
+   ],
+   "title": "packed lunch"
+  },
+  {
+   "id": "breath",
+   "text": "But every time you breathe out, you lose a little water.",
+   "start": 18.868,
+   "end": 22.323,
+   "words": [
+    {
+     "w": "but",
+     "start": 18.868,
+     "end": 18.966
+    },
+    {
+     "w": "every",
+     "start": 19.046,
+     "end": 19.286
+    },
+    {
+     "w": "time",
+     "start": 19.366,
+     "end": 19.606
+    },
+    {
+     "w": "you",
+     "start": 19.686,
+     "end": 19.766
+    },
+    {
+     "w": "breathe",
+     "start": 19.806,
+     "end": 20.006
+    },
+    {
+     "w": "out",
+     "start": 20.166,
+     "end": 20.566
+    },
+    {
+     "w": "you",
+     "start": 20.966,
+     "end": 21.126
+    },
+    {
+     "w": "lose",
+     "start": 21.206,
+     "end": 21.446
+    },
+    {
+     "w": "a",
+     "start": 21.499,
+     "end": 21.553
+    },
+    {
+     "w": "little",
+     "start": 21.606,
+     "end": 21.766
+    },
+    {
+     "w": "water",
+     "start": 21.846,
+     "end": 22.246
+    }
+   ]
+  },
+  {
+   "id": "nose",
+   "text": "So your nose is a maze. It cools your breath and catches the water before it can escape.",
+   "start": 22.523,
+   "end": 28.316,
+   "words": [
+    {
+     "w": "so",
+     "start": 22.523,
+     "end": 22.691
+    },
+    {
+     "w": "your",
+     "start": 22.751,
+     "end": 23.111
+    },
+    {
+     "w": "nose",
+     "start": 23.151,
+     "end": 23.524
+    },
+    {
+     "w": "is",
+     "start": 23.631,
+     "end": 23.871
+    },
+    {
+     "w": "a",
+     "start": 23.911,
+     "end": 23.951
+    },
+    {
+     "w": "maze",
+     "start": 24.031,
+     "end": 24.591
+    },
+    {
+     "w": "it",
+     "start": 24.991,
+     "end": 25.071
+    },
+    {
+     "w": "cools",
+     "start": 25.151,
+     "end": 25.391
+    },
+    {
+     "w": "your",
+     "start": 25.471,
+     "end": 25.551
+    },
+    {
+     "w": "breath",
+     "start": 25.631,
+     "end": 26.031
+    },
+    {
+     "w": "and",
+     "start": 26.151,
+     "end": 26.271
+    },
+    {
+     "w": "catches",
+     "start": 26.391,
+     "end": 26.671
+    },
+    {
+     "w": "the",
+     "start": 26.751,
+     "end": 26.831
+    },
+    {
+     "w": "water",
+     "start": 26.991,
+     "end": 27.151
+    },
+    {
+     "w": "before",
+     "start": 27.231,
+     "end": 27.471
+    },
+    {
+     "w": "it",
+     "start": 27.551,
+     "end": 27.631
+    },
+    {
+     "w": "can",
+     "start": 27.671,
+     "end": 27.711
+    },
+    {
+     "w": "escape",
+     "start": 27.791,
+     "end": 28.271
+    }
+   ]
+  },
+  {
+   "id": "t_nose",
+   "text": "That's the water trap.",
+   "start": 28.516,
+   "end": 29.869,
+   "words": [
+    {
+     "w": "that's",
+     "start": 28.516,
+     "end": 28.867
+    },
+    {
+     "w": "the",
+     "start": 28.907,
+     "end": 28.947
+    },
+    {
+     "w": "water",
+     "start": 29.107,
+     "end": 29.347
+    },
+    {
+     "w": "trap",
+     "start": 29.427,
+     "end": 29.827
+    }
+   ],
+   "title": "water trap"
+  },
+  {
+   "id": "sand",
+   "text": "But the wind blows sand in your face all day.",
+   "start": 30.069,
+   "end": 33.186,
+   "words": [
+    {
+     "w": "but",
+     "start": 30.069,
+     "end": 30.141
+    },
+    {
+     "w": "the",
+     "start": 30.221,
+     "end": 30.301
+    },
+    {
+     "w": "wind",
+     "start": 30.381,
+     "end": 30.621
+    },
+    {
+     "w": "blows",
+     "start": 30.701,
+     "end": 31.021
+    },
+    {
+     "w": "sand",
+     "start": 31.101,
+     "end": 31.421
+    },
+    {
+     "w": "in",
+     "start": 31.461,
+     "end": 31.501
+    },
+    {
+     "w": "your",
+     "start": 31.581,
+     "end": 31.741
+    },
+    {
+     "w": "face",
+     "start": 31.821,
+     "end": 32.141
+    },
+    {
+     "w": "all",
+     "start": 32.301,
+     "end": 32.541
+    },
+    {
+     "w": "day",
+     "start": 32.701,
+     "end": 33.101
+    }
+   ]
+  },
+  {
+   "id": "lids",
+   "text": "So you grow two rows of long eyelashes, a see-through third eyelid, and nostrils you can close.",
+   "start": 33.386,
+   "end": 39.401,
+   "words": [
+    {
+     "w": "so",
+     "start": 33.386,
+     "end": 33.526
+    },
+    {
+     "w": "you",
+     "start": 33.606,
+     "end": 33.686
+    },
+    {
+     "w": "grow",
+     "start": 33.806,
+     "end": 33.926
+    },
+    {
+     "w": "two",
+     "start": 34.086,
+     "end": 34.246
+    },
+    {
+     "w": "rows",
+     "start": 34.326,
+     "end": 34.566
+    },
+    {
+     "w": "of",
+     "start": 34.646,
+     "end": 34.726
+    },
+    {
+     "w": "long",
+     "start": 34.806,
+     "end": 35.046
+    },
+    {
+     "w": "eyelashes",
+     "start": 35.126,
+     "end": 35.846
+    },
+    {
+     "w": "a",
+     "start": 36.086,
+     "end": 36.166
+    },
+    {
+     "w": "see-through",
+     "start": 36.246,
+     "end": 36.726
+    },
+    {
+     "w": "third",
+     "start": 36.886,
+     "end": 37.126
+    },
+    {
+     "w": "eyelid",
+     "start": 37.206,
+     "end": 37.606
+    },
+    {
+     "w": "and",
+     "start": 37.846,
+     "end": 37.926
+    },
+    {
+     "w": "nostrils",
+     "start": 38.006,
+     "end": 38.486
+    },
+    {
+     "w": "you",
+     "start": 38.526,
+     "end": 38.566
+    },
+    {
+     "w": "can",
+     "start": 38.646,
+     "end": 38.726
+    },
+    {
+     "w": "close",
+     "start": 38.806,
+     "end": 39.286
+    }
+   ]
+  },
+  {
+   "id": "t_lids",
+   "text": "That's the sand shield.",
+   "start": 39.601,
+   "end": 40.949,
+   "words": [
+    {
+     "w": "that's",
+     "start": 39.601,
+     "end": 39.924
+    },
+    {
+     "w": "the",
+     "start": 39.964,
+     "end": 40.004
+    },
+    {
+     "w": "sand",
+     "start": 40.084,
+     "end": 40.404
+    },
+    {
+     "w": "shield",
+     "start": 40.484,
+     "end": 40.884
+    }
+   ],
+   "title": "sand shield"
+  },
+  {
+   "id": "payoff",
+   "text": "And when a thirsty camel finally finds water, it can drink about a hundred litres in ten minutes.",
+   "start": 41.148,
+   "end": 47.307,
+   "words": [
+    {
+     "w": "and",
+     "start": 41.148,
+     "end": 41.234
+    },
+    {
+     "w": "when",
+     "start": 41.274,
+     "end": 41.314
+    },
+    {
+     "w": "a",
+     "start": 41.394,
+     "end": 41.474
+    },
+    {
+     "w": "thirsty",
+     "start": 41.554,
+     "end": 41.954
+    },
+    {
+     "w": "camel",
+     "start": 42.034,
+     "end": 42.434
+    },
+    {
+     "w": "finally",
+     "start": 42.594,
+     "end": 42.994
+    },
+    {
+     "w": "finds",
+     "start": 43.074,
+     "end": 43.394
+    },
+    {
+     "w": "water",
+     "start": 43.474,
+     "end": 43.794
+    },
+    {
+     "w": "it",
+     "start": 44.194,
+     "end": 44.274
+    },
+    {
+     "w": "can",
+     "start": 44.354,
+     "end": 44.434
+    },
+    {
+     "w": "drink",
+     "start": 44.514,
+     "end": 44.674
+    },
+    {
+     "w": "about",
+     "start": 44.754,
+     "end": 44.914
+    },
+    {
+     "w": "a",
+     "start": 44.994,
+     "end": 45.074
+    },
+    {
+     "w": "hundred",
+     "start": 45.154,
+     "end": 45.474
+    },
+    {
+     "w": "litres",
+     "start": 45.634,
+     "end": 46.034
+    },
+    {
+     "w": "in",
+     "start": 46.114,
+     "end": 46.354
+    },
+    {
+     "w": "ten",
+     "start": 46.514,
+     "end": 46.674
+    },
+    {
+     "w": "minutes",
+     "start": 46.754,
+     "end": 47.154
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That hump isn't a water tank. It's a packed lunch.",
+   "start": 47.507,
+   "end": 50.85,
+   "words": [
+    {
+     "w": "that",
+     "start": 47.507,
+     "end": 47.722
+    },
+    {
+     "w": "hump",
+     "start": 47.882,
+     "end": 48.202
+    },
+    {
+     "w": "isn't",
+     "start": 48.282,
+     "end": 48.482
+    },
+    {
+     "w": "a",
+     "start": 48.522,
+     "end": 48.602
+    },
+    {
+     "w": "water",
+     "start": 48.682,
+     "end": 48.922
+    },
+    {
+     "w": "tank",
+     "start": 49.002,
+     "end": 49.322
+    },
+    {
+     "w": "it's",
+     "start": 49.722,
+     "end": 49.842
+    },
+    {
+     "w": "a",
+     "start": 49.882,
+     "end": 49.962
+    },
+    {
+     "w": "packed",
+     "start": 50.122,
+     "end": 50.282
+    },
+    {
+     "w": "lunch",
+     "start": 50.362,
+     "end": 50.762
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 51.05,
+   "end": 52.089,
+   "words": [
+    {
+     "w": "and",
+     "start": 51.05,
+     "end": 51.226
+    },
+    {
+     "w": "that's",
+     "start": 51.346,
+     "end": 51.546
+    },
+    {
+     "w": "how",
+     "start": 51.746,
+     "end": 51.946
+    }
+   ]
+  }
+ ]
+}

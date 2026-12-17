@@ -1,0 +1,72 @@
+{
+  "title": "The Well With 3,500 Steps",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you live in the desert in India, you already have a hole in the ground with water at the bottom."
+    },
+    {
+      "id": "drop",
+      "text": "But in the dry season the water sinks deeper and deeper, and your rope gets too short."
+    },
+    {
+      "id": "steps",
+      "text": "So you dig the hole wider, and line its walls with stairs, all the way down, so you can walk to the water wherever it is."
+    },
+    {
+      "id": "t_steps",
+      "text": "That's the staircase well.",
+      "title": "staircase well"
+    },
+    {
+      "id": "crowd",
+      "text": "But the whole village needs water at the same time."
+    },
+    {
+      "id": "zigzag",
+      "text": "So you build thousands of steps in a zigzag pattern on three sides, so hundreds of people can go up and down at once."
+    },
+    {
+      "id": "t_zigzag",
+      "text": "That's the zigzag.",
+      "title": "zigzag"
+    },
+    {
+      "id": "heat",
+      "text": "But up top it's forty-five degrees in the sun."
+    },
+    {
+      "id": "cool",
+      "text": "So you go deep. Down at the bottom, the stone is shaded and the water cools the air, and it's several degrees cooler."
+    },
+    {
+      "id": "t_cool",
+      "text": "That's the cool room.",
+      "title": "cool room"
+    },
+    {
+      "id": "payoff",
+      "text": "One stepwell, Chand Baori, has about thirty-five hundred steps, thirteen floors deep, and it's more than a thousand years old."
+    },
+    {
+      "id": "reframe",
+      "text": "That hole isn't a well. It's an upside-down palace."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}

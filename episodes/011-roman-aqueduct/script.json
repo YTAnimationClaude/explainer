@@ -1,0 +1,72 @@
+{
+  "title": "A River on Stilts",
+  "voice": {
+    "engine": "kokoro",
+    "name": "am_michael",
+    "speed": 0.9,
+    "gap": 0.2
+  },
+  "voice_paid": {
+    "engine": "elevenlabs",
+    "name": "Jarnathan",
+    "model": "eleven_v4",
+    "gap": 0.2
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "If you want fresh water in your city, you already have a spring up in the hills."
+    },
+    {
+      "id": "pumps",
+      "text": "But there are no pumps, and water only flows downhill."
+    },
+    {
+      "id": "slope",
+      "text": "So you build a stone channel that slopes down just a little, a few centimetres every hundred metres, for kilometres and kilometres."
+    },
+    {
+      "id": "t_slope",
+      "text": "That's the gentle slope.",
+      "title": "gentle slope"
+    },
+    {
+      "id": "valley",
+      "text": "But then a deep valley gets in the way."
+    },
+    {
+      "id": "arches",
+      "text": "So you stack arches on top of arches, and carry the channel right across the sky."
+    },
+    {
+      "id": "t_arches",
+      "text": "That's the water bridge.",
+      "title": "water bridge"
+    },
+    {
+      "id": "mud",
+      "text": "But the water brings mud and sand with it, and the channel starts to clog."
+    },
+    {
+      "id": "tank",
+      "text": "So you add tanks where the water slows down, the dirt sinks to the bottom, and clean water flows on."
+    },
+    {
+      "id": "t_tank",
+      "text": "That's the settling tank.",
+      "title": "settling tank"
+    },
+    {
+      "id": "payoff",
+      "text": "Ancient Rome's aqueducts brought in about a million cubic metres of water a day. Some of them still work."
+    },
+    {
+      "id": "reframe",
+      "text": "That bridge isn't for people. It's a river on stilts."
+    },
+    {
+      "id": "loop",
+      "text": "And that's how,"
+    }
+  ]
+}
