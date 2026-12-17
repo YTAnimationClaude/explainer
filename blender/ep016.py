@@ -748,10 +748,11 @@ def build(T, duration):
             col = mix_hex(col, C['rice'], fill)
             col = mix_hex(col, C['mortar'], ramp(t, LOOP - 0.2, 0.5))
             set_color(m, col)
-        ck = ramp(t, t_crack, 0.45, ease.out) * (1 - ramp(t, t_sets, 0.5))
+        ck = ramp(t, t_crack, 0.45, ease.out)
+        heal = 1 - ramp(t, t_sets, 0.25)          # heal with a quick even shrink (a y-squash scribbles the ink)
         for o in (SEC['crack'], SEC['crack2']):
-            if ck > 0.01:
-                scale(o, 1, ck, 1)
+            if ck * heal > 0.01:
+                scale(o, heal, ck * heal, 1)
             else:
                 scale(o, 0)
         X1 = XH + WW / 2
@@ -918,7 +919,7 @@ def build(T, duration):
 
         # ---------- the telephone line made of smoke
         for i, w in enumerate(wires):
-            g_ = ramp(t, T('reframe', 'telephone') - 0.1 + 0.12 * abs(i - 4), 0.5, ease.out) * live
+            g_ = ramp(t, T('reframe', 'telephone') - 0.1 + 0.12 * abs(i - 4), 0.5, ease.out) * (1 - ramp(t, LOOP - 0.35, 0.25))
             if g_ > 0.01:
                 scale(w, g_, 1, 1)
             else:
