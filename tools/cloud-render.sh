@@ -54,7 +54,7 @@ echo "frames $A..$B: $n / $((B - A)) rendered (fail=$fail)"
 [ -n "$NOPUSH" ] && exit 0   # NOPUSH=1: the frames are already where the encoder needs them
 
 # push the frames on their own branch (no history shared with main)
-BR="render/$EP-$A"
+BR="render/$EP-$A${TAG:+-$TAG}"   # TAG=v2 for a re-render of frames already pushed once
 TMP=$(mktemp -d)
 git worktree add --detach "$TMP" HEAD >/dev/null
 ( cd "$TMP" && git checkout -q --orphan "$BR" && git rm -rq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} + )

@@ -30,7 +30,7 @@ export function build({ ui, T }) {
     stamp('c-water', ICON.check, [-0.8, -15.0, CUT], T('steps', 'wherever') - 0.1, T('t_steps') - 0.2, 0.9);
 
     // ---------- everyone at once: a jam on the one staircase
-    label('l-all', 'everyone at once', [-14.5, 3.0, CUT - 4.0], T('crowd', 'needs') - 0.1, T('zigzag', 'build') - 0.2, 'mid', -4);
+    label('l-all', 'everyone at once', [-13.3, 3.0, CUT - 4.0], T('crowd', 'needs') - 0.1, T('zigzag', 'build') - 0.2, 'mid', -4);
     stamp('x-jam', ICON.x, [-11.0, -3.5, CUT], T('crowd', 'same') - 0.1, T('zigzag', 'build') - 0.1, 1.0);
 
     // ---------- thousands of zigzag steps on three sides

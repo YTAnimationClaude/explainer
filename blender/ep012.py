@@ -681,6 +681,8 @@ def build(T, duration):
     well = build_well()
     water = build_water()
     bands = build_bands()
+    bandA_co = [tuple(v.co) for v in bands['A'].data.vertices]
+    bandA_y = [None]
     thermo, tcol, tcolM = build_thermo()
     heat, coolair = build_heat()
     gauge = build_gauge()
@@ -763,7 +765,19 @@ def build(T, duration):
         show(bands['lineA'], not pool)
         show(bands['B'], pool)
         show(bands['lineB'], pool)
-        bands['A'].scale = (1, (yw + 60) / 60, 1)
+        # move the band's vertices (not the object's scale) and keep its UVs pinned to the world, so the soil
+        # texture stays put while the water table sinks (a scaled object drags its texture along: it swims)
+        if bandA_y[0] != yw:
+            bandA_y[0] = yw
+            me_a = bands['A'].data
+            k_ = (yw + 60) / 60
+            for v, (x0, y0, z0) in zip(me_a.vertices, bandA_co):
+                v.co = (x0, y0 * k_, z0)
+            uvl = me_a.uv_layers[0].data
+            for li, lp in enumerate(me_a.loops):
+                co = me_a.vertices[lp.vertex_index].co
+                uvl[li].uv = (co.x / 8, (co.y - 60.0) / 8)
+            me_a.update()
         bands['lineA'].location[1] = yw
 
         # ---------- the pit: dirt when dug, stone once lined
@@ -842,8 +856,8 @@ def build(T, duration):
 
         # ---------- the crowd
         rk = pop_win(t, T('crowd', 'whole') - 0.1, T('zigzag', 'hundreds') + 0.2, 0.35) * live
-        if rk > 0.01:
-            scale(rim, 1, rk, 1)
+        if rk > 0.5:              # cut, not squash: a squashed crowd collapses into a solid ink bar
+            scale(rim, 1)
             rim.location = (0.08 * math.sin(t * 7.0), 0, 0)
         else:
             scale(rim, 0)
