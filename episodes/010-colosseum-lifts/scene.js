@@ -58,10 +58,9 @@ export function build({ ui, T }) {
     stamp('x-door', ICON.x, wall(ARCH(41), 5.2, 1.0), T('exit', 'squeeze') - 0.1, T('doors') - 0.1, 1.0);
     label('l-one', 'one door?', wall(ARCH(41), 6.8, 1.0), T('exit', 'one') - 0.1, T('doors') - 0.1, 'mid', -4);
     big('n-80', '80 arches', { x: 0.5, y: 0.12 }, T('doors', 'eighty') - 0.1, T('doors', 'ticket') - 0.1, 1.0);
-    for (const [i, k] of [41, 42, 43, 44, 45].entries()) {
-      label('l-n' + k, String(k + 1), wall(ARCH(k), 3.4, 0.4), T('doors', 'every') - 0.1 + 0.1 * i, T('t_doors') - 0.4, 'small');
-    }
-    label('l-ticket', '🎟 ticket: 44', { x: 0.5, y: 0.13 }, T('doors', 'ticket') - 0.1, T('t_doors') - 0.4, 'mid');
+    // one number only: the arches near the label sit edge-on in this shot, so five numbers piled up into one blob
+    label('l-n43', 'arch 44 ↓', wall(ARCH(43), 4.6, 0.4), T('doors', 'every') - 0.1, T('t_doors') - 0.4, 'mid', -4);
+    label('l-ticket', 'your ticket: 44', { x: 0.5, y: 0.13 }, T('doors', 'ticket') - 0.1, T('t_doors') - 0.4, 'mid');
 
     // ---------- payoff and reframe
     big('n-15', '~15 minutes', { x: 0.5, y: 0.12 }, T('payoff', 'fifteen') - 0.1, T('payoff', 'faster') - 0.1, 1.0);
