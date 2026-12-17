@@ -1,0 +1,1325 @@
+{
+ "title": "Why the Leaning Tower Didn't Fall",
+ "voice": "elevenlabs:Jarnathan - Confident and Versatile",
+ "model": "eleven_v4",
+ "speed": 1.0,
+ "duration": 85.307,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "If you stack eight rings of white marble, one on top of another, you already have a bell tower.",
+   "start": 0.05,
+   "end": 5.644,
+   "words": [
+    {
+     "w": "if",
+     "start": 0.05,
+     "end": 0.165
+    },
+    {
+     "w": "you",
+     "start": 0.244,
+     "end": 0.325
+    },
+    {
+     "w": "stack",
+     "start": 0.525,
+     "end": 0.725
+    },
+    {
+     "w": "eight",
+     "start": 0.805,
+     "end": 0.965
+    },
+    {
+     "w": "rings",
+     "start": 1.044,
+     "end": 1.365
+    },
+    {
+     "w": "of",
+     "start": 1.404,
+     "end": 1.444
+    },
+    {
+     "w": "white",
+     "start": 1.605,
+     "end": 1.764
+    },
+    {
+     "w": "marble",
+     "start": 1.845,
+     "end": 2.244
+    },
+    {
+     "w": "one",
+     "start": 2.564,
+     "end": 2.724
+    },
+    {
+     "w": "on",
+     "start": 2.804,
+     "end": 2.884
+    },
+    {
+     "w": "top",
+     "start": 2.964,
+     "end": 3.044
+    },
+    {
+     "w": "of",
+     "start": 3.084,
+     "end": 3.124
+    },
+    {
+     "w": "another",
+     "start": 3.204,
+     "end": 3.524
+    },
+    {
+     "w": "you",
+     "start": 4.005,
+     "end": 4.085
+    },
+    {
+     "w": "already",
+     "start": 4.165,
+     "end": 4.564
+    },
+    {
+     "w": "have",
+     "start": 4.644,
+     "end": 4.804
+    },
+    {
+     "w": "a",
+     "start": 4.885,
+     "end": 4.925
+    },
+    {
+     "w": "bell",
+     "start": 4.965,
+     "end": 5.125
+    },
+    {
+     "w": "tower",
+     "start": 5.205,
+     "end": 5.524
+    }
+   ]
+  },
+  {
+   "id": "clay",
+   "text": "But your town sits on soft, wet clay, and your foundation is only three metres deep.",
+   "start": 5.844,
+   "end": 11.314,
+   "words": [
+    {
+     "w": "but",
+     "start": 5.844,
+     "end": 5.974
+    },
+    {
+     "w": "your",
+     "start": 6.094,
+     "end": 6.214
+    },
+    {
+     "w": "town",
+     "start": 6.374,
+     "end": 6.534
+    },
+    {
+     "w": "sits",
+     "start": 6.614,
+     "end": 6.774
+    },
+    {
+     "w": "on",
+     "start": 6.854,
+     "end": 7.014
+    },
+    {
+     "w": "soft",
+     "start": 7.174,
+     "end": 7.494
+    },
+    {
+     "w": "wet",
+     "start": 7.694,
+     "end": 7.894
+    },
+    {
+     "w": "clay",
+     "start": 8.054,
+     "end": 8.454
+    },
+    {
+     "w": "and",
+     "start": 8.774,
+     "end": 8.854
+    },
+    {
+     "w": "your",
+     "start": 8.934,
+     "end": 9.014
+    },
+    {
+     "w": "foundation",
+     "start": 9.294,
+     "end": 9.574
+    },
+    {
+     "w": "is",
+     "start": 9.654,
+     "end": 9.814
+    },
+    {
+     "w": "only",
+     "start": 9.894,
+     "end": 10.134
+    },
+    {
+     "w": "three",
+     "start": 10.214,
+     "end": 10.454
+    },
+    {
+     "w": "metres",
+     "start": 10.534,
+     "end": 10.854
+    },
+    {
+     "w": "deep",
+     "start": 10.934,
+     "end": 11.254
+    }
+   ]
+  },
+  {
+   "id": "lean",
+   "text": "So after just three floors, one side starts to sink, and the whole tower tips.",
+   "start": 11.514,
+   "end": 17.125,
+   "words": [
+    {
+     "w": "so",
+     "start": 11.514,
+     "end": 11.739
+    },
+    {
+     "w": "after",
+     "start": 11.899,
+     "end": 12.139
+    },
+    {
+     "w": "just",
+     "start": 12.219,
+     "end": 12.459
+    },
+    {
+     "w": "three",
+     "start": 12.539,
+     "end": 12.779
+    },
+    {
+     "w": "floors",
+     "start": 12.939,
+     "end": 13.419
+    },
+    {
+     "w": "one",
+     "start": 13.659,
+     "end": 13.819
+    },
+    {
+     "w": "side",
+     "start": 13.899,
+     "end": 14.219
+    },
+    {
+     "w": "starts",
+     "start": 14.379,
+     "end": 14.539
+    },
+    {
+     "w": "to",
+     "start": 14.619,
+     "end": 14.779
+    },
+    {
+     "w": "sink",
+     "start": 14.859,
+     "end": 15.179
+    },
+    {
+     "w": "and",
+     "start": 15.379,
+     "end": 15.419
+    },
+    {
+     "w": "the",
+     "start": 15.499,
+     "end": 15.579
+    },
+    {
+     "w": "whole",
+     "start": 15.739,
+     "end": 16.059
+    },
+    {
+     "w": "tower",
+     "start": 16.259,
+     "end": 16.459
+    },
+    {
+     "w": "tips",
+     "start": 16.539,
+     "end": 17.019
+    }
+   ]
+  },
+  {
+   "id": "war",
+   "text": "Then a war breaks out, the builders go home, and nobody touches the tower for almost a hundred years.",
+   "start": 17.325,
+   "end": 23.959,
+   "words": [
+    {
+     "w": "then",
+     "start": 17.325,
+     "end": 17.629
+    },
+    {
+     "w": "a",
+     "start": 17.789,
+     "end": 17.869
+    },
+    {
+     "w": "war",
+     "start": 17.949,
+     "end": 18.109
+    },
+    {
+     "w": "breaks",
+     "start": 18.189,
+     "end": 18.469
+    },
+    {
+     "w": "out",
+     "start": 18.509,
+     "end": 18.749
+    },
+    {
+     "w": "the",
+     "start": 19.149,
+     "end": 19.229
+    },
+    {
+     "w": "builders",
+     "start": 19.389,
+     "end": 19.549
+    },
+    {
+     "w": "go",
+     "start": 19.629,
+     "end": 19.709
+    },
+    {
+     "w": "home",
+     "start": 19.789,
+     "end": 20.109
+    },
+    {
+     "w": "and",
+     "start": 20.429,
+     "end": 20.509
+    },
+    {
+     "w": "nobody",
+     "start": 20.669,
+     "end": 21.069
+    },
+    {
+     "w": "touches",
+     "start": 21.149,
+     "end": 21.469
+    },
+    {
+     "w": "the",
+     "start": 21.509,
+     "end": 21.549
+    },
+    {
+     "w": "tower",
+     "start": 21.629,
+     "end": 21.949
+    },
+    {
+     "w": "for",
+     "start": 22.069,
+     "end": 22.189
+    },
+    {
+     "w": "almost",
+     "start": 22.389,
+     "end": 22.589
+    },
+    {
+     "w": "a",
+     "start": 22.669,
+     "end": 22.829
+    },
+    {
+     "w": "hundred",
+     "start": 22.909,
+     "end": 23.229
+    },
+    {
+     "w": "years",
+     "start": 23.389,
+     "end": 23.869
+    }
+   ]
+  },
+  {
+   "id": "squeeze",
+   "text": "And scientists think that's what saved it. The heavy stone slowly squeezed the water out of the clay, until the ground was firm enough to hold it.",
+   "start": 24.159,
+   "end": 32.989,
+   "words": [
+    {
+     "w": "and",
+     "start": 24.159,
+     "end": 24.267
+    },
+    {
+     "w": "scientists",
+     "start": 24.347,
+     "end": 24.907
+    },
+    {
+     "w": "think",
+     "start": 25.067,
+     "end": 25.227
+    },
+    {
+     "w": "that's",
+     "start": 25.387,
+     "end": 25.707
+    },
+    {
+     "w": "what",
+     "start": 25.787,
+     "end": 25.867
+    },
+    {
+     "w": "saved",
+     "start": 25.947,
+     "end": 26.267
+    },
+    {
+     "w": "it",
+     "start": 26.347,
+     "end": 26.427
+    },
+    {
+     "w": "the",
+     "start": 26.907,
+     "end": 26.987
+    },
+    {
+     "w": "heavy",
+     "start": 27.067,
+     "end": 27.307
+    },
+    {
+     "w": "stone",
+     "start": 27.387,
+     "end": 27.787
+    },
+    {
+     "w": "slowly",
+     "start": 27.947,
+     "end": 28.427
+    },
+    {
+     "w": "squeezed",
+     "start": 28.587,
+     "end": 29.147
+    },
+    {
+     "w": "the",
+     "start": 29.227,
+     "end": 29.307
+    },
+    {
+     "w": "water",
+     "start": 29.387,
+     "end": 29.627
+    },
+    {
+     "w": "out",
+     "start": 29.787,
+     "end": 29.947
+    },
+    {
+     "w": "of",
+     "start": 29.987,
+     "end": 30.027
+    },
+    {
+     "w": "the",
+     "start": 30.067,
+     "end": 30.107
+    },
+    {
+     "w": "clay",
+     "start": 30.187,
+     "end": 30.587
+    },
+    {
+     "w": "until",
+     "start": 30.827,
+     "end": 31.067
+    },
+    {
+     "w": "the",
+     "start": 31.107,
+     "end": 31.147
+    },
+    {
+     "w": "ground",
+     "start": 31.227,
+     "end": 31.547
+    },
+    {
+     "w": "was",
+     "start": 31.667,
+     "end": 31.787
+    },
+    {
+     "w": "firm",
+     "start": 31.867,
+     "end": 32.107
+    },
+    {
+     "w": "enough",
+     "start": 32.147,
+     "end": 32.347
+    },
+    {
+     "w": "to",
+     "start": 32.427,
+     "end": 32.507
+    },
+    {
+     "w": "hold",
+     "start": 32.627,
+     "end": 32.747
+    },
+    {
+     "w": "it",
+     "start": 32.827,
+     "end": 32.907
+    }
+   ]
+  },
+  {
+   "id": "t_pause",
+   "text": "That's the lucky break.",
+   "start": 33.189,
+   "end": 34.623,
+   "words": [
+    {
+     "w": "that's",
+     "start": 33.189,
+     "end": 33.545
+    },
+    {
+     "w": "the",
+     "start": 33.625,
+     "end": 33.705
+    },
+    {
+     "w": "lucky",
+     "start": 33.785,
+     "end": 34.025
+    },
+    {
+     "w": "break",
+     "start": 34.105,
+     "end": 34.505
+    }
+   ],
+   "title": "lucky break"
+  },
+  {
+   "id": "back",
+   "text": "But when the builders come back, the tower is still crooked.",
+   "start": 34.824,
+   "end": 38.323,
+   "words": [
+    {
+     "w": "but",
+     "start": 34.824,
+     "end": 34.904
+    },
+    {
+     "w": "when",
+     "start": 34.984,
+     "end": 35.064
+    },
+    {
+     "w": "the",
+     "start": 35.104,
+     "end": 35.144
+    },
+    {
+     "w": "builders",
+     "start": 35.224,
+     "end": 35.624
+    },
+    {
+     "w": "come",
+     "start": 35.744,
+     "end": 35.864
+    },
+    {
+     "w": "back",
+     "start": 35.944,
+     "end": 36.264
+    },
+    {
+     "w": "the",
+     "start": 36.664,
+     "end": 36.744
+    },
+    {
+     "w": "tower",
+     "start": 36.944,
+     "end": 37.144
+    },
+    {
+     "w": "is",
+     "start": 37.264,
+     "end": 37.384
+    },
+    {
+     "w": "still",
+     "start": 37.544,
+     "end": 37.704
+    },
+    {
+     "w": "crooked",
+     "start": 37.784,
+     "end": 38.264
+    }
+   ]
+  },
+  {
+   "id": "banana",
+   "text": "So they cheat. They make the new floors a little taller on the low side, so the top points up again.",
+   "start": 38.523,
+   "end": 44.921,
+   "words": [
+    {
+     "w": "so",
+     "start": 38.523,
+     "end": 38.843
+    },
+    {
+     "w": "they",
+     "start": 39.083,
+     "end": 39.243
+    },
+    {
+     "w": "cheat",
+     "start": 39.323,
+     "end": 39.643
+    },
+    {
+     "w": "they",
+     "start": 40.123,
+     "end": 40.203
+    },
+    {
+     "w": "make",
+     "start": 40.283,
+     "end": 40.363
+    },
+    {
+     "w": "the",
+     "start": 40.443,
+     "end": 40.523
+    },
+    {
+     "w": "new",
+     "start": 40.603,
+     "end": 40.683
+    },
+    {
+     "w": "floors",
+     "start": 40.843,
+     "end": 41.163
+    },
+    {
+     "w": "a",
+     "start": 41.243,
+     "end": 41.323
+    },
+    {
+     "w": "little",
+     "start": 41.483,
+     "end": 41.723
+    },
+    {
+     "w": "taller",
+     "start": 41.803,
+     "end": 42.283
+    },
+    {
+     "w": "on",
+     "start": 42.323,
+     "end": 42.363
+    },
+    {
+     "w": "the",
+     "start": 42.443,
+     "end": 42.523
+    },
+    {
+     "w": "low",
+     "start": 42.603,
+     "end": 42.763
+    },
+    {
+     "w": "side",
+     "start": 42.843,
+     "end": 43.243
+    },
+    {
+     "w": "so",
+     "start": 43.403,
+     "end": 43.483
+    },
+    {
+     "w": "the",
+     "start": 43.563,
+     "end": 43.643
+    },
+    {
+     "w": "top",
+     "start": 43.723,
+     "end": 43.963
+    },
+    {
+     "w": "points",
+     "start": 44.123,
+     "end": 44.363
+    },
+    {
+     "w": "up",
+     "start": 44.443,
+     "end": 44.523
+    },
+    {
+     "w": "again",
+     "start": 44.603,
+     "end": 44.843
+    }
+   ]
+  },
+  {
+   "id": "t_banana",
+   "text": "That's the banana tower.",
+   "start": 45.121,
+   "end": 46.62,
+   "words": [
+    {
+     "w": "that's",
+     "start": 45.121,
+     "end": 45.473
+    },
+    {
+     "w": "the",
+     "start": 45.513,
+     "end": 45.553
+    },
+    {
+     "w": "banana",
+     "start": 45.633,
+     "end": 46.033
+    },
+    {
+     "w": "tower",
+     "start": 46.113,
+     "end": 46.513
+    }
+   ],
+   "title": "banana tower"
+  },
+  {
+   "id": "worse",
+   "text": "But the lean keeps growing, a little every year. By nineteen ninety the top hangs four metres out, and they close the tower before it falls.",
+   "start": 46.82,
+   "end": 55.829,
+   "words": [
+    {
+     "w": "but",
+     "start": 46.82,
+     "end": 46.896
+    },
+    {
+     "w": "the",
+     "start": 46.936,
+     "end": 46.976
+    },
+    {
+     "w": "lean",
+     "start": 47.056,
+     "end": 47.376
+    },
+    {
+     "w": "keeps",
+     "start": 47.456,
+     "end": 47.696
+    },
+    {
+     "w": "growing",
+     "start": 47.856,
+     "end": 48.336
+    },
+    {
+     "w": "a",
+     "start": 48.736,
+     "end": 48.816
+    },
+    {
+     "w": "little",
+     "start": 48.896,
+     "end": 49.216
+    },
+    {
+     "w": "every",
+     "start": 49.296,
+     "end": 49.616
+    },
+    {
+     "w": "year",
+     "start": 49.696,
+     "end": 50.016
+    },
+    {
+     "w": "by",
+     "start": 50.576,
+     "end": 50.736
+    },
+    {
+     "w": "nineteen",
+     "start": 50.776,
+     "end": 51.136
+    },
+    {
+     "w": "ninety",
+     "start": 51.216,
+     "end": 51.536
+    },
+    {
+     "w": "the",
+     "start": 51.616,
+     "end": 51.696
+    },
+    {
+     "w": "top",
+     "start": 51.816,
+     "end": 51.936
+    },
+    {
+     "w": "hangs",
+     "start": 52.016,
+     "end": 52.416
+    },
+    {
+     "w": "four",
+     "start": 52.536,
+     "end": 52.656
+    },
+    {
+     "w": "metres",
+     "start": 52.816,
+     "end": 53.216
+    },
+    {
+     "w": "out",
+     "start": 53.336,
+     "end": 53.456
+    },
+    {
+     "w": "and",
+     "start": 53.816,
+     "end": 53.856
+    },
+    {
+     "w": "they",
+     "start": 53.936,
+     "end": 54.016
+    },
+    {
+     "w": "close",
+     "start": 54.096,
+     "end": 54.336
+    },
+    {
+     "w": "the",
+     "start": 54.416,
+     "end": 54.496
+    },
+    {
+     "w": "tower",
+     "start": 54.656,
+     "end": 54.816
+    },
+    {
+     "w": "before",
+     "start": 54.976,
+     "end": 55.136
+    },
+    {
+     "w": "it",
+     "start": 55.216,
+     "end": 55.296
+    },
+    {
+     "w": "falls",
+     "start": 55.536,
+     "end": 55.776
+    }
+   ]
+  },
+  {
+   "id": "dig",
+   "text": "So instead of pushing the tower, engineers dig. Under the high side, they drill out the clay, one bucket at a time.",
+   "start": 56.029,
+   "end": 63.96,
+   "words": [
+    {
+     "w": "so",
+     "start": 56.029,
+     "end": 56.177
+    },
+    {
+     "w": "instead",
+     "start": 56.417,
+     "end": 56.737
+    },
+    {
+     "w": "of",
+     "start": 56.817,
+     "end": 56.897
+    },
+    {
+     "w": "pushing",
+     "start": 56.977,
+     "end": 57.297
+    },
+    {
+     "w": "the",
+     "start": 57.377,
+     "end": 57.417
+    },
+    {
+     "w": "tower",
+     "start": 57.457,
+     "end": 57.857
+    },
+    {
+     "w": "engineers",
+     "start": 58.177,
+     "end": 58.737
+    },
+    {
+     "w": "dig",
+     "start": 58.897,
+     "end": 59.217
+    },
+    {
+     "w": "under",
+     "start": 59.777,
+     "end": 60.017
+    },
+    {
+     "w": "the",
+     "start": 60.097,
+     "end": 60.177
+    },
+    {
+     "w": "high",
+     "start": 60.257,
+     "end": 60.417
+    },
+    {
+     "w": "side",
+     "start": 60.497,
+     "end": 60.817
+    },
+    {
+     "w": "they",
+     "start": 61.097,
+     "end": 61.217
+    },
+    {
+     "w": "drill",
+     "start": 61.297,
+     "end": 61.537
+    },
+    {
+     "w": "out",
+     "start": 61.617,
+     "end": 61.697
+    },
+    {
+     "w": "the",
+     "start": 61.737,
+     "end": 61.777
+    },
+    {
+     "w": "clay",
+     "start": 61.857,
+     "end": 62.177
+    },
+    {
+     "w": "one",
+     "start": 62.577,
+     "end": 62.817
+    },
+    {
+     "w": "bucket",
+     "start": 62.977,
+     "end": 63.297
+    },
+    {
+     "w": "at",
+     "start": 63.337,
+     "end": 63.377
+    },
+    {
+     "w": "a",
+     "start": 63.457,
+     "end": 63.497
+    },
+    {
+     "w": "time",
+     "start": 63.537,
+     "end": 63.937
+    }
+   ]
+  },
+  {
+   "id": "settle",
+   "text": "And the high side slowly sinks down, until the whole tower stands up a little straighter.",
+   "start": 64.16,
+   "end": 69.662,
+   "words": [
+    {
+     "w": "and",
+     "start": 64.16,
+     "end": 64.271
+    },
+    {
+     "w": "the",
+     "start": 64.311,
+     "end": 64.351
+    },
+    {
+     "w": "high",
+     "start": 64.431,
+     "end": 64.591
+    },
+    {
+     "w": "side",
+     "start": 64.751,
+     "end": 65.071
+    },
+    {
+     "w": "slowly",
+     "start": 65.231,
+     "end": 65.711
+    },
+    {
+     "w": "sinks",
+     "start": 65.871,
+     "end": 66.191
+    },
+    {
+     "w": "down",
+     "start": 66.271,
+     "end": 66.671
+    },
+    {
+     "w": "until",
+     "start": 66.951,
+     "end": 67.071
+    },
+    {
+     "w": "the",
+     "start": 67.151,
+     "end": 67.231
+    },
+    {
+     "w": "whole",
+     "start": 67.311,
+     "end": 67.551
+    },
+    {
+     "w": "tower",
+     "start": 67.631,
+     "end": 67.951
+    },
+    {
+     "w": "stands",
+     "start": 68.111,
+     "end": 68.431
+    },
+    {
+     "w": "up",
+     "start": 68.511,
+     "end": 68.671
+    },
+    {
+     "w": "a",
+     "start": 68.751,
+     "end": 68.831
+    },
+    {
+     "w": "little",
+     "start": 68.911,
+     "end": 69.071
+    },
+    {
+     "w": "straighter",
+     "start": 69.151,
+     "end": 69.551
+    }
+   ]
+  },
+  {
+   "id": "t_dig",
+   "text": "That's the gentle dig.",
+   "start": 69.862,
+   "end": 71.413,
+   "words": [
+    {
+     "w": "that's",
+     "start": 69.862,
+     "end": 70.212
+    },
+    {
+     "w": "the",
+     "start": 70.292,
+     "end": 70.372
+    },
+    {
+     "w": "gentle",
+     "start": 70.532,
+     "end": 70.852
+    },
+    {
+     "w": "dig",
+     "start": 70.932,
+     "end": 71.252
+    }
+   ],
+   "title": "gentle dig"
+  },
+  {
+   "id": "payoff",
+   "text": "Forty-five centimetres straighter. But not all the way, because a straight tower in Pisa is just a tower.",
+   "start": 71.613,
+   "end": 78.632,
+   "words": [
+    {
+     "w": "forty-five",
+     "start": 71.613,
+     "end": 72.321
+    },
+    {
+     "w": "centimetres",
+     "start": 72.401,
+     "end": 72.961
+    },
+    {
+     "w": "straighter",
+     "start": 73.041,
+     "end": 73.521
+    },
+    {
+     "w": "but",
+     "start": 74.081,
+     "end": 74.241
+    },
+    {
+     "w": "not",
+     "start": 74.401,
+     "end": 74.561
+    },
+    {
+     "w": "all",
+     "start": 74.641,
+     "end": 74.721
+    },
+    {
+     "w": "the",
+     "start": 74.761,
+     "end": 74.801
+    },
+    {
+     "w": "way",
+     "start": 74.881,
+     "end": 75.201
+    },
+    {
+     "w": "because",
+     "start": 75.561,
+     "end": 75.681
+    },
+    {
+     "w": "a",
+     "start": 75.761,
+     "end": 75.841
+    },
+    {
+     "w": "straight",
+     "start": 76.001,
+     "end": 76.161
+    },
+    {
+     "w": "tower",
+     "start": 76.241,
+     "end": 76.481
+    },
+    {
+     "w": "in",
+     "start": 76.561,
+     "end": 76.641
+    },
+    {
+     "w": "pisa",
+     "start": 76.801,
+     "end": 77.201
+    },
+    {
+     "w": "is",
+     "start": 77.441,
+     "end": 77.681
+    },
+    {
+     "w": "just",
+     "start": 77.841,
+     "end": 78.001
+    },
+    {
+     "w": "a",
+     "start": 78.081,
+     "end": 78.121
+    },
+    {
+     "w": "tower",
+     "start": 78.161,
+     "end": 78.561
+    }
+   ]
+  },
+  {
+   "id": "reframe",
+   "text": "That tower isn't falling. It's been slowly saved for eight hundred years.",
+   "start": 78.832,
+   "end": 83.852,
+   "words": [
+    {
+     "w": "that",
+     "start": 78.832,
+     "end": 79.034
+    },
+    {
+     "w": "tower",
+     "start": 79.234,
+     "end": 79.434
+    },
+    {
+     "w": "isn't",
+     "start": 79.514,
+     "end": 79.674
+    },
+    {
+     "w": "falling",
+     "start": 79.834,
+     "end": 80.314
+    },
+    {
+     "w": "it's",
+     "start": 80.714,
+     "end": 80.847
+    },
+    {
+     "w": "been",
+     "start": 80.901,
+     "end": 80.954
+    },
+    {
+     "w": "slowly",
+     "start": 81.114,
+     "end": 81.514
+    },
+    {
+     "w": "saved",
+     "start": 81.674,
+     "end": 82.074
+    },
+    {
+     "w": "for",
+     "start": 82.194,
+     "end": 82.314
+    },
+    {
+     "w": "eight",
+     "start": 82.394,
+     "end": 82.634
+    },
+    {
+     "w": "hundred",
+     "start": 82.794,
+     "end": 83.114
+    },
+    {
+     "w": "years",
+     "start": 83.274,
+     "end": 83.754
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "And that's how,",
+   "start": 84.052,
+   "end": 85.107,
+   "words": [
+    {
+     "w": "and",
+     "start": 84.052,
+     "end": 84.228
+    },
+    {
+     "w": "that's",
+     "start": 84.348,
+     "end": 84.548
+    },
+    {
+     "w": "how",
+     "start": 84.748,
+     "end": 84.948
+    }
+   ]
+  }
+ ]
+}
