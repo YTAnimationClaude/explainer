@@ -584,7 +584,15 @@ def save_state(state_file, state, slug, platform):
             # deep enough to find the common ancestor: the checkout is shallow, and a push to main during the run
             # left `pull --rebase --depth 1` with no shared history to rebase onto (seen in the geography hub)
             git("fetch", "--depth", "200", "origin", "main")
-            git("rebase", "FETCH_HEAD")
+            try:
+                git("rebase", "FETCH_HEAD")
+            except subprocess.CalledProcessError:
+                subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, capture_output=True)
+                # A queued run starts from the commit that queued it, so it can record a video that a run before it
+                # already recorded ("found existing"): its published.json then clashes with the newer one on main and
+                # the run failed although the video was up (2026-12-19, five failed runs on four hubs). Merge the two
+                # records on top of main instead.
+                _record_on_main(rel, state, git, f"Record {platform} publishing of {slug} [skip ci]")
             git("push", "origin", "HEAD:main")
             return
         except subprocess.CalledProcessError as e:
@@ -592,6 +600,36 @@ def save_state(state_file, state, slug, platform):
             subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, capture_output=True)
             time.sleep(3 * (attempt + 1))
     raise PublishError(f"could not push published.json: {err}")
+
+
+def _merge_records(theirs, ours):
+    """published.json on main (theirs) and this run's (ours): per platform, a record of the same video is merged
+    (this run's fields win), and the record that says the video is up is kept over one that does not."""
+    merged = dict(theirs)
+    for key, mine in ours.items():
+        other = theirs.get(key)
+        if isinstance(mine, dict) and isinstance(other, dict):
+            if other.get("id") and mine.get("id") and other["id"] != mine["id"]:
+                continue                                  # never replace the record of the video already on main
+            if (other.get("done") or other.get("id")) and not (mine.get("done") or mine.get("id")):
+                continue
+            merged[key] = {**other, **mine}
+        else:
+            merged[key] = mine
+    return merged
+
+
+def _record_on_main(rel, state, git, message):
+    shown = subprocess.run(["git", "show", f"FETCH_HEAD:{rel}"], cwd=ROOT, capture_output=True)
+    theirs = json.loads(shown.stdout) if shown.returncode == 0 and shown.stdout.strip() else {}
+    merged = _merge_records(theirs, state)
+    state.clear()
+    state.update(merged)                                  # later saves in this run keep what main had
+    git("reset", "-q", "--mixed", "FETCH_HEAD")           # drop this run's clashing commit; files on disk stay
+    (ROOT / rel).write_text(json.dumps(merged, indent=2) + "\n")
+    git("add", rel)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode != 0:
+        git("commit", "-m", message)
 
 
 CLIENTS = {"youtube": YouTube, "instagram": Instagram, "tiktok": TikTok}
